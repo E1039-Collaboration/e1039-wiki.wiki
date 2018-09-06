@@ -1,6 +1,6 @@
-Welcome to the E1039 wiki!
+## Welcome to the E1039 wiki!
 
-Quick links:
+### Quick links:
 * [Start up guide with an example](https://github.com/E1039-Collaboration/e1039-wiki/wiki/Start-up-guide-with-an-example)
 * [Fun4All framework and simulation introduction](https://github.com/E1039-Collaboration/e1039-wiki/wiki/Fun4All-framework-and-simulation-introduction)
 * [Build your own module](https://github.com/E1039-Collaboration/e1039-wiki/wiki/Build-your-own-module)
