@@ -5,8 +5,8 @@
 We choose to host our [main repository on GitHub](https://github.com/E1039-Collaboration). A few steps to get you started there in order to receive and update software:
 
 1. [Sign up a GitHub account](https://github.com/join): so they know who you are.
-2. Email [Haiwang Yu](mailto:yuhw.pku@gmail.com) your GitHub username: so we know that this account belong to you. Then we will invite you to join the [E1039 collaboration on GitHub](https://github.com/E1039-Collaboration) and grant write access of the analysis repository to your account.](https://github.com/E1039-Collaboration/coresoftware)
-3. Optional: [Send your SSH public key to GitHub](https://help.github.com/articles/generating-ssh-keys/#step-4-add-your-ssh-key-to-your-account): talk to GitHub without bothering with username/password again by using the [SSH keys](https://help.github.com/articles/generating-ssh-keys/)
+2. Email [Haiwang Yu](mailto:yuhw.pku@gmail.com) your GitHub username: so we know that this account belong to you. Then we will invite you to join the [E1039 collaboration on GitHub](https://github.com/E1039-Collaboration) and grant write access of the analysis repository to your account.
+3. [Optional]: [Send your SSH public key to GitHub](https://help.github.com/articles/generating-ssh-keys/#step-4-add-your-ssh-key-to-your-account): talk to GitHub without bothering with username/password again by using the [SSH keys](https://help.github.com/articles/generating-ssh-keys/)
 
 ## local (e.g. at seaquestgpvm) setup
 
@@ -17,7 +17,7 @@ make yourself known to git
  git config --global user.email you@yourdomain.example.com
 ```
 
-Done! For example, you can checkout the analysis repository, edit it and send the updated version back to the repository:
+Done! For example, you can now checkout the analysis repository, edit it and send the updated version back to the repository:
 
 ```
 git clone git@github.com:E1039-Collaboration/seaquest-analysis.git 
@@ -29,10 +29,10 @@ git push origin master  # send the update to GitHub analysis repository
 
 # Code Repository
 
-E1039 uses git for code management. It is hosted by [github.com/](https://github.com/) under the [E1039-collaboration](https://github.com/E1039-Collaboration/) organization.
+E1039 uses git for code management. It is hosted by [github.com](https://github.com/) under the [E1039-collaboration](https://github.com/E1039-Collaboration/) organization.
 
 - [**seaquest-analysis**](https://github.com/E1039-Collaboration/seaquest-analysis): which contains the analysis modules. Everyone who is a collaborator (To join, email [Haiwang Yu](mailto:yuhw.pku@gmail.com) your GitHub username) can update this repository directly.
-- [**seaquest-offline**](https://github.com/E1039-Collaboration/seaquest-offline/): which contains the framework, the G4 simulation and the Event library to read raw data. Please follow [this procedure](GitHub%20Coresoftware%20Update%20Procedures) to update coresoftware via mechanism called Pull Requests](https://github.com/orgs/E1039-Collaboration/teams/coresoftware-developpers)
+- [**seaquest-offline**](https://github.com/E1039-Collaboration/seaquest-offline/): which contains the framework, the G4 simulation and the Event library to read raw data. Please follow [this procedure](GitHub%20Coresoftware%20Update%20Procedures) to update coresoftware via mechanism called Pull Requests.
 
 To fetch them for the first time use one of the follow commands:
 
