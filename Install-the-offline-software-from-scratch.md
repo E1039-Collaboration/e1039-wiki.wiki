@@ -32,22 +32,22 @@ cmake -DCMAKE_INSTALL_PREFIX=<geant4-install-path> -DGEANT4_INSTALL_DATA=ON -DGE
 
 ## gsl
 
-version 2.1
+[version 2.1](https://savannah.gnu.org/forum/forum.php?forum_id=8408)
 
 ## Eigen
 
-version 3.2.7
+[version 3.2.7](http://eigen.tuxfamily.org/index.php?title=News:Eigen_3.2.7_released!)
 
 ## Pythia 6
 
-version 6.4.28
+[version 6.4.28](https://pythiasix.hepforge.org/)
 
 ## Pythia 8
-version 8.2.35
+[version 8.2.35](http://home.thep.lu.se/~torbjorn/pythiaaux/present.html)
 
-## HepMC
+## [HepMC](http://lcgapp.cern.ch/project/simu/HepMC/)
 
-version 2.06.09
+[version 2.06.09](http://lcgapp.cern.ch/project/simu/HepMC/download/)
 
 
 ## seaquest-offline
