@@ -1,6 +1,7 @@
 We are trying to use some specific software version for minimum verification effort purpose.
 Some of them are already not quite up-to-date.
 We are going to upgrade some of them in the future after verification.
+Refer to [this talk](https://seaquest-docdb.fnal.gov/cgi-bin/private/ShowDocument?docid=3623).
 
 ## [C++ compiler](https://gcc.gnu.org/)
 The C++ compiler should support C++11 standard.
