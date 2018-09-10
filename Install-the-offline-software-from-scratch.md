@@ -2,6 +2,12 @@ We are trying to use some specific software version for minimum verification eff
 Some of them are already not quite up-to-date.
 We are going to upgrade some of them in the future after verification.
 
+## C++ compiler
+The C++ compiler should support C++11 standard.
+
+## cmake
+
+
 ## ROOT
 Currently we are using version [5.34/36](https://root.cern.ch/content/release-53436)
 
@@ -23,3 +29,25 @@ Or copy and modify the command below
 ```
 cmake -DCMAKE_INSTALL_PREFIX=<geant4-install-path> -DGEANT4_INSTALL_DATA=ON -DGEANT4_USE_OPENGL_X11=ON -DGEANT4_USE_GDML=ON <geant4-source-path>
 ```
+
+## gsl
+
+version 2.1
+
+## Eigen
+
+version 3.2.7
+
+## Pythia 6
+
+version 6.4.28
+
+## Pythia 8
+
+## HepMC
+
+version 2.06.09
+
+
+## seaquest-offline
+Please refer to the README [here](https://github.com/E1039-Collaboration/seaquest-offline/blob/master/README.md).
