@@ -2,10 +2,13 @@ We are trying to use some specific software version for minimum verification eff
 Some of them are already not quite up-to-date.
 We are going to upgrade some of them in the future after verification.
 
-## C++ compiler
+## [C++ compiler](https://gcc.gnu.org/)
 The C++ compiler should support C++11 standard.
+Refer [this page](https://gcc.gnu.org/projects/cxx-status.html).
 
-## cmake
+## [cmake](https://cmake.org/)
+
+version 2.6 or later
 
 
 ## [ROOT](https://root.cern.ch/)
