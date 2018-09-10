@@ -43,6 +43,7 @@ version 3.2.7
 version 6.4.28
 
 ## Pythia 8
+version 8.2.35
 
 ## HepMC
 
