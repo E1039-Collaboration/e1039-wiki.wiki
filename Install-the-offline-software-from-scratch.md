@@ -3,6 +3,10 @@ Some of them are already not quite up-to-date.
 We are going to upgrade some of them in the future after verification.
 Refer to [this talk](https://seaquest-docdb.fnal.gov/cgi-bin/private/ShowDocument?docid=3623).
 
+## System requirement
+The following setups are tested on Scientific Linux 6 (Scientific Linux Fermi release 6.3 (Ramsey))
+
+
 ## [C++ compiler](https://gcc.gnu.org/)
 The C++ compiler should support C++11 standard.
 Refer [this page](https://gcc.gnu.org/projects/cxx-status.html).
@@ -11,12 +15,18 @@ Refer [this page](https://gcc.gnu.org/projects/cxx-status.html).
 
 version 2.6 or later
 
+## [boost](https://www.boost.org/)
+
+We are using [version 1.41.0](https://www.boost.org/users/history/version_1_41_0.html),
+later versions should be OK.
+
 
 ## [ROOT](https://root.cern.ch/)
 Currently we are using version [5.34/36](https://root.cern.ch/content/release-53436)
 
 ## [Xerces-C++](https://xerces.apache.org/xerces-c/)
 This package is needed by GEANT4 to import and export GDML files, so need to installed before.
+
 Xerces-C++ [home page](http://xerces.apache.org/xerces-c/index.html)
 
 [version 3.1](http://archive.apache.org/dist/xerces/c/3/sources/)
@@ -54,5 +64,5 @@ cmake -DCMAKE_INSTALL_PREFIX=<geant4-install-path> -DGEANT4_INSTALL_DATA=ON -DGE
 [version 2.06.09](http://lcgapp.cern.ch/project/simu/HepMC/download/)
 
 
-## [seaquest-offline](https://github.com/E1039-Collaboration/seaquest-offline)
-Please refer to the README [here](https://github.com/E1039-Collaboration/seaquest-offline/blob/master/README.md).
+## [e1039-core](https://github.com/E1039-Collaboration/e1039-core)
+Please refer to the README [here](https://github.com/E1039-Collaboration/e1039-core/blob/master/README.md).
