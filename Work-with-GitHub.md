@@ -20,8 +20,8 @@ make yourself known to git
 Done! For example, you can now checkout the analysis repository, edit it and send the updated version back to the repository:
 
 ```
-git clone git@github.com:E1039-Collaboration/seaquest-analysis.git 
-cd seaquest-analysis
+git clone git@github.com:E1039-Collaboration/e1039-analysis.git 
+cd e1039-analysis
 git add ...             # add your new files
 git commit ....         # commit your change to local git repository, so git know that you are done with the update
 git push origin master  # send the update to GitHub analysis repository
@@ -31,8 +31,8 @@ git push origin master  # send the update to GitHub analysis repository
 
 E1039 uses git for code management. It is hosted by [github.com](https://github.com/) under the [E1039-collaboration](https://github.com/E1039-Collaboration/) organization.
 
-- [**seaquest-analysis**](https://github.com/E1039-Collaboration/seaquest-analysis): which contains the analysis modules. Everyone who is a collaborator (To join, email [Haiwang Yu](mailto:yuhw.pku@gmail.com) your GitHub username) can update this repository directly.
-- [**seaquest-offline**](https://github.com/E1039-Collaboration/seaquest-offline/): which contains the framework, the G4 simulation and the Event library to read raw data. Please follow [this procedure](GitHub%20Coresoftware%20Update%20Procedures) to update coresoftware via mechanism called Pull Requests.
+- [**e1039-analysis**](https://github.com/E1039-Collaboration/e1039-analysis): which contains the analysis modules. Everyone who is a collaborator (To join, email [Haiwang Yu](mailto:yuhw.pku@gmail.com) your GitHub username) can update this repository directly.
+- [**e1039-core**](https://github.com/E1039-Collaboration/e1039-core/): which contains the framework, the G4 simulation and the Event library to read raw data. Please follow [this procedure](GitHub%20Coresoftware%20Update%20Procedures) to update coresoftware via mechanism called Pull Requests.
 
 To fetch them for the first time use one of the follow commands:
 
@@ -49,7 +49,7 @@ after the initial cloning a
 
 will update your local copy.
 
-*Hint:* quickly navigate through the E1039 software using this tool: [Doxygen software reference](https://e1039-collaboration.github.io/seaquest-offline-doc/index.html): a digested reference website for E1039 core software.
+*Hint:* quickly navigate through the E1039 software using this tool: [Doxygen software reference](https://e1039-collaboration.github.io/e1039-core-doc/index.html): a digested reference website for E1039 core software.
 
 # Installation in seaquestgpvm
 
