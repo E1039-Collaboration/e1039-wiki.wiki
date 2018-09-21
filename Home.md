@@ -7,5 +7,5 @@
 * GitHub workflow [pdf](https://github.com/E1039-Collaboration/e1039-wiki/blob/master/github-tutorial.pdf)
 * [Work with GitHub](https://github.com/E1039-Collaboration/e1039-wiki/wiki/Work-with-GitHub)
 * [Build your own module](https://github.com/E1039-Collaboration/e1039-wiki/wiki/Build-your-own-module)
-* [E1039 Doxygen](https://e1039-collaboration.github.io/seaquest-offline-doc/index.html)
+* [E1039 Doxygen](https://e1039-collaboration.github.io/e1039-doc/index.html)
 * [E1039 Github](https://github.com/E1039-Collaboration)
