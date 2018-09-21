@@ -6,6 +6,8 @@ Refer to [this talk](https://seaquest-docdb.fnal.gov/cgi-bin/private/ShowDocumen
 ## System requirement
 The following setups are tested on Scientific Linux 6 (Scientific Linux Fermi release 6.3 (Ramsey))
 
+In principle this should work on any 64-bit linux machine.
+
 
 ## [C++ compiler](https://gcc.gnu.org/)
 The C++ compiler should support C++11 standard.
