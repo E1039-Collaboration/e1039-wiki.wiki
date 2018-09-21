@@ -29,7 +29,7 @@ source /e906/app/users/yuhw/setup.sh
 
 check out analysis repository from github
 ```
-git clone https://github.com/E1039-Collaboration/seaquest-analysis.git
+git clone https://github.com/E1039-Collaboration/e1039-analysis.git
 ```
 
 
@@ -37,17 +37,17 @@ git clone https://github.com/E1039-Collaboration/seaquest-analysis.git
 
 Run the simulation + reconstruction macro
 ```
-cd <path-to-seaquest-analysis/HodoAccGap>
+cd <path-to-e1039-analysis/HodoAccGap>
 root -l Fun4HodoAccGap.C
 ```
 
 You will see several root output files.
-'trk_eval.root' contains evaluation output from the [TrkEval](https://e1039-collaboration.github.io/seaquest-offline-doc/de/d2f/classTrkEval.html) module.
+'trk_eval.root' contains evaluation output from the [TrkEval](https://e1039-collaboration.github.io/e1039-doc/de/d2f/classTrkEval.html) module.
 This will be the input for the final plotting.
 
 The 'ana.C' is am example plotting macro. One may try quickly test it with some example files.
 ```
-ln -s /e906/app/users/yuhw/seaquest-analysis/HodoAccGap/300cm/*.root .
+ln -s /e906/app/users/yuhw/e1039-analysis/HodoAccGap/300cm/*.root .
 root -l ana.C
 ```
 
