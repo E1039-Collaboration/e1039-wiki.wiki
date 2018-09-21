@@ -13,7 +13,7 @@ In principle this should work on any 64-bit linux machine.
 # Packages usually installed from binary distributions
 
 GCC, cmake, boost and git are usually managed by the system package manager(apt in Ubuntu, yum in SL).
-
+Build from source should be possible, but I haven't tested that yet.
 
 ## [GCC compilers](https://gcc.gnu.org/)
 The C++ compiler should support C++11 standard.
