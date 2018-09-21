@@ -3,15 +3,23 @@ Some of them are already not quite up-to-date.
 We are going to upgrade some of them in the future after verification.
 Refer to [this talk](https://seaquest-docdb.fnal.gov/cgi-bin/private/ShowDocument?docid=3623).
 
-## System requirement
+
+
+# System requirement
 The following setups are tested on Scientific Linux 6 (Scientific Linux Fermi release 6.3 (Ramsey))
 
 In principle this should work on any 64-bit linux machine.
 
+# Packages usually installed from binary distributions
 
-## [C++ compiler](https://gcc.gnu.org/)
+GCC, cmake, boost and git are usually managed by the system package manager(apt in Ubuntu, yum in SL).
+
+
+## [GCC compilers](https://gcc.gnu.org/)
 The C++ compiler should support C++11 standard.
 Refer [this page](https://gcc.gnu.org/projects/cxx-status.html).
+
+We are currently using version 4.9.3
 
 ## [cmake](https://cmake.org/)
 
@@ -22,6 +30,10 @@ version 2.6 or later
 We are using [version 1.41.0](https://www.boost.org/users/history/version_1_41_0.html),
 later versions should be OK.
 
+## [git](https://git-scm.com/download/linux)
+We are using version 2.15.1. Other versions should be OK.
+
+# Packages usually built from source
 
 ## [ROOT](https://root.cern.ch/)
 Currently we are using version [5.34/36](https://root.cern.ch/content/release-53436)
@@ -66,5 +78,5 @@ cmake -DCMAKE_INSTALL_PREFIX=<geant4-install-path> -DGEANT4_INSTALL_DATA=ON -DGE
 [version 2.06.09](http://lcgapp.cern.ch/project/simu/HepMC/download/)
 
 
-## [e1039-core](https://github.com/E1039-Collaboration/e1039-core)
+# Build and install [e1039-core](https://github.com/E1039-Collaboration/e1039-core) after all dependencies
 Please refer to the README [here](https://github.com/E1039-Collaboration/e1039-core/blob/master/README.md).
