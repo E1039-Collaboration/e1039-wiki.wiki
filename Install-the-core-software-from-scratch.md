@@ -34,12 +34,15 @@ later versions should be OK.
 We are using version 2.15.1. Other versions should be OK.
 
 # Packages usually built from source
+What we are doing is make a install area and call it $OFFLINE_MAIN.
+Most packages (dynamic libraries and headers) should be installed there, except for ROOT and GEANT4.
+For those two, just make sure the root-config and geant4-config executables could be found in $PATH, so that cmake can find them.
 
 ## [ROOT](https://root.cern.ch/)
 Currently we are using version [5.34/36](https://root.cern.ch/content/release-53436)
 
 ## [Xerces-C++](https://xerces.apache.org/xerces-c/)
-This package is needed by GEANT4 to import and export GDML files, so need to installed before.
+This package is needed by GEANT4 to import and export GDML files, so need to installed beforehand.
 
 Xerces-C++ [home page](http://xerces.apache.org/xerces-c/index.html)
 
