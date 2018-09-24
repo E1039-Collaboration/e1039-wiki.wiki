@@ -1,4 +1,4 @@
-# Welcome to the E1039 Software wiki!
+# Welcome to the E1039 software wiki!
 
 ### Quick links:
 * [Start up guide with an example](https://github.com/E1039-Collaboration/e1039-wiki/wiki/Start-up-guide-with-an-example)
