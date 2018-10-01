@@ -39,7 +39,14 @@ Most packages (dynamic libraries and headers) should be installed there, except 
 For those two, just make sure the root-config and geant4-config executables could be found in $PATH, so that cmake can find them.
 
 ## [ROOT](https://root.cern.ch/)
+
 Currently we are using version [5.34/36](https://root.cern.ch/content/release-53436)
+
+Options needed:
+```bash
+--enable_gdml     # needed for importing/exporting gdml geometry
+--enable_minuit2  # needed for kTracker
+```
 
 ## [Xerces-C++](https://xerces.apache.org/xerces-c/)
 This package is needed by GEANT4 to import and export GDML files, so need to installed beforehand.
