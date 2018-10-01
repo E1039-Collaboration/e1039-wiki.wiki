@@ -59,9 +59,11 @@ Xerces-C++ [home page](http://xerces.apache.org/xerces-c/index.html)
 Currently we are using version [10.1 patch3](https://geant4.web.cern.ch/support/download_archive?page=2)
 
 The following options should be parsed with cmake:
-* -DGEANT4_INSTALL_DATA=ON
-* -DGEANT4_USE_OPENGL_X11=ON # for event display
-* -DGEANT4_USE_GDML=ON # for importing and exporting GDML file
+```bash
+-DGEANT4_INSTALL_DATA=ON
+-DGEANT4_USE_OPENGL_X11=ON   # for event display
+-DGEANT4_USE_GDML=ON         # for importing and exporting GDML file
+```
 
 Or copy and modify the command below
 ```
