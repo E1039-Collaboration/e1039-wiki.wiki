@@ -10,3 +10,4 @@
 * [E1039 Doxygen](https://e1039-collaboration.github.io/e1039-doc/index.html)
 * [E1039 Github](https://github.com/E1039-Collaboration)
 * [Geant4.10.1 User Guides](http://geant4-userdoc.web.cern.ch/geant4-userdoc/UsersGuides/ForApplicationDeveloper/BackupVersions/V10.1/html/index.html)
+*[Slow Controls](https://wiki.shanti.virginia.edu/display/General/Slow+Controls+Software)
