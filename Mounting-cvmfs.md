@@ -1,4 +1,5 @@
-## Ubuntu 14.04
+## Ubuntu
+tested on version 14.04
 
 ### Add apt repository 
 ```bash
@@ -27,6 +28,25 @@ CVMFS_HTTP_PROXY=DIRECT
 sudo service autofs restart
 ```
 
+## Mac OS X
+tested on 10.14 Mojave
+
+### Install the CernVM-FS package by opening the .pkg file on this page:
+https://cernvm.cern.ch/portal/filesystem/downloads
+
+### Config
+Add following lines to '/etc/cvmfs/default.local'
+
+```bash
+CVMFS_REPOSITORIES=seaquest.opensciencegrid.org
+CVMFS_HTTP_PROXY=DIRECT
+```
+
+### Manually mount
+```bash
+sudo mkdir -p /cvmfs/seaquest.opensciencegrid.org
+sudo mount -t cvmfs seaquest.opensciencegrid.org /cvmfs/seaquest.opensciencegrid.org
+```
 
 ## Reference
 
