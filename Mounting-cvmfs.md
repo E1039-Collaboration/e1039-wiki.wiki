@@ -26,3 +26,10 @@ CVMFS_HTTP_PROXY=DIRECT
 ```bash
 sudo service autofs restart
 ```
+
+
+## Reference
+
+ - https://cernvm.cern.ch/portal/filesystem/downloads
+ - https://cernvm.cern.ch/portal/filesystem/quickstart
+ - https://cdcvs.fnal.gov/redmine/projects/novaart/wiki/Using_CernVM-FS_(CVMFS)
