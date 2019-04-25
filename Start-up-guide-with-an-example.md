@@ -57,3 +57,9 @@ root -l int_run.C
 ```
 You should get a event display like this:
 ![G4 Event Display - DY](https://github.com/E1039-Collaboration/e1039-wiki/blob/master/g4-event-display-dy.png)
+
+To get a display for **mac OS users**, please refer to [this report](https://indico.bnl.gov/event/4046/contributions/25558/attachments/21219/28796/singularity_mac_haggerty_20181217.pdf) from **John Haggerty @ BNL**.
+The **key step** for me is this:
+```
+defaults write org.macosforge.xquartz.X11 enable_iglx -bool true
+```
