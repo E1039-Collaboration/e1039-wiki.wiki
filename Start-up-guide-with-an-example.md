@@ -12,6 +12,10 @@ kinit -f <usr>@FNAL.GOV
 
 login to a submitter node
 ```
+ssh -Y -o "ServerAliveInterval 60" yuhw@seaquestgpvm01.fnal.gov
+```
+or
+```
 ssh -Y -o "ServerAliveInterval 60" -AKX -l krbtgt/FNAL.GOV@FNAL.GOV <usr>@seaquestgpvm01.fnal.gov
 ```
 
