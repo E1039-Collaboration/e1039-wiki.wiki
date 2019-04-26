@@ -17,7 +17,8 @@ ssh -Y <usr>@seaquestgpvm01.fnal.gov
 
 cd to your work area
 ```
-cd /e906/app/users/<usr> 
+mkdir -p /e906/app/users/<usr>/tutorial1904
+cd /e906/app/users/<usr>/tutorial1904
 ```
 
 source the setup macro
@@ -37,7 +38,7 @@ git clone https://github.com/E1039-Collaboration/e1039-analysis.git
 
 Run the simulation + reconstruction macro
 ```
-cd <path-to-e1039-analysis/SimChainDev>
+cd e1039-analysis/SimChainDev/
 root -l Fun4Sim.C
 ```
 
@@ -57,3 +58,23 @@ The **key step** for me is this:
 ```
 defaults write org.macosforge.xquartz.X11 enable_iglx -bool true
 ```
+
+
+## Some simple analysis
+
+Hit reconstruction eval:
+```
+Truth->Draw("pos+driftDistance-truth_pos:detectorID","detectorID<31","box")
+```
+
+Single track momentum reconstruction eval:
+```
+Truth->Draw("(pz-gpz)/gpz>>h(100,-0.1,0.1)","")
+```
+
+Dimuon lab phi reconstruction eval:
+```
+Truth->Draw("dimu_phi-dimu_gphi","dimu_phi<1000")
+```
+
+
