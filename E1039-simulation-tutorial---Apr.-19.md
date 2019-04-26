@@ -66,15 +66,18 @@ Hit reconstruction eval:
 ```
 Truth->Draw("pos+driftDistance-truth_pos:detectorID","detectorID<31","box")
 ```
+![hit-eval](https://github.com/E1039-Collaboration/e1039-wiki/blob/master/tutorial1904/hit-eval.png)
 
 Single track momentum reconstruction eval:
 ```
 Truth->Draw("(pz-gpz)/gpz>>h(100,-0.1,0.1)","")
 ```
+![track-eval](https://github.com/E1039-Collaboration/e1039-wiki/blob/master/tutorial1904/track-eval.png)
 
 Dimuon lab phi reconstruction eval:
 ```
 Truth->Draw("dimu_phi-dimu_gphi","dimu_phi<1000")
 ```
+![dimu-eval](https://github.com/E1039-Collaboration/e1039-wiki/blob/master/tutorial1904/dimu-eval.png)
 
 
