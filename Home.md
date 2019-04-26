@@ -1,10 +1,11 @@
 # Welcome to the E1039 software wiki!
 
 ### Quick links:
-* [Start up guide with an example](https://github.com/E1039-Collaboration/e1039-wiki/wiki/Start-up-guide-with-an-example)
+* [E1039 simulation tutorial Apr. 19](https://github.com/E1039-Collaboration/e1039-wiki/wiki/E1039-simulation-tutorial---Apr.-19)
 * [Fun4All Tutorial at the E1039 Collaboration Meeting - 11/2018](https://github.com/E1039-Collaboration/e1039-tutorial/tree/master/cm1811)
 * Fun4All framework and simulation introduction [pdf](https://github.com/E1039-Collaboration/e1039-wiki/blob/master/fun4all-tutorial.pdf)
 * [Install the core software from scratch](https://github.com/E1039-Collaboration/e1039-wiki/wiki/Install-the-core-software-from-scratch)
+* [Submit jobs to the grid](https://github.com/E1039-Collaboration/e1039-wiki/wiki/Submit-jobs-to-the-grid)
 * GitHub workflow [pdf](https://github.com/E1039-Collaboration/e1039-wiki/blob/master/github-tutorial.pdf)
 * [Work with GitHub](https://github.com/E1039-Collaboration/e1039-wiki/wiki/Work-with-GitHub)
 * [Build your own module](https://github.com/E1039-Collaboration/e1039-wiki/wiki/Build-your-own-module)
