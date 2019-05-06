@@ -44,8 +44,9 @@ Currently we are using version [5.34/36](https://root.cern.ch/content/release-53
 
 Options needed:
 ```bash
---enable_gdml     # needed for importing/exporting gdml geometry
---enable_minuit2  # needed for kTracker
+./configure
+--enable-gdml     # needed for importing/exporting gdml geometry
+--enable-minuit2  # needed for kTracker
 ```
 
 ## [Xerces-C++](https://xerces.apache.org/xerces-c/)
