@@ -92,5 +92,9 @@ cmake -DCMAKE_INSTALL_PREFIX=<geant4-install-path> -DGEANT4_INSTALL_DATA=ON -DGE
 [version 2.06.09](http://lcgapp.cern.ch/project/simu/HepMC/download/)
 
 
+## [GenFit](https://github.com/GenFit/GenFit)
+[GenFit cd7d737](https://github.com/GenFit/GenFit/commit/cd7d73739a5950cda91e8de6703ca54aa3832342)
+
+
 # Build and install [e1039-core](https://github.com/E1039-Collaboration/e1039-core) after all dependencies
 Please refer to the README [here](https://github.com/E1039-Collaboration/e1039-core/blob/master/README.md).
