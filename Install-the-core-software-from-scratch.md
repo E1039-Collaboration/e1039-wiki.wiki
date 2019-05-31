@@ -62,6 +62,7 @@ Currently we are using version [10.1 patch3](https://geant4.web.cern.ch/support/
 The following options should be parsed with cmake:
 ```bash
 -DGEANT4_INSTALL_DATA=ON
+-D-DXERCESC_ROOT_DIR=<dir_to_XERCESC>
 -DGEANT4_USE_OPENGL_X11=ON   # for event display
 -DGEANT4_USE_GDML=ON         # for importing and exporting GDML file
 ```
