@@ -49,6 +49,13 @@ Options needed:
 --enable-minuit2  # needed for kTracker
 ```
 
+## [CLHEP](http://proj-clhep.web.cern.ch/proj-clhep/)
+[version clhep-2.2.0.4](http://proj-clhep.web.cern.ch/proj-clhep/)
+
+Xerces-C++ [home page](http://xerces.apache.org/xerces-c/index.html)
+
+[version 3.1](http://archive.apache.org/dist/xerces/c/3/sources/)
+
 ## [Xerces-C++](https://xerces.apache.org/xerces-c/)
 This package is needed by GEANT4 to import and export GDML files, so need to installed beforehand.
 
