@@ -17,8 +17,8 @@ ssh -Y <usr>@seaquestgpvm01.fnal.gov
 
 cd to your work area
 ```
-mkdir -p /e906/app/users/<usr>/tutorial1904
-cd /e906/app/users/<usr>/tutorial1904
+mkdir -p /e906/app/users/$USER/tutorial1904
+cd /e906/app/users/$USER/tutorial1904
 ```
 
 source the setup macro
