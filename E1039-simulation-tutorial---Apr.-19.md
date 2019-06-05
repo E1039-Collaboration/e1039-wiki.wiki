@@ -12,7 +12,7 @@ kinit -f <usr>@FNAL.GOV
 
 login to a submitter node
 ```
-ssh -Y <usr>@seaquestgpvm01.fnal.gov
+ssh -Y <usr>@spinquestgpvm01.fnal.gov
 ```
 
 cd to your work area
