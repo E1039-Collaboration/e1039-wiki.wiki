@@ -54,12 +54,15 @@ Click `Next Event` to run and show the next event
 ![Initial GUI](https://github.com/E1039-Collaboration/e1039-wiki/blob/master/eve_disp_tutorial/eve_int_gui.png)
 
 Then 3 tabs should show up in the main window.
- - Viewr 1: the main tab
+ - Viewer 1: the main tab
  - Station View: station-by-station view
  - Hodo View: show only hodo hits in X-Z and Y-Z view
 ![Main window](https://github.com/E1039-Collaboration/e1039-wiki/blob/master/eve_disp_tutorial/eve_disp_main.png)
 ![Station view](https://github.com/E1039-Collaboration/e1039-wiki/blob/master/eve_disp_tutorial/eve_disp_station.png)
 ![Hodo view](https://github.com/E1039-Collaboration/e1039-wiki/blob/master/eve_disp_tutorial/eve_disp_hodo.png)
+
+Hints:
+These three buttons on the left panel, `Top View` `Side View` and `3D View`, only control the main view (Viewer 1).
 
 Mouse control hints:
  - Left button drag: rotate
