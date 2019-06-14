@@ -1,0 +1,61 @@
+## Obtain a FermiLab computing account
+All the related libraries are compiled on the spinquestgpvm01.fnal.gov machine.
+To access those machines, please start with [obtaining a FermiLab computing account](http://get-connected.fnal.gov/users/accounts/) if you haven't got one.
+
+## login, setup and checkout the code
+
+init kerberos key, `<usr>` below means your user name.
+```
+kinit -f <usr>@FNAL.GOV
+<type your password>
+```
+
+login to a submitter node
+```
+ssh -Y <usr>@spinquestgpvm01.fnal.gov
+```
+
+cd to your work area
+```
+mkdir -p /e906/app/users/$USER/tutorial1906
+cd /e906/app/users/$USER/tutorial1906
+```
+
+source the setup macro
+
+```
+source /e906/app/users/yuhw/setup.sh
+```
+
+
+check out analysis repository from github
+```
+git clone https://github.com/E1039-Collaboration/e1039-analysis.git
+```
+
+
+## How to run
+
+Run the simulation + reconstruction macro
+```
+cd e1039-analysis/SimChainDev/
+root -l eve_disp.C
+```
+
+A GUI like this should pop up:
+Click `Next Event` to run and show the next event
+![Initial GUI](https://github.com/E1039-Collaboration/e1039-wiki/blob/master/eve_disp_tutorial/eve_int_gui.png)
+
+Then 3 tabs should show up in the main window.
+ - Viewr 1: the main tab
+ - Station View: station-by-station view
+ - Hodo View: show only hodo hits in X-Z and Y-Z view
+![Main window](https://github.com/E1039-Collaboration/e1039-wiki/blob/master/eve_disp_tutorial/eve_disp_main.png)
+
+Mouse control hints:
+ - Left button drag: rotate
+ - Middle button drag: pan
+ - Middle button scroll: zoom 
+
+
+
