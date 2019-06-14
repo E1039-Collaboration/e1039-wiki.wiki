@@ -61,10 +61,12 @@ Then 3 tabs should show up in the main window.
 ![Station view](https://github.com/E1039-Collaboration/e1039-wiki/blob/master/eve_disp_tutorial/eve_disp_station.png)
 ![Hodo view](https://github.com/E1039-Collaboration/e1039-wiki/blob/master/eve_disp_tutorial/eve_disp_hodo.png)
 
-Hints:
-These three buttons on the left panel, `Top View` `Side View` and `3D View`, only control the main view (Viewer 1).
+## Hints:
+ - These three buttons on the left panel, `Top View` `Side View` and `3D View`, only control the main view (Viewer 1)
+ - The graphics runs slow using remote connection, give it some time refresh. You may use the terminal window to check the status
+   - For me even under the same network, the graphics seem slower in Mac OS than Linux
 
-Mouse control hints:
+## Mouse control:
  - Left button drag: rotate
  - Middle button drag: pan
  - Middle button scroll: zoom 
