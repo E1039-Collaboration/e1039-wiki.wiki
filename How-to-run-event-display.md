@@ -36,11 +36,18 @@ git clone https://github.com/E1039-Collaboration/e1039-analysis.git
 
 ## How to run
 
-Run the simulation + reconstruction macro
+To run the simulation + reconstruction macro
 ```
 cd e1039-analysis/SimChainDev/
 root -l eve_disp.C
 ```
+
+To run real data reconstruction:
+```
+cd e1039-analysis/CODAChainDev/
+root -l eve_disp.C
+```
+
 
 A GUI like this should pop up:
 Click `Next Event` to run and show the next event
