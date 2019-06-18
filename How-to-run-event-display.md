@@ -45,6 +45,8 @@ root -l eve_disp.C
 To run real data reconstruction:
 ```
 cd e1039-analysis/CODAChainDev/
+ln -s /data3/data/mainDAQ/run_028692.dat .
+ln -s /seaquest/production/runs/run_028692 .
 root -l eve_disp.C
 ```
 
