@@ -64,6 +64,8 @@ Then 3 tabs should show up in the main window.
 ![Hodo view](https://github.com/E1039-Collaboration/e1039-wiki/blob/master/eve_disp_tutorial/eve_disp_hodo.png)
 
 ## Hints:
+ - The `Event ID` and `Trigger` NumberEntry specifies the EventID or Trigger type you are interested. `-1` means not specified. Please use only one selection (either `Event ID` or `Trigger`) for now
+   - Trigger bit to trigger type mapping: [here](https://e1039-collaboration.github.io/e1039-doc/d9/dd7/classSQEvent.html)
  - These three buttons on the left panel, `Top View` `Side View` and `3D View`, only control the main view (Viewer 1)
  - The graphics runs slow using remote connection, give it some time refresh. You may use the terminal window to check the status
    - For me even under the same network, the graphics seem slower in Mac OS than Linux
