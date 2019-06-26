@@ -24,3 +24,4 @@ Example macro: [here](https://github.com/E1039-Collaboration/e1039-analysis/blob
  - Test run small batch tests
 
  - Run your jobs
+   - Using the job id to check job status [FIFE monitor](https://fifemon.fnal.gov/monitor/d/000000115/job-cluster-summary?refresh=5m&orgId=1)
