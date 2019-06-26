@@ -17,7 +17,7 @@ kinit
 ```
 
  - Modify the shell scripts based on your needs:
-Example macro: [here](https://github.com/E1039-Collaboration/e1039-analysis/blob/master/TrkDev/gridrun.sh).
+Example macro: [here](https://github.com/E1039-Collaboration/e1039-analysis/blob/master/SimChainDev/gridrun.sh).
 
  - Test run the job locally
 
