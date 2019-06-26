@@ -4,7 +4,7 @@
 Page 9 of [docDB#5509](https://seaquest-docdb.fnal.gov/cgi-bin/private/ShowDocument?docid=5509)
 
 ## step-by-step guide
- - Logon to a submitter node, e.g. seaquestgpvm01 or seaquestgpvm02
+ - Logon to a submitter node, e.g. `spinquestgpvm01.fnal.gov`
 
  - source macros to set up jobsub_client
 ```
