@@ -1,5 +1,8 @@
 # This page is under development
 
+## how grid works
+Page 9 of [docDB#5509](https://seaquest-docdb.fnal.gov/cgi-bin/private/ShowDocument?docid=5509)
+
  - Logon to a submitter node, e.g. seaquestgpvm01 or seaquestgpvm02
 
  - source macros to set up jobsub_client
