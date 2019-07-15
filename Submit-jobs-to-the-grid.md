@@ -21,7 +21,10 @@ kinit
 Example macro: [here](https://github.com/E1039-Collaboration/e1039-analysis/blob/master/SimChainDev/gridsub.sh).
 
  - Test run the job locally
+```bash
+ ./gridsub.sh test-10k-2 0 2  10000  > test10k.log &
 
+```
  - Test run small batch tests
 
  - Run your jobs
