@@ -6,8 +6,11 @@ root -l DST.root
 
 ### load library and set alias to shorten cmd
 ```C++
-gSystem->Load("libinterface_main.so"); // to use the interface functions
-T->SetAlias("sqhit","DST.SQHitVector._vector"); // set alias
+gSystem->Load("libinterface_main.so");
+gSystem->Load("libktracker.so")
+
+T->SetAlias("sqevent","DST.SQEvent");
+T->SetAlias("sqhit","DST.SQHitVector._vector");
 ```
 
 ### example 1: draw DP hit wire pos vs. truth z
