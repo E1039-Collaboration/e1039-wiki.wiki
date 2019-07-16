@@ -1,7 +1,7 @@
 # Welcome to the E1039 software wiki!
 
 ### Quick links:
-* [E1039 simulation tutorial Apr. 19](https://github.com/E1039-Collaboration/e1039-wiki/wiki/E1039-simulation-tutorial---Apr.-19)
+* [E1039 simulation tutorial 2019-04](https://github.com/E1039-Collaboration/e1039-wiki/wiki/E1039-simulation-tutorial--201904)
 * [How to run event display](https://github.com/E1039-Collaboration/e1039-wiki/wiki/How-to-run-event-display)
 * [Fun4All Tutorial at the E1039 Collaboration Meeting - 11/2018](https://github.com/E1039-Collaboration/e1039-tutorial/tree/master/cm1811)
 * Fun4All framework and simulation introduction [pdf](https://github.com/E1039-Collaboration/e1039-wiki/blob/master/fun4all-tutorial.pdf)
