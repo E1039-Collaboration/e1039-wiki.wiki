@@ -23,6 +23,11 @@ CVMFS_REPOSITORIES=seaquest.opensciencegrid.org
 CVMFS_HTTP_PROXY=DIRECT
 ```
 
+### appending this line to '/etc/auto.master'
+```bash
+/cvmfs /etc/auto.cvmfs
+```
+
 ### Restart autofs
 ```bash
 sudo service autofs restart
