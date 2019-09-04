@@ -1,5 +1,8 @@
 # Welcome to the E1039 software wiki!
 
+## Usage
+* You can search for words in this Wiki page by entering the words like "in:body your search words" in the top left box.
+
 ### Quick links:
 * [E1039 simulation tutorial 2019-04](https://github.com/E1039-Collaboration/e1039-wiki/wiki/E1039-simulation-tutorial--201904)
 * [How to run event display](https://github.com/E1039-Collaboration/e1039-wiki/wiki/How-to-run-event-display)
