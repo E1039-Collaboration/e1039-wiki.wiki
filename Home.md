@@ -3,13 +3,25 @@
 ## Usage
 * You can search for words in this Wiki page by entering the words like "in:body your search words" in the top left box.
 
-### Quick links:
+## Key Documents
+
+If a topic is listed here, everyone who works on the topic is expected to first read the document linked.
+
+* [Online analysis](https://github.com/E1039-Collaboration/e1039-analysis/tree/master/AnaRealDst) = Analysis of real data
+    - [Management of Online-Monitor program](https://github.com/E1039-Collaboration/e1039-core/tree/master/online/onlmonserver)
+* [Offline analysis](https://github.com/E1039-Collaboration/e1039-analysis/tree/master/SimChainDev) = Generation & analysis of simulated data
+* [Job submission to grid](https://github.com/E1039-Collaboration/e1039-wiki/wiki/Submit-jobs-to-the-grid)
+* Installation of E1039 software framework
+    - E1039 resource
+    - [E1039 share](https://github.com/E1039-Collaboration/e1039-wiki/wiki/Install-the-core-software-from-scratch)
+    - [E1039 core](https://github.com/E1039-Collaboration/e1039-core)
+
+
+## Quick links
 * [E1039 simulation tutorial 2019-04](https://github.com/E1039-Collaboration/e1039-wiki/wiki/E1039-simulation-tutorial--201904)
 * [How to run event display](https://github.com/E1039-Collaboration/e1039-wiki/wiki/How-to-run-event-display)
 * [Fun4All Tutorial at the E1039 Collaboration Meeting - 2018-11](https://github.com/E1039-Collaboration/e1039-tutorial/tree/master/cm1811)
 * Fun4All framework and simulation introduction [pdf](https://github.com/E1039-Collaboration/e1039-wiki/blob/master/fun4all-tutorial.pdf)
-* [Install the core software from scratch](https://github.com/E1039-Collaboration/e1039-wiki/wiki/Install-the-core-software-from-scratch)
-* [Submit jobs to the grid](https://github.com/E1039-Collaboration/e1039-wiki/wiki/Submit-jobs-to-the-grid)
 * GitHub workflow [pdf](https://github.com/E1039-Collaboration/e1039-wiki/blob/master/github-tutorial.pdf)
 * [Work with GitHub](https://github.com/E1039-Collaboration/e1039-wiki/wiki/Work-with-GitHub)
 * [Build your own module](https://github.com/E1039-Collaboration/e1039-wiki/wiki/Build-your-own-module)
