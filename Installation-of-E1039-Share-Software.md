@@ -1,3 +1,8 @@
+The E1039 share software is a set of external programs that are required for the E1039 core software.
+It is handled by [the E1039 share package](https://github.com/E1039-Collaboration/e1039-share) now as of 2019-Sep-19.
+
+# OLD INFO BELOW
+
 We are trying to use some specific software version for minimum verification effort purpose.
 Some of them are already not quite up-to-date.
 We are going to upgrade some of them in the future after verification.
