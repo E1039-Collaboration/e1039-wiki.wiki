@@ -18,6 +18,11 @@ But it is not certain for now whether the script can be successfully executed by
 * The permission of output files might not be proper.
 * A decoding process on the run that you try to redecode might be still running.
 
+If you decode a run that is being taken, you give the 2nd argument "online" to make the decoder wait for new events;
+```
+/data2/e1039/exec-decoder.sh 123 online
+```
+
 # Decoder outputs
 
 | Type | Location |
