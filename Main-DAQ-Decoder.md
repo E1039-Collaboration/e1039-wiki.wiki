@@ -1,6 +1,11 @@
-The Main-DAQ decoder is running on `seaquestdaq01` to decode every run being taken now.  If you find any problem or question, you would be asked to first contact the online software coordinator (Kenichi).  No operation of the decoder process (i.e. execute, kill, etc.) is open to everyone at present, because the file/process permission is likely not properly handled for multiple users.
+The Main-DAQ decoder is running on `seaquestdaq01` to decode every run being taken now.  If you find any problem or question, you would be asked to first contact the online software coordinator (Kenichi).  No operation of the decoder process (i.e. execute, kill, etc.) is open to everyone at present, because the file/process permission is likely not handled properly for multiple users.
 
 You could try the following procedures only if you and the coordinator already agreed to do so.
+
+# How to check whether a run is decoded
+
+The decoding status is shown in [the Run Info page](http://e906-gat6.fnal.gov:8081/data-summary/e1039/run.php).
+If a run is not shown there, the decoder hasn't started on the run.  If the "Decoder End" column doesn't show "Yes" on a run, the decoder is running on the run or has aborted halfway.
 
 # How to (re)decode a run
 
