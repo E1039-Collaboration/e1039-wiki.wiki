@@ -12,3 +12,11 @@ ssh seaquestdaq01.fnal.gov
 But it is not certain for now whether any user can execute it because of the following issues.  If you encounter any error, please let Kenichi know.
 * The permission of output files might not be proper.
 * A decoding process on the run that you try to redecode might be still running.
+
+# Decoder outputs
+
+| Type | Location |
+|----|----|
+| DST | /data2/e1039/dst |
+| Log | /dev/shm/decoder_maindaq |
+| OnlMon | /data2/e1039/onlmon/plots |
