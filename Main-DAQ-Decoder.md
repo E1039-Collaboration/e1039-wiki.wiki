@@ -1,6 +1,6 @@
-The Main-DAQ decoder is running on `seaquestdaq01` to decode every run being taken now.  If you find any problem or question, you would be asked to first contact the online software coordinator (Kenichi).  No operation of the decoder process (i.e. execute, kill, etc.) is open to everyone at present, because the file/process permission by multiple users is not properly handled.
+The Main-DAQ decoder is running on `seaquestdaq01` to decode every run being taken now.  If you find any problem or question, you would be asked to first contact the online software coordinator (Kenichi).  No operation of the decoder process (i.e. execute, kill, etc.) is open to everyone at present, because the file/process permission is likely not properly handled for multiple users.
 
-You could try the following procedures only if you and the coordinator already agree to do so.
+You could try the following procedures only if you and the coordinator already agreed to do so.
 
 # How to (re)decode a run
 
@@ -9,7 +9,7 @@ In order to decode run 123, for example, you can just login to `seaquestdaq01` a
 ssh seaquestdaq01.fnal.gov
 /data2/e1039/exec-decoder.sh 123
 ```
-But it is not certain for now whether any user can execute it because of the following issues.  If you encounter any error, please let Kenichi know.
+But it is not certain for now whether the script can be successfully executed by all users because of the following issues.  If you encounter any error, please let Kenichi know.
 * The permission of output files might not be proper.
 * A decoding process on the run that you try to redecode might be still running.
 
