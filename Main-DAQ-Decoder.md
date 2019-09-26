@@ -7,6 +7,26 @@ You could try the following procedures only if you and the coordinator already a
 The decoding status is shown in [the Run Info page](http://e906-gat6.fnal.gov:8081/data-summary/e1039/run.php).
 If a run is not shown there, the decoder hasn't started on the run.  If the "Decoder End" column doesn't show "Yes" on a run, the decoder is running on the run or has aborted halfway.
 
+When you like to know details, you can login to `seaquestdaq01` and look into the process list, the decoder outputs, etc.
+
+| Type | Location | Note |
+|----|----|----|
+| DST | /data2/e1039/dst | |
+| Log | /dev/shm/decoder_maindaq | Use "tail -f" to monitor a log file in real time. |
+| OnlMon | /data2/e1039/onlmon/plots | |
+
+# How to find & kill a decoding process
+In order to do this on run 123, for example, you can login to `seaquestdaq01` and execute one command as follows:
+```
+ssh seaquestdaq01.fnal.gov
+/data2/e1039/script/kill-decoder.sh 123
+```
+It lists up all relevant processes and ask you whether each process should be killed.  It's safe, since it kills nothing unless you answer 'yes'.
+
+But for now __the kill function works only when executed by kenichi__, because the decoding process is owned by him.  Thus in the future we have to give the root privilege to this script, by either
+* Enabling its SETUID bit (i.e. chown root & chmod u+s), which is simpler, or
+* Allowing a few persons to run it via sudo, which is more secure.
+
 # How to (re)decode a run
 
 In order to decode run 123, for example, you can just login to `seaquestdaq01` and execute one command as follows:
@@ -22,11 +42,3 @@ If you decode a run that is being taken, you give the 2nd argument "online" to m
 ```
 /data2/e1039/exec-decoder.sh 123 online
 ```
-
-# Decoder outputs
-
-| Type | Location |
-|----|----|
-| DST | /data2/e1039/dst |
-| Log | /dev/shm/decoder_maindaq |
-| OnlMon | /data2/e1039/onlmon/plots |
