@@ -8,11 +8,11 @@ Details of each item are described in [DocDB 6851](https://seaquest-docdb.fnal.g
     - Decoder commands for shifter
     - OnlMon subsystem code for expert
     - Analysis code
-1. Record IDs of parameter sets onto DST
+1. ~~Record IDs of parameter sets onto DST~~
 1. Enable everyone (e.g.~shifter) to run \& kill the decoder process
 1. Decide how to handle the info from spill counter, slow control, Scaler DAQ \& Beam DAQ
 1. Bring up the system-status watcher
-1. Establish the procedure for updating the OnlMon subsystem code
+1. ~~Establish the procedure for updating the OnlMon subsystem code~~
 
 ## Desired
 1. Decide to use the shifter log or not
