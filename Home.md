@@ -7,6 +7,10 @@
 
 If a topic is listed here, everyone who works on the topic is expected to first read the document linked.
 
+* Online data handling
+    - [Slow control of target](https://wiki.shanti.virginia.edu/display/General/Slow+Controls+Software)
+    - Slow control (except target)
+    - Status monitor
 * [Online analysis](https://github.com/E1039-Collaboration/e1039-analysis/tree/master/AnaRealDst) = Analysis of real data
     - [Management of Online-Monitor program](https://github.com/E1039-Collaboration/e1039-core/tree/master/online/onlmonserver)
 * [Offline analysis](https://github.com/E1039-Collaboration/e1039-analysis/tree/master/SimChainDev) = Generation & analysis of simulated data
