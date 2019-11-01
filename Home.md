@@ -13,7 +13,9 @@ If a topic is listed here, everyone who works on the topic is expected to first 
     - Status monitor
 * [Online analysis](https://github.com/E1039-Collaboration/e1039-analysis/tree/master/AnaRealDst) = Analysis of real data
     - [Management of Online-Monitor program](https://github.com/E1039-Collaboration/e1039-core/tree/master/online/onlmonserver)
-* [Offline analysis](https://github.com/E1039-Collaboration/e1039-analysis/tree/master/SimChainDev) = Generation & analysis of simulated data
+* Offline analysis = Generation & analysis of simulated data
+    - [Analysis code](https://github.com/E1039-Collaboration/e1039-analysis/tree/master/SimChainDev)
+    - Offline version of e1039-core
 * [Job submission to grid](https://github.com/E1039-Collaboration/e1039-wiki/wiki/Submit-jobs-to-the-grid)
 * Installation of E1039 software framework
     - E1039 resource
