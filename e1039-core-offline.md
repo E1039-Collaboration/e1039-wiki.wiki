@@ -38,3 +38,4 @@ Managed by the offline-software expert (Abi).  Below is the (yet suggested) proc
 
 Note:
 * The number/size of files on the CVMFS area is limited.  So we should/can not put every pull-requested version in it.
+* There is a way (command) to instantly update the CVMFS area.  We could use it to control the update timing.
