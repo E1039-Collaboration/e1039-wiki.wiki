@@ -20,7 +20,7 @@ Practically
 
 ## Version Control
 
-Managed by the offline-software expert (Abi).
+Managed by the offline-software expert (Abi).  Below is the (yet suggested) procedure for updating the version.
 
 1. Decide (or be asked) to update the version when a GitHub pull request is merged.
 1. Execute the following command on `spinquestgpvm01`;
@@ -33,8 +33,8 @@ Managed by the offline-software expert (Abi).
 1. Announce to E1039 ML that the default version will change, and wait for one day (or longer if someone wants).
 1. Change the default version by the following command;
     ```
-    /e906/app/software/osg/software/e1039/script/build-osg-e1039-core.sh -d pr.62`
+    /e906/app/software/osg/software/e1039/script/build-osg-e1039-core.sh -d pr.62
     ```
 
-Notes:
+Note:
 * The number/size of files on the CVMFS area is limited.  So we should/can not put every pull-requested version in it.
