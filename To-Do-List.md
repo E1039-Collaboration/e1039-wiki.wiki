@@ -33,8 +33,8 @@ Details of each item are described in [DocDB 6851](https://seaquest-docdb.fnal.g
 * ~~Implement E1039 Vertex Generator~~
 * Set up the correct target geometry
 * Update the insensitive subsystem for E1039
-* Make simulation conditions flexible in tracker and analyzer
-    - Trigger condition ... using no roadset, a new roadset, etc.
+* Remove from the tracker the trigger-road matching and create a calibrator for it.
+    - Other functions to be factored out??
 
 ## Future Tasks
 * Import E906 Physics Generator
