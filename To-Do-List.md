@@ -5,7 +5,7 @@ Details of each item are described in [DocDB 6851](https://seaquest-docdb.fnal.g
 
 ## Mandatory by the start of beam time
 1. Documentation for shifter & subsystem expert
-    - Decoder commands for shifter
+    - Decoder commands for a shifter
     - ~~OnlMon subsystem code for expert~~
     - Analysis code
 1. ~~Record IDs of parameter sets onto DST~~
@@ -27,18 +27,19 @@ Details of each item are described in [DocDB 6851](https://seaquest-docdb.fnal.g
 ## Short-Term Goal
 * Construct a realistic E1039 configuration in the simulation 
 * And evaluate the anticipated accuracy of our Drell-Yan asymmetry measurement
-* By the end of year 2019.
+* By the end of the year 2019.
 
 ## Urgent Tasks
-* ~~Implement E1039 Vertex Generator~~
-* Set up the correct target geometry
-* Update the insensitive subsystem for E1039
-* Remove from the tracker the trigger-road matching and create a calibrator for it.
+* ~~Implement E1039 Vertex Generator~~ (Abinash)
+* Set up the correct target geometry (?)
+* Update the insensitive subsystem for E1039 (Abinash)
+* Remove from the tracker the trigger-road matching and create a calibrator for it. (Kenichi)
     - Other functions to be factored out??
 
 ## Future Tasks
-* Import E906 Physics Generator
+* Import E906 Physics Generator (work in progress, Abinash) 
 * Optimize cuts for the new target position
 * Implement a finite efficiency and resolution into the digitizer
-* Implement a Minimum Bias generator (which needs more faster version with filters, eg. Event filtering)
+* Implement a Minimum Bias generator (which needs a faster version with filters, eg. Event filtering)
 * Improve the running speed of the tracking
+* Detector Alignment 
