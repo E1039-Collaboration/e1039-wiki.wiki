@@ -14,7 +14,7 @@ It shows the monitor summary at [http://e906-gat6.fnal.gov:8081/SpinQuestDAQStat
 * The main script is `/data2/e1039/daq/slowcontrols/status_monitor/status_monitor.py`.
     - It must be executed by `e1039daq` on `e1039scrun`.
     - It *will* be auto-launched by `/data2/e1039/daq/slowcontrols/scripts/slowControlMasterLoop.sh`.
-    - It is launched by `nohup /data2/e1039/daq/slowcontrols/status_monitor/status_monitor.py &>/dev/null &` for now.
+    - For now it is sometimes manually launched by `nohup /data2/e1039/daq/slowcontrols/status_monitor/status_monitor.py &>/dev/null &`.
 * The monitoring results (= HTML files) are outputted to `/data2/e1039_data/status_monitor/html`.
 * `e906-gat6:/var/www/html/SpinQuestDAQStatus` is a symbolic link to the output directory.
 
