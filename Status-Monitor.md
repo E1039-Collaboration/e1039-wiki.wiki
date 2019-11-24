@@ -1,0 +1,26 @@
+# Status Monitor
+
+It is the centralized monitor about the statuses of various online components in E1039.
+It shows the monitor summary at [http://e906-gat6.fnal.gov:8081/SpinQuestDAQStatus/](http://e906-gat6.fnal.gov:8081/SpinQuestDAQStatus/).
+
+## For Shift Crew
+
+* No shift-crew task is defined yet, but just in general...
+* All red messages (errors) must be resolved immediately.
+* All yellow messages (warning) must be recorded to elog.
+
+## System Structure
+
+* The main script is `/data2/e1039/daq/slowcontrols/status_monitor/status_monitor.py`.
+    - It must be executed by `e1039daq` on `e1039scrun`.
+    - It *will* be auto-launched by `/data2/e1039/daq/slowcontrols/scripts/slowControlMasterLoop.sh`.
+    - It is launched by `nohup /data2/e1039/daq/slowcontrols/status_monitor/status_monitor.py &>/dev/null &` for now.
+* The monitoring results (= HTML files) are outputted to `/data2/e1039_data/status_monitor/html`.
+* `e906-gat6:/var/www/html/SpinQuestDAQStatus` is a symbolic link to the output directory.
+
+## To-Do Items
+
+* More components will be added.
+* Kenichi doesn't prefer using `/data2` because the monitoring output is temporal and frequent, which causes extra I/O.  A web server on `e1039scrun` should be better.
+* The drawing speed of the HTML page is too slow.
+
