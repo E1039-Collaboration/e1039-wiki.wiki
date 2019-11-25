@@ -19,9 +19,27 @@ It shows the monitor summary at [http://e906-gat6.fnal.gov:8081/SpinQuestDAQStat
 * The monitoring results (= HTML files) are outputted to `/data2/e1039_data/status_monitor/html`.
 * `e906-gat6:/var/www/html/SpinQuestDAQStatus` is a symbolic link to the output directory.
 
+## Components
+
+* Inherited from E906
+    - Status monitor script
+    - Disk space
+    - Main DAQ
+    - Spill counter script
+* Will be inherited from E906
+    - FMag, KMag
+    - Beam DAQ
+    - Scaler DAQ
+    - Scaler-DAQ decoder
+* Will _not_ be inherited from E906
+    - Slowcontrol script ... it should be able to be monitored by its own viewer
+* Will be newly created
+    - Target
+    - Others??
+
 ## To-Do Items
 
-* More components will be added.
+* Decide which components should be added further.
 * Kenichi doesn't prefer using `/data2` because the monitoring output is temporal and frequent, which causes extra I/O.  A web server on `e1039scrun` should be better.
 
 
