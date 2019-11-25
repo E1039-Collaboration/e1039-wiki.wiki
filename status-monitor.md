@@ -6,6 +6,7 @@ It shows the monitor summary at [http://e906-gat6.fnal.gov:8081/SpinQuestDAQStat
 ## For Shift Crew
 
 * No shift-crew task is defined yet, but just in general...
+* A false error or warning sometimes appear in a spill or two.  Such can be ignored.
 * All red messages (errors) must be resolved immediately.
 * All yellow messages (warning) must be recorded to elog.
 
@@ -22,5 +23,5 @@ It shows the monitor summary at [http://e906-gat6.fnal.gov:8081/SpinQuestDAQStat
 
 * More components will be added.
 * Kenichi doesn't prefer using `/data2` because the monitoring output is temporal and frequent, which causes extra I/O.  A web server on `e1039scrun` should be better.
-* The drawing speed of the HTML page is too slow.
+
 
