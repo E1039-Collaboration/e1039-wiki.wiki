@@ -5,11 +5,11 @@ Details of each item are described in [DocDB 6851](https://seaquest-docdb.fnal.g
 
 ## Mandatory by the start of beam time
 1. Documentation for shifter & subsystem expert
-    - Decoder commands for a shifter
+    - ~~Decoder commands for a shifter~~
     - ~~OnlMon subsystem code for expert~~
     - Analysis code
 1. ~~Record IDs of parameter sets onto DST~~
-1. Enable everyone (e.g.~shifter) to run & kill the decoder process
+1. ~~Enable everyone (e.g.~shifter) to run & kill the decoder process~~
 1. ~~Decide how to handle the info from spill counter, slow control, Scaler DAQ & Beam DAQ~~
     - Main DAQ receives spill ID from `spillcounter.py` (as done in E906).
     - Main DAQ does _not_ receive any info from slow control, Scaler DAQ nor Beam DAQ.  All info is accessible in the analysis level via the e1039-core package.
