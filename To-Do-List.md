@@ -10,8 +10,10 @@ Details of each item are described in [DocDB 6851](https://seaquest-docdb.fnal.g
     - Analysis code
 1. ~~Record IDs of parameter sets onto DST~~
 1. Enable everyone (e.g.~shifter) to run & kill the decoder process
-1. Decide how to handle the info from spill counter, slow control, Scaler DAQ & Beam DAQ
-1. Bring up the system-status watcher
+1. ~~Decide how to handle the info from spill counter, slow control, Scaler DAQ & Beam DAQ~~
+    - Main DAQ receives spill ID from `spillcounter.py` (as done in E906).
+    - Main DAQ does _not_ receive any info from slow control, Scaler DAQ nor Beam DAQ.  All info is accessible in the analysis level via the e1039-core package.
+1. ~~Bring up the system-status watcher~~
 1. ~~Establish the procedure for updating the OnlMon subsystem code~~
 
 ## Desired
