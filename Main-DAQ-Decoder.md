@@ -16,16 +16,14 @@ When you like to know details, you can login to `seaquestdaq01` and look into th
 | OnlMon | /data2/e1039/onlmon/plots | |
 
 # How to find & kill a decoding process
-In order to do this on run 123, for example, you can login to `seaquestdaq01` and execute one command as follows:
+In order to do this on run 123, for example, you can login to `seaquestdaq01` as `e1039daq` and execute one command as follows:
 ```
-ssh seaquestdaq01.fnal.gov
-/data2/e1039/script/kill-decoder.sh 123
+ssh -l e1039daq seaquestdaq01.fnal.gov
+sudo /data2/e1039/script/kill-decoder.sh 123
 ```
 It lists up all relevant processes and ask you whether each process should be killed.  It's safe, since it kills nothing unless you answer 'yes'.
 
-But for now __the kill function works only when executed by kenichi__, because the decoding process is owned by him.  Thus in the future we have to give the root privilege to this script, by either
-* Enabling its SETUID bit (i.e. chown root & chmod u+s), which is simpler, or
-* Allowing a few persons to run it via sudo, which is more secure.
+But for now __no one is allowed to login as `e1039daq`__, and Kenichi is using his account to manage all decoding processes.  Note that the sudo command above has been already configured properly in `/etc/sudoers.d/maindaq-decoder`.
 
 # How to (re)decode a run
 
