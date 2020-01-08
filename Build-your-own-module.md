@@ -1,3 +1,5 @@
+[Slow control of target](https://wiki.shanti.virginia.edu/display/General/Slow+Controls+Software)
+
 ### Read and create node
 
 ```c++
