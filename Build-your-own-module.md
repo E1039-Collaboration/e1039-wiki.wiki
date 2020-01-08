@@ -1,4 +1,4 @@
-[Simple example of building your own analysis module](https://github.com/E1039-Collaboration/e1039-tutorial/tree/master/AnaTutorial)
+* [Simple example of building your own analysis module](https://github.com/E1039-Collaboration/e1039-tutorial/tree/master/AnaTutorial)
 
 ### Read and create node
 
