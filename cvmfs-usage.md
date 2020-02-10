@@ -25,10 +25,11 @@ We should place _no_ source nor build file in it.
 The CVMFS area is auto-synchronized once per day.
 You can usually wait for it.
 
-When you immediately need the CVMFS area to be updated,
+When you immediately need the CVMFS area to be synchronized,
 you could execute the following script on `spinquestgpvm01`;
 ```
 /e906/app/software/script/update-cvmfs-area.sh
 ```
-To do that, your account has to be authorized to login to `oasiscfs02.fnal.gov` as `cvmfsseaquest`.
-The authorization should be made by our computing administrator (Andrew).
+Before you do that for the 1st time,
+you have to ask our computing administrator (Andrew) to grant `ssh cvmfsseaquest@oasiscfs02.fnal.gov` to your account.
+ 
