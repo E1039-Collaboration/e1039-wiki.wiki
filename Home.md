@@ -16,6 +16,7 @@ If a topic is listed here, everyone who works on the topic is expected to first 
 * Offline analysis = Generation & analysis of simulated data
     - [Analysis code](https://github.com/E1039-Collaboration/e1039-analysis/tree/master/SimChainDev)
     - [[Offline version of e1039-core|e1039-core-offline]]
+    - [[How to use CVMFS directory|cvmfs-usage]]
 * [Job submission to grid](https://github.com/E1039-Collaboration/e1039-wiki/wiki/Submit-jobs-to-the-grid)
     - [Usage of Disk Storage](https://cdcvs.fnal.gov/redmine/projects/fife/wiki/Understanding_storage_volumes)
 * Installation of E1039 software framework
