@@ -6,6 +6,16 @@ We should keep the amount of files on CVMFS as little as possible,
 because the disk space and the I/O speed of CVMFS are quite limited. 
 We should place _no_ source nor build file in it. 
 
+## Group-Level Directories Used in SpinQuest
+
+The "resource", "share" and "core" packages are available in the group-level directories.  User can/should use them unless one needs a modified version.
+
+| Directory | Location |
+| ---- | ---- |
+| Working | `/e906/app/software/osg/software/e1039` |
+| CVMFS   | `/cvmfs/seaquest.opensciencegrid.org/seaquest/software/e1039` |
+
+
 ## User-Level Directories Used in SpinQuest
 
 | Directory | Location |
@@ -13,12 +23,23 @@ We should place _no_ source nor build file in it.
 | Working | `/e906/app/software/osg/users` |
 | CVMFS   | `/cvmfs/seaquest.opensciencegrid.org/seaquest/users` |
 
-## Usage
+### Usage
 
 1. Create your directory under the working directory, using your account name.
-1. Place your files in it.
+1. Place your files in the working directory.  
+   For example you can set the installation directory of your core/analysis packages to the working directory and build them.
 1. Synchronize the working directory to the CVMFS directory automatically or manually.  See details in the next section.
-1. Configure your grid job so as to access the files in the CVMFS (not working) directory.
+1. Configure your grid job so as to access the files in the CVMFS (not working) directory.  
+   In `gridrun.sh`, for example, 
+    * Source your core package in the working directory instead of the default, e.g.
+        ```
+        source /cvmfs/seaquest.opensciencegrid.org/seaquest/users/<usr>/<core dir>/this-core.sh
+        ```
+    * Set the environmental variables for your analysis package, e.g. 
+        ```
+        export   LD_LIBRARY_PATH=/cvmfs/seaquest.opensciencegrid.org/seaquest/users/<usr>/<analysis dir>/lib:$LD_LIBRARY_PATH
+        export ROOT_INCLUDE_PATH=/cvmfs/seaquest.opensciencegrid.org/seaquest/users/<usr>/<analysis dir>/include:$ROOT_INCLUDE_PATH
+        ```
 
 ## Synchronization
 
