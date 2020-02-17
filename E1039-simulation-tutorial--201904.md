@@ -24,7 +24,7 @@ cd /e906/app/users/$USER/tutorial1904
 source the setup macro
 
 ```
-source /e906/app/users/yuhw/setup.sh
+source /e906/app/software/osg/software/e1039/this-e1039.sh
 ```
 
 
