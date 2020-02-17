@@ -31,7 +31,7 @@ git push origin master  # send the update to GitHub analysis repository
 
 E1039 uses git for code management. It is hosted by [github.com](https://github.com/) under the [E1039-collaboration](https://github.com/E1039-Collaboration/) organization.
 
-- [**e1039-analysis**](https://github.com/E1039-Collaboration/e1039-analysis): which contains the analysis modules. Everyone who is a collaborator (To join, email [Haiwang Yu](mailto:yuhw.pku@gmail.com) your GitHub username) can update this repository directly.
+- [**e1039-analysis**](https://github.com/E1039-Collaboration/e1039-analysis): which contains the analysis modules. Everyone who is a collaborator (To join, email [Abinash Pun](mailto:abipun@nmsu.edu) your GitHub username) can update this repository directly.
 - [**e1039-core**](https://github.com/E1039-Collaboration/e1039-core/): which contains the framework, the G4 simulation and the Event library to read raw data. Please follow [this procedure](GitHub%20Coresoftware%20Update%20Procedures) to update coresoftware via mechanism called Pull Requests.
 
 To fetch them for the first time use one of the follow commands:
