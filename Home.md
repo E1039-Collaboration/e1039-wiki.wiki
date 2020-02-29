@@ -15,7 +15,6 @@ elif [ -e /data2/e1039/this-e1039.sh ] ; then
     source /data2/e1039/this-e1039.sh
 fi
 ```
-(i.e. `e1039-resource`, `e1039-share`, `e1039-core`)
 
 ## Key Documents
 
