@@ -1,7 +1,21 @@
 # Welcome to the E1039 software wiki!
 
-## Usage
+## Wiki Usage
 * You can search for words in this Wiki page by entering the words like "in:body your search words" in the top left box.
+
+## Standard E1039 Software Environment
+
+The standard version of the E1039 software framework is available on all E1039 servers.
+It includes ROOT, GEANT4, LHAPDF, PYTHIA8 and E1039-specific programs.
+You can use them _by writing the following commands in your `~/.bashrc` file_ or manually executing them;
+```
+if [ -e /e906/app/software/osg/software/e1039/this-e1039.sh ] ; then 
+    source /e906/app/software/osg/software/e1039/this-e1039.sh
+elif [ -e /data2/e1039/this-e1039.sh ] ; then
+    source /data2/e1039/this-e1039.sh
+fi
+```
+(i.e. `e1039-resource`, `e1039-share`, `e1039-core`)
 
 ## Key Documents
 
