@@ -27,7 +27,7 @@ If a topic is listed here, everyone who works on the topic is expected to first 
 * [Online analysis](https://github.com/E1039-Collaboration/e1039-analysis/tree/master/AnaRealDst) = Analysis of real data
     - [Management of Online-Monitor program](https://github.com/E1039-Collaboration/e1039-core/tree/master/online/onlmonserver)
 * Offline analysis = Generation & analysis of simulated data
-    - [Get Started](https://github.com/E1039-Collaboration/e1039-wiki/wiki/Get Started on SpinQuest Simulation)
+    - [Get Started](https://github.com/E1039-Collaboration/e1039-wiki/wiki/Get-Started-on-SpinQuest-Simulation)
     - [Analysis code](https://github.com/E1039-Collaboration/e1039-analysis/tree/master/SimChainDev)
     - [[Offline version of e1039-core|e1039-core-offline]]
     - [[How to use CVMFS directory|cvmfs-usage]]
