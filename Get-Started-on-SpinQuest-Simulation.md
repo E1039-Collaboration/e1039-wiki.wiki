@@ -16,3 +16,22 @@ login to a submitter node
 ```
 ssh -Y <usr>@spinquestgpvm01.fnal.gov
 ```
+
+source the setup macro to set up the environments
+
+```
+source /e906/app/software/osg/software/e1039/this-e1039.sh
+```
+
+Checkout out analysis repository from our GitHub page
+
+```
+git clone https://github.com/E1039-Collaboration/e1039-analysis.git
+```
+Run the simulation + reconstruction macro
+```
+cd e1039-analysis/SimChainDev/
+root -l Fun4Sim.C\(100\)
+```
+
+
