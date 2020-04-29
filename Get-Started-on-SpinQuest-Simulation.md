@@ -33,5 +33,7 @@ To access those machines, please start with [obtaining a Fermilab computing acco
     cd e1039-analysis/SimChainDev/
     root -l Fun4Sim.C\(100\)
     ```
-
+    You will see several root output files.
+    'trk_eval.root' contains evaluation output from the [TrkEval](https://e1039-collaboration.github.io/e1039- 
+    doc/de/d2f/classTrkEval.html) module.
 
