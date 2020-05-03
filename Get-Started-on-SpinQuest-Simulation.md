@@ -38,4 +38,6 @@ To access those machines, please start with [obtaining a Fermilab computing acco
 ## Week 1 Checklist: 
 1. [GitHub tutorial](https://github.com/E1039-Collaboration/e1039-wiki/wiki/Work-with-GitHub)
 1. Fun4All and Simulation tutorial
+    -Most Recent Tutorial
+    -Earlier Tutorial by Haiwang
 1. Build your own analysis module
