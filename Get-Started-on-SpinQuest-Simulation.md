@@ -36,6 +36,6 @@ To access those machines, please start with [obtaining a Fermilab computing acco
     You will see several root output files.
     'trk_eval.root' contains evaluation output from the [TrkEval](https://e1039-collaboration.github.io/e1039-doc/de/d2f/classTrkEval.html) module. 
 ## Week 1 Checklist: 
-1. GitHub tutorial
+1. [GitHub tutorial](https://github.com/E1039-Collaboration/e1039-wiki/wiki/Work-with-GitHub)
 1. Fun4All and Simulation tutorial
 1. Build your own analysis module
