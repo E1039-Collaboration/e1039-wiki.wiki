@@ -39,5 +39,5 @@ To access those machines, please start with [obtaining a Fermilab computing acco
 1. [GitHub tutorial](https://github.com/E1039-Collaboration/e1039-wiki/wiki/Work-with-GitHub)
 1. Fun4All and Simulation tutorial
     - Most Recent Tutorial
-    - Earlier Tutorial by Haiwang
+    - [Earlier Tutorial] (https://github.com/E1039-Collaboration/e1039-wiki/wiki/E1039-simulation-tutorial--201904)
 1. Build your own analysis module
