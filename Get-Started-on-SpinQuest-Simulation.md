@@ -38,6 +38,6 @@ To access those machines, please start with [obtaining a Fermilab computing acco
 ## Week 1 Checklist: 
 1. [GitHub tutorial](https://github.com/E1039-Collaboration/e1039-wiki/wiki/Work-with-GitHub)
 1. Fun4All and Simulation tutorial
-    - Most Recent Tutorial ([DocDB-7370 presentation](https://seaquest-docdb.fnal.gov/cgi-bin/private/RetrieveFile?docid=7370&filename=E1039_simulation_17Feb2020.pdf&version=1)), DocDB-7373 (zoom video))
+    - Most Recent Tutorial ([DocDB-7370 presentation](https://seaquest-docdb.fnal.gov/cgi-bin/private/RetrieveFile?docid=7370&filename=E1039_simulation_17Feb2020.pdf&version=1)), ([DocDB-7373 zoom video])(https://seaquest-docdb.fnal.gov/cgi-bin/private/ShowDocument)
     - [Earlier Tutorial](https://github.com/E1039-Collaboration/e1039-wiki/wiki/E1039-simulation-tutorial--201904)
 1. [Build your own analysis module](https://github.com/E1039-Collaboration/e1039-wiki/wiki/Build-your-own-module)
