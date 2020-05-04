@@ -40,4 +40,5 @@ To access those machines, please start with [obtaining a Fermilab computing acco
 1. Fun4All and Simulation tutorial
     - Most Recent Tutorial ([DocDB-7370 presentation](https://seaquest-docdb.fnal.gov/cgi-bin/private/RetrieveFile?docid=7370&filename=E1039_simulation_17Feb2020.pdf&version=1)), ([DocDB-7373 zoom video](https://seaquest-docdb.fnal.gov/cgi-bin/private/RetrieveFile?docid=7373&filename=E1039_Analysis_Tutorial.mp4&version=1))
     - [Earlier Tutorial](https://github.com/E1039-Collaboration/e1039-wiki/blob/master/fun4all-tutorial.pdf)
+1. Simulation Chain
 1. [Build your own analysis module](https://github.com/E1039-Collaboration/e1039-wiki/wiki/Build-your-own-module)
