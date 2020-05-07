@@ -5,7 +5,7 @@
 We choose to host our [main repository on GitHub](https://github.com/E1039-Collaboration). A few steps to get you started there in order to receive and update software:
 
 1. [Sign up a GitHub account](https://github.com/join): so they know who you are.
-2. Email [Haiwang Yu](mailto:yuhw.pku@gmail.com) your GitHub username: so we know that this account belong to you. Then we will invite you to join the [E1039 collaboration on GitHub](https://github.com/E1039-Collaboration) and grant write access of the analysis repository to your account.
+2. Email [Abinash Pun](mailto:abipun@nmsu.edu) your GitHub username: so we know that this account belong to you. Then we will invite you to join the [E1039 collaboration on GitHub](https://github.com/E1039-Collaboration) and grant write access of the analysis repository to your account.
 3. [Optional]: [Send your SSH public key to GitHub](https://help.github.com/articles/generating-ssh-keys/#step-4-add-your-ssh-key-to-your-account): talk to GitHub without bothering with username/password again by using the [SSH keys](https://help.github.com/articles/generating-ssh-keys/)
 
 ## local (e.g. at seaquestgpvm) setup
