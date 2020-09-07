@@ -2,11 +2,12 @@
 
 A data file here means a binary file that is too large to be included in a set of user-level analysis codes, namely a real or simulated DST file.
 In most cases it is properly handled by the scripts and macros under `e1039-analysis` by default.
-This page explains special cases that need special handling by each user.
+This page explains special cases that need an extra handling by each user.
 
 ## Input Data File
 
 Below is an appropriate procedure for inputting the real DST file to analysis as of 2020-September-07.
+The collaboration had better establish a better procedure when this access case is required more frequently.
 
 1. Suppose we read a real DST file, `/data2/e1039/dst/run_001795_spin.root`, for example.
 1. Copy the file to `/pnfs/e1039/scratch/$USER/dst`.
