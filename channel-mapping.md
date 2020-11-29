@@ -1,6 +1,9 @@
 # How to Update Channel Mapping
 
-The channel mapping here defines the ID relation between readout channel and detector element.  The concept of the (current) channel mapping is described in [DocDB 5497](https://seaquest-docdb.fnal.gov/cgi-bin/private/ShowDocument?docid=5497).  This page materially explains how to update the channel mapping.
+The channel mapping here defines the ID relation between readout channel and detector element. 
+The concept of the (current) channel mapping is described in [DocDB 5497](https://seaquest-docdb.fnal.gov/cgi-bin/private/ShowDocument?docid=5497). 
+This page materially explains how to update the channel mapping. 
+The update operation is usually done by the online software manager, but can be done by subsystem expert.
 
 ## Taiwan TDC
 
@@ -14,7 +17,11 @@ Below are all the subsystems using Taiwan TDC.
 | Chamber   | `/data2/chambers/mapping/channel_mapping` |
 | Prop Tube | ?? |
 
-### Formats of Mapping Files
+### Format of Mapping Info
+
+There are several steps in managing the mapping info. 
+The format of the mapping info varies with the steps in order to absorb the difference between subsystems.
+
 - `OrgSub`: It is the original info on the mapping of each subsystem.  It is managed by its expert, together with all past versions, change logs and applicable run ranges.  Any format is fine, which can contain extra fields such as cable ID.  
 - `TsvSub`: It contains only the five fields (i.e. ROC, TDC, channel, detector, element) separated by tab.  There should be a script per subsystem that converts an `OrgSub` file to a `TsvSub` file. 
 - `TsvAll`: It contains the mapping of all subsystems.  There is a script to create it by merging `TsvSub` of all subsystems.
@@ -22,11 +29,12 @@ Below are all the subsystems using Taiwan TDC.
 
 ### Mapping Name
 
-`TsvAll` must be given a unique name (or ID).  It can be any string but is usually a 10-digit number as "[year][month][day][serial]".
+`TsvAll` must be given a unique name (or ID). 
+It can be any string but is usually a 10-digit number as "[year][month][day][serial]".
 
 ### Update Procedure
 
-We assume, as an example, the name of the latest mapping is `2020012301` and that of the new one is `2020113001`.
+We assume, as an example, the name of the latest mapping is `2020012301` and that of the new one you are creating is `2020113001`.
 
 1. Create a new `OrgSub` file and convert it to `TsvSub`.  The procedure should be documented per subsystem.
 1. Create a directory for the new mapping, by copying the previous one:
@@ -39,7 +47,7 @@ We assume, as an example, the name of the latest mapping is `2020012301` and tha
     cd 2020113001
     cp -p /path/to/cham.tsv sub/
     ````
-1. Edit `00readme.txt` to explain the update.
+1. Edit `00readme.txt` to explain the change you made.
 1. Create `TsvAll`: 
     ````
     ./merge.sh
