@@ -34,10 +34,10 @@ If a topic is listed here, everyone who works on the topic is expected to first 
 * [Job submission to grid](https://github.com/E1039-Collaboration/e1039-wiki/wiki/Submit-jobs-to-the-grid)
     - [Data file on GRID](https://github.com/E1039-Collaboration/e1039-wiki/wiki/data-file-on-grid)
     - [Usage of Disk Storage](https://cdcvs.fnal.gov/redmine/projects/fife/wiki/Understanding_storage_volumes)
-* Installation of E1039 software framework
+* Installation and update of E1039 software framework
     - E1039 resource
-    - [E1039 share](https://github.com/E1039-Collaboration/e1039-wiki/wiki/Installation-of-E1039-Share-Software)
-    - [E1039 core](https://github.com/E1039-Collaboration/e1039-core)
+    - [Offline share directory](https://github.com/E1039-Collaboration/e1039-wiki/wiki/e1039-share-offline)
+    - [Offline core directory](https://github.com/E1039-Collaboration/e1039-wiki/wiki/e1039-core-offline)
 
 
 ## Quick links
