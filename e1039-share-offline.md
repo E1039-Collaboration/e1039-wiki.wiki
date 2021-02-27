@@ -1,5 +1,19 @@
 The E1039 share software is a set of external programs that are required for the E1039 core software.
 It is handled by [the E1039 share package](https://github.com/E1039-Collaboration/e1039-share) now as of 2019-Sep-19.
+The package is available at `/e906/app/software/osg/software/e1039/share` for offline analysis.
+This page describes how the offline share directory is managed.
+
+# Prerequisite
+
+The share software requires that a set of system-level (i.e. YUM in Scientific Linux) packages are installed, as listed in `00_yum.sh` of `e1039-share`.
+The required packages are included in the E1039 Docker image (`e1039-docker`) and thus the automatically-generated Singularity image on CVMFS.
+The share software has to be built in the Singularity environment.
+
+# Procedure
+
+The offline share directory has to be updated by the offline software manager when `e1039-docker` or `e1039-share` is modified.
+Most of the update operations are automated by `/e906/app/software/osg/software/e1039/script/build-osg-e1039-share.sh`.
+You have to understand all the contents when executing it.
 
 # OLD INFO BELOW
 
