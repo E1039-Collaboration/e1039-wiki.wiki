@@ -53,4 +53,17 @@ you could execute the following script on `spinquestgpvm01`;
 ```
 Before you do that for the 1st time,
 you have to ask our computing administrator (Andrew) to grant `ssh cvmfsseaquest@oasiscfs02.fnal.gov` to your account.
- 
+
+### Trouble Shooting
+
+When an error happens, you should first log in to the server and look into the log file;
+```
+ssh cvmfsseaquest@oasiscfs01.fnal.gov
+less logs/sync-cvmfs-seaquest.log
+```
+
+- Error `Repository seaquest.opensciencegrid.org is already in a transaction`.
+
+    It is possible that a transaction process was not finished cleanly.  This command could fix it; `cvmfs_server abort seaquest.opensciencegrid.org`.
+
+- t.b.a.
