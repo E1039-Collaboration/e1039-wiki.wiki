@@ -4,6 +4,7 @@ All mandatory tasks should be listed elsewhere, with timeline.
 # Technical Topics
 
 * Stop using SRecEvent (in kTracker).
+    * Separate the reco. status to tracking and vertexing.
 * Set up the more-realistic target geometry, including more objects.
 * Factor out functions of kTracker into separated SubsysReco modules.
     * Functions that are useful for other analyses.
