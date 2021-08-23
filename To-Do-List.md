@@ -1,10 +1,34 @@
 This page collects software-related tasks that are not mandatory at present but desired/wished to be resolved.
 All mandatory tasks should be listed elsewhere, with timeline.
 
+# Technical Topics
+
 * Stop using SRecEvent (in kTracker).
 * Set up the more-realistic target geometry, including more objects.
 * Factor out functions of kTracker into separated SubsysReco modules.
     * Functions that are useful for other analyses.
+    * `EventReducer`?
+    * `SQReco::enable_eval` is not in use?
 * Remove from `Fun4Sim.C` the parameters that are rarely changed from their default value.
 * Make a variable for the position of the collimator.
-    * Instead of `target_coil_pos_z - 302.36` in `Fun4Sim.C`.
+    * `collimator_pos_z`, instead of `target_coil_pos_z - 302.36` in `Fun4Sim.C`.
+
+# Physics Topics
+
+1. Study the method of the BG TSSA correction
+    * Suppose we use the mass side bands (ex: 1.5-2.5 & 4.0-5.0 GeV) to estimate and correct the BG TSSA.
+    * Generate and reconstruct J/psi, psi' and D-Y.
+    * Assume an arbitrary size of TSSA to each process based on the truth kinematics.
+    * Try to carry out the BG correction and extract the assumed size of J/psi TSSA.
+1. Study the dependence of the inefficiency on the beam intensity and the dimuon angle
+    * Suppose the inefficiency in our measurement will be cancelled out in TSSA (between spin up and down).
+    * Generate and reconstruct J/psi
+    * Give an arbitrary size of inefficiency as the event weight, as functions of the beam intensity and the dimuon angle.
+      The beam intensity can be assigned to each event at random.
+    * Compare the truth value of J/psi TSSA (which is assumed based on the truth kinematics) and the reco. value.
+1. Study the effect of background hits
+    * The hit embedding method will be available soon.
+    * Great if many people test it.
+
+
+
