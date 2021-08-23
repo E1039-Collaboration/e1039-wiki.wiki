@@ -10,8 +10,8 @@ All mandatory tasks should be listed elsewhere, with timeline.
     * `EventReducer`?
     * `SQReco::enable_eval` is not in use?
 * Remove from `Fun4Sim.C` the parameters that are rarely changed from their default value.
-* Make a variable for the position of the collimator.
-    * `collimator_pos_z`, instead of `target_coil_pos_z - 302.36` in `Fun4Sim.C`.
+    * The parameters for `PHG4Reco`.
+    * A proper default value of `collimator_pos_z` in `G4_Beamline.C`, instead of `target_coil_pos_z - 302.36` in `Fun4Sim.C`.
 
 # Physics Topics
 
