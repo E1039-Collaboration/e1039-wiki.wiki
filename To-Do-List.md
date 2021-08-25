@@ -1,5 +1,7 @@
 This page collects software-related tasks that are not mandatory at present but desired/wished to be resolved.
 All mandatory tasks should be listed elsewhere, with timeline.
+If you have any task candidate, you can add it to this list.
+If you are interested in resolving any task, you can work on it or ask Kenichi about the detail.
 
 # Technical Topics
 
@@ -25,12 +27,12 @@ All mandatory tasks should be listed elsewhere, with timeline.
     * Generate and reconstruct J/psi, psi' and D-Y.
     * Assume an arbitrary size of TSSA to each process based on the truth kinematics.
     * Try to carry out the BG correction and extract the assumed size of J/psi TSSA.
-1. Study the dependence of the inefficiency on the beam intensity and the dimuon angle
+1. Study the dependence of the measurement inefficiency on the beam intensity and the muon hit position
     * Suppose the inefficiency in our measurement will be cancelled out in TSSA (between spin up and down).
     * Generate and reconstruct J/psi
-    * Give an arbitrary size of inefficiency as the event weight, as functions of the beam intensity and the dimuon angle.
+    * Give an arbitrary size of inefficiency as the event weight, as functions of the beam intensity and the muon hit position.
       The beam intensity can be assigned to each event at random.
-    * Compare the truth value of J/psi TSSA (which is assumed based on the truth kinematics) and the reco. value.
+    * Compare the truth value of J/psi TSSA (which you assume based on the truth kinematics) and the reco. value.
 1. Study the effect of background hits
     * The hit embedding method will be available soon.
     * Great if many people test it.
