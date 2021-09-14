@@ -14,6 +14,8 @@ If you are interested in resolving any task, you can work on it or ask Kenichi a
 * Factor out functions of kTracker into separated SubsysReco modules.
     * Functions that are useful for other analyses.
     * `EventReducer`?
+    * Track finder.
+    * Track fitter.
     * `SQReco::enable_eval` is not in use?
     * Evaluation output?
     * Dependence on the order of detector IDs
