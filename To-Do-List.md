@@ -22,6 +22,9 @@ If you are interested in resolving any task, you can work on it or ask Kenichi a
 * Remove from `Fun4Sim.C` the parameters that are rarely changed from their default value.
     * The parameters for `PHG4Reco`.
     * A proper default value of `collimator_pos_z` in `G4_Beamline.C`, instead of `target_coil_pos_z - 302.36` in `Fun4Sim.C`.
+* Establish the method of handling the in-time window.
+    * At present, each hit info (SQHit in E1039 and SRawEvent in E906) is given a flag variable.  The flag is set when decoded.
+    * E1039 had better set up a separated storage (like MySQL DB) to hold the in-time window.
 
 # Physics Topics
 
