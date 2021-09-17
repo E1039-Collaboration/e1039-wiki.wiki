@@ -21,6 +21,10 @@ We plan to measure the performance of this scheme to design the next version.
                                                             |(Output)
                                                             V
                                                            [ORO file]
+                                                            ^
+                                                            |(Read and draw)
+                                                            |
+[Various monitoring programs: OnlMon Viewer, OR Monitor, etc.]
 ```
 
 * "Online Reconstruction Input (ORI) file" = ROOT file containing `SRawEvent` objects in TTree.
