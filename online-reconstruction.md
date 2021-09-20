@@ -9,22 +9,22 @@ We plan to measure the performance of this scheme to design the next version.
 
 ```
 [Main-DAQ decoder] --(Output per spill)--> [ORI file]
- |
- |(Record the status of each OR file)
- V
-[ORI/ORO-file status in SQLite DB]
- ^                         ^
- |(Query every 10 seconds) |(Record the status of each ORO file)
- |                         |
+ |                                           ^
+ |(Record the status of each OR file)        |
+ V                                           |
+[ORI/ORO-file status in SQLite DB]           +---------------------+
+ ^                         ^                                       |
+ |(Query every 10 seconds) |(Record the status of each ORO file)   |(Read)
+ |                         |                                       |
 [Shell script to find new files] --(Launch per ORI file)--> [CPU/GPU OR program]
-                                                            |
-                                                            |(Output)
-                                                            V
-                                                           [ORO file]
-                                                            ^
-                                                            |(Read and draw)
-                                                            |
-[Various monitoring programs: OnlMon Viewer, OR Monitor, etc.]
+                                                             |
+                                                             |(Output)
+                                                             V
+                                                            [ORO file]
+                                                             ^
+                                                             |(Read and draw)
+                                                             |
+[Various monitoring programs:  OnlMon Viewer, OR Monitor, etc.]
 ```
 
 * "Online Reconstruction Input (ORI) file" = ROOT file containing `SRawEvent` objects in TTree.
