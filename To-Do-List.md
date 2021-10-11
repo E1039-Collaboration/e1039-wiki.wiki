@@ -10,7 +10,8 @@ If you are interested in resolving any task, you can work on it or ask Kenichi a
 * Sort out the variables of the SQ interface classes.
     * SQHit::pos is needed?
 * Set up the more-realistic target geometry, including more objects.
-* Make a way of running an event generator (in Fun4Sim.C) upto the number of recorded events, instead of generated events.
+* Decide the standard way of obtaining the run number (in SubsysReco module)
+    * `RUNNUMBER` in `recoConsts` or `SQRun::get_run_id()`?
 * Factor out functions of kTracker into separated SubsysReco modules.
     * Functions that are useful for other analyses.
     * `EventReducer`?
