@@ -43,6 +43,9 @@ If you are interested in resolving any task, you can work on it or ask Kenichi a
 1. Study the effect of background hits
     * The hit embedding method will be available soon.
     * Great if many people test it.
+1. Estimate the anticipated statistical uncertainty of the J/psi TSSA using the E906 legacy generator.
+    * The estimate using PYTHIA8 exists.
+    * The use of the E906 legacy generator is a good crosscheck, since the J/psi production in PYTHIA8 is not necessarily accurate. 
 
 
 
