@@ -5,6 +5,8 @@ If you are interested in resolving any task, you can work on it or ask Kenichi a
 
 # Technical Topics
 
+* Test the effect of the chamber realization (on resolution and efficiency).
+    * Put a typical number to see how the reconstructed track varies.
 * Stop using SRecEvent (in kTracker).
     * Separate the reco. status to tracking and vertexing.
 * Sort out the variables of the SQ interface classes.
