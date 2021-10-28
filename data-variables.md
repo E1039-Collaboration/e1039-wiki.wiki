@@ -1,0 +1,18 @@
+# List and Meaning of Data Variables
+
+http://twiki.npl.illinois.edu/bin/view/E906/TableStructure
+
+## Spectrometer Info (Main DAQ)
+
+### Event Info: `SQEvent`
+
+`qie_rf_intensity` is proportional to the number of protons.
+The coefficient varies with time/run, but you can use "1 QIE count = 30 protons" in rough estimate.qie_rf_intensity stores the raw ADC counts of RF-bucket intensities measured by the Cherenkov beam counter.
+It has 33 elements (RF-16...RF+16), where RF+00 corresponds to the triggered RF bucket.
+RF+01/RF-01 corresponds to the next/previous RF bucket.
+
+### Hit Into: `SQHit`
+
+## Beam Info (Beam DAQ)
+
+## Scaler Info (Scaler DAQ)
