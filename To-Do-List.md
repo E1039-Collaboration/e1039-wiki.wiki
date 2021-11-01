@@ -28,6 +28,8 @@ If you are interested in resolving any task, you can work on it or ask Kenichi a
 * Establish the method of handling the in-time window.
     * At present, each hit info (SQHit in E1039 and SRawEvent in E906) is given a flag variable.  The flag is set when decoded.
     * E1039 had better set up a separated storage (like MySQL DB) to hold the in-time window.
+* SQTrack::get_rec_track_id() does not work?  If so, fix it.
+    * Forhad found on 2021-11-01 that it always returned -1.
 
 # Physics Topics
 
