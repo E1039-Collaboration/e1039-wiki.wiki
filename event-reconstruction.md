@@ -8,8 +8,15 @@ The exact definition of the variables should be found in [the source code](https
 
 | Variable | Meaning |
 |---|---|
-| charge | +1 for &mu;<sup>+</sup> and -1 for &mu;<sup>-</sup> |
-| num_hits |  ||  |  |
+| charge | +1 for &mu;<sup>+</sup> and -1 for &mu;<sup>-</sup>. |
+| num_hits | The number of drift-chamber hits associated with this track. |
+| chisq          | &chi;<sup>2</sup> of track fitting with drift-chamber hits. |
+| chisq_target   |  |
+| chisq_dump     |  |
+| chsiq_upstream |  |
+|  |  |
+|  |  |
+|  |  |
 |  |  |
 |  |  |
 |  |  |
