@@ -15,4 +15,7 @@ RF+01/RF-01 corresponds to the next/previous RF bucket.
 
 ## Beam Info (Beam DAQ)
 
+* Detector and readout: [DocDB 537](https://seaquest-docdb.fnal.gov/cgi-bin/sso/ShowDocument?docid=537)
+* Live PoT: [DocDB1212](https://seaquest-docdb.fnal.gov/cgi-bin/sso/ShowDocument?docid=1212)
+
 ## Scaler Info (Scaler DAQ)
