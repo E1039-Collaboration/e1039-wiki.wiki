@@ -19,6 +19,7 @@ If you are interested in resolving any task, you can work on it or ask Kenichi a
     * `EventReducer`?
     * Track finder.
     * Track fitter.
+        * Drop the LEGACY type (``KalmanFitter'')??
     * `SQReco::enable_eval` is not in use?
     * Evaluation output?
     * Dependence on the order of detector IDs
