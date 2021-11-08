@@ -32,6 +32,9 @@ If you are interested in resolving any task, you can work on it or ask Kenichi a
 * Improve `TruthNodeMaker`.
     * The true-reco. track matching in it (which sets `SQTrack::get_rec_track_id()`) does not work, just because it is registered before `SQReco` in `Fun4Sim.C`.
     * Other methods of the track matching should be implemented as options.
+* Document a good amount of the data variables for E1039 analyzers who are not familiar with the E906 data structure.
+    * https://github.com/E1039-Collaboration/e1039-wiki/wiki/data-variables
+    * https://github.com/E1039-Collaboration/e1039-wiki/wiki/event-reconstruction
 
 # Physics Topics
 
