@@ -36,25 +36,3 @@ If you are interested in resolving any task, you can work on it or ask Kenichi a
     * https://github.com/E1039-Collaboration/e1039-wiki/wiki/data-variables
     * https://github.com/E1039-Collaboration/e1039-wiki/wiki/event-reconstruction
 
-# Physics Topics
-
-1. Study the method of the BG TSSA correction
-    * Suppose we use the mass side bands (ex: 1.5-2.5 & 4.0-5.0 GeV) to estimate and correct the BG TSSA.
-    * Generate and reconstruct J/psi, psi' and D-Y.
-    * Assume an arbitrary size of TSSA to each process based on the truth kinematics.
-    * Try to carry out the BG correction and extract the assumed size of J/psi TSSA.
-1. Study the dependence of the measurement inefficiency on the beam intensity and the muon hit position
-    * Suppose the inefficiency in our measurement will be cancelled out in TSSA (between spin up and down).
-    * Generate and reconstruct J/psi
-    * Give an arbitrary size of inefficiency as the event weight, as functions of the beam intensity and the muon hit position.
-      The beam intensity can be assigned to each event at random.
-    * Compare the truth value of J/psi TSSA (which you assume based on the truth kinematics) and the reco. value.
-1. Study the effect of background hits
-    * The hit embedding method will be available soon.
-    * Great if many people test it.
-1. Estimate the anticipated statistical uncertainty of the J/psi TSSA using the E906 legacy generator.
-    * The estimate using PYTHIA8 exists.
-    * The use of the E906 legacy generator is a good crosscheck, since the J/psi production in PYTHIA8 is not necessarily accurate. 
-
-
-
