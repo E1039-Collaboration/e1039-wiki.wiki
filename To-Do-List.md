@@ -5,6 +5,7 @@ If you are interested in resolving any task, you can work on it or ask Kenichi a
 
 # Technical Topics
 
+* Import the improvement on the tracking efficiency made by DarkQuest (DocDB 9723). 
 * Test the effect of the chamber realization (on resolution and efficiency).
     * Put a typical number to see how the reconstructed track varies.
 * Stop using SRecEvent (in kTracker).
