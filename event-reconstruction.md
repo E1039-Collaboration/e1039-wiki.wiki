@@ -34,6 +34,21 @@ The exact definition of the variables should be found in [the source code](https
 |  |  |
 |  |  |
 
+## Tracklet
+
+`Tracklet` is an intermediate object made during the track reconstruction in kTracker.
+
+| Type | Station ID | List index | Note |
+|----|----|----|----|
+| D0   tracklet | 1 | 0 |  |
+| D1   tracklet | 2 | 0 |  |
+| D2   tracklet | 3 | 1 |  |
+| D3p  tracklet | 4 | 2 |  |
+| D3m  tracklet | 5 | 2 |  |
+| D2+3 tracklet | 6 | 3 | a.k.a. back-partial track |
+| Global track  | 7 | 4 |  |
+
+
 ## Reference
 
 * [DocDB 1283](https://seaquest-docdb.fnal.gov/cgi-bin/sso/ShowDocument?docid=1283)
