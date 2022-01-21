@@ -3,6 +3,7 @@
   * [Monitoring Data with CS-Studio:](monitoring-data-with-cs-studio-)
   * [Save the plot and data:](-#-save-the-plot-and-data-) 
   * [How to create your own variable group or add variables not present on the default projects:](#how-to-create-your-own-variable-group-or-add-variables-not-present-on-the-default-projects-)
+  * [CS-STUDIO baseline projects](-#cs-studio-baseline-projects-) 
   * [Common errors](-#common-errors)
   * [For cs-studio experts: how to change the location of the epics archiver data in cs-studio](-#for-cs-studio-experts-how-to-change-the-location-of-the-epics-archiver-data-in-cs-studio-)
  
@@ -114,6 +115,56 @@ In my example below I hid Ch11-Ch20
 
 ![](https://confluence.its.virginia.edu/download/attachments/44663060/DP1_LT1_CH1-10_I.png?version=1&modificationDate=1603833922000&api=v2)
 
+
+## CS-STUDIO baseline projects
+
+/data2/e1039/daq/slowcontrols/epics/css_projects/CSS/
+
+from the above the following projects have been created:
+
+1. Hall environment:
+
+HD.plt HH.plt HT.plt P1.plt P.plt T1.plt
+
+2. Drift Chambers:
+
+D1_V.plt D1_I.plt D2_V.plt D2_I.plt D3_V.plt D3_I.plt
+
+3. Prop tubes:
+
+P4_V.plt  and P4_i.plt
+
+4. Hodoscopes:
+
+The following sample projects have been created: 
+
+LC_H3_EN_HV.plt
+
+LC_CM.plt
+
+X3XT_MV.plt
+
+H3XT_DV.plt
+
+ 
+
+5. Dark Photon Hodoscopes:
+
+These is the most demanding of all detectors with 1192 PV's
+
+We have created the following sample projects:
+
+DP1_LT1_V.plt
+
+DP1_LT1_CH_I.plt
+
+and
+
+DP1_LT1_CH1-10_I.plt which is a subset of DP1_LT1_CH_I.plt
+
+
+
+
 ## Common errors:
 
 1. The main error so far encountered deals with click overload. Remote monitoring  (away from FNAL) sometimes takes time to refresh. If you make a mistake and the application truly  freezes you can just close the application and restart. 
@@ -132,6 +183,5 @@ CS-Studio communicates with the appliance using the PB/HTTP protocol. The databr
 
 Official instructions here can also be found here: 
 https://slacmshankar.github.io/epicsarchiver_docs/csstudio.html
-
 
 
