@@ -1,12 +1,12 @@
 [Data Monitoring tools for detector experts](#data-monitoring-tools-for-detector-experts)
   * [Official Manuals:](https://github.com/E1039-Collaboration/e1039-wiki/wiki/CS-Studio-Online-Data-Monitoring-tools#official-manuals)
   * [Monitoring Data with CS-Studio:](https://github.com/E1039-Collaboration/e1039-wiki/wiki/CS-Studio-Online-Data-Monitoring-tools#monitoring-data-with-cs-studio)
-  * [Save the plot and data:](-#-save-the-plot-and-data-) 
-  * [How to create your own variable group or add variables not present on the default projects:](#how-to-create-your-own-variable-group-or-add-variables-not-present-on-the-default-projects-)
-  * [CS-STUDIO baseline projects](-#cs-studio-baseline-projects-) 
-  * [Common errors](-#common-errors)
-  * [For cs-studio experts: how to change the location of the epics archiver data in cs-studio](-#for-cs-studio-experts-how-to-change-the-location-of-the-epics-archiver-data-in-cs-studio-)
-  * [Other monitoring pages](-#other-monitoring-pages-)
+  * [Save the plot and data:](https://github.com/E1039-Collaboration/e1039-wiki/wiki/CS-Studio-Online-Data-Monitoring-tools#save-the-plot-and-data) 
+  * [How to create your own variable group or add variables not present on the default projects:](https://github.com/E1039-Collaboration/e1039-wiki/wiki/CS-Studio-Online-Data-Monitoring-tools#how-to-create-your-own-variable-group-or-add-variables-not-present-on-the-default-projects)
+  * [CS-STUDIO baseline projects](https://github.com/E1039-Collaboration/e1039-wiki/wiki/CS-Studio-Online-Data-Monitoring-tools#cs-studio-baseline-projects) 
+  * [Common errors](https://github.com/E1039-Collaboration/e1039-wiki/wiki/CS-Studio-Online-Data-Monitoring-tools#common-errors)
+  * [For cs-studio experts: how to change the location of the epics archiver data in cs-studio](https://github.com/E1039-Collaboration/e1039-wiki/wiki/CS-Studio-Online-Data-Monitoring-tools#for-cs-studio-experts-how-to-change-the-location-of-the-epics-archiver-data-in-cs-studio)
+  * [Other monitoring pages](https://github.com/E1039-Collaboration/e1039-wiki/wiki/CS-Studio-Online-Data-Monitoring-tools#other-monitoring-pages)
 
 
 
