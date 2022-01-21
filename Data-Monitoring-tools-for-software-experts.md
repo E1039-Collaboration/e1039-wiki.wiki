@@ -1,9 +1,14 @@
+-[Data Monitoring tools for detector experts](-#data-monitoring-tools-for-detector-experts-)
+   
+   * [Locations and Directories of main programs](-#locations-and-directories-of-main-programs-)
+
+   * [EPICS ALARMS](-#epics-alarms-)
+   * [Archiver Basics](-#archiver-basics-)
+
+# Data Monitoring tools for detector experts
 For detector experts instructions monitoring data see:
 
-*[Data Monitoring tools for detector experts](-#data-monitoring-tools-for-detector-experts-)
-
-*[Locations  and Directories of main programs](-#locations-and-directories-of-main-programs)
-
+## Locations  and Directories of main programs
 Default location of all main programs is at e1039gat1 (ssh  userName-AT-e1039gat1.xxxx.xxx)
 EPICS:
 
@@ -30,7 +35,8 @@ As of 10/23/2020 the following six groups are being saved (and also archived)
 EPICS - Archiver location:
 
 /data2/epics-7.0.2.2/base-7.0.2.2/epics-extensions/archappl
-EPICS ALARMS:
+
+## EPICS ALARMS:
 
 Alarms are defined as deviations from thresholds provided by the system experts for each PV in a given system
 
@@ -43,7 +49,7 @@ Detailed ALARM information page is here.
 
 
 
-Archiver Basics
+## Archiver Basics
 How to start  or  stop
 
 cd /data2/epics-7.0.2.2/base-7.0.2.2/epics-extensions/archiver_appliance
