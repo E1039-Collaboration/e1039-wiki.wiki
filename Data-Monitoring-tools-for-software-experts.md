@@ -11,7 +11,6 @@
    * [ARCHIVER Data storage](-#archiver-data-storage-)
    * [CS-STUDIO](-#cs-studio-)
 
-### How to check the status of PV or archive a PV?
 
 # Data Monitoring tools for experts
 For CS Studio based data monitoring for shift and detector experts see the following page instead:
