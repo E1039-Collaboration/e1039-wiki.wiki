@@ -3,7 +3,7 @@
   * [Monitoring Data with CS-Studio:](https://github.com/E1039-Collaboration/e1039-wiki/wiki/CS-Studio-Online-Data-Monitoring-tools#monitoring-data-with-cs-studio)
   * [Save the plot and data:](https://github.com/E1039-Collaboration/e1039-wiki/wiki/CS-Studio-Online-Data-Monitoring-tools#save-the-plot-and-data) 
   * [How to create your own variable group or add variables not present on the default projects:](https://github.com/E1039-Collaboration/e1039-wiki/wiki/CS-Studio-Online-Data-Monitoring-tools#how-to-create-your-own-variable-group-or-add-variables-not-present-on-the-default-projects)
-  * [Changing the axis values][https://github.com/E1039-Collaboration/e1039-wiki/wiki/CS-Studio-Online-Data-Monitoring-tools#Changing-the-axis-values]
+  * [Changing the axis values](https://github.com/E1039-Collaboration/e1039-wiki/wiki/CS-Studio-Online-Data-Monitoring-tools#Changing-the-axis-values)
   * [CS-STUDIO baseline projects](https://github.com/E1039-Collaboration/e1039-wiki/wiki/CS-Studio-Online-Data-Monitoring-tools#cs-studio-baseline-projects) 
   * [Common errors](https://github.com/E1039-Collaboration/e1039-wiki/wiki/CS-Studio-Online-Data-Monitoring-tools#common-errors)
   * [For cs-studio experts: how to change the location of the epics archiver data in cs-studio](https://github.com/E1039-Collaboration/e1039-wiki/wiki/CS-Studio-Online-Data-Monitoring-tools#for-cs-studio-experts-how-to-change-the-location-of-the-epics-archiver-data-in-cs-studio)
