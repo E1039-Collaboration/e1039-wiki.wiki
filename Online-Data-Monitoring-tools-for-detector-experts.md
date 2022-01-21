@@ -3,7 +3,9 @@
   * [Monitoring Data with CS-Studio:](monitoring-data-with-cs-studio-)
   * [Save the plot and data:](-#-save-the-plot-and-data-) 
   * [How to create your own variable group or add variables not present on the default projects:](#how-to-create-your-own-variable-group-or-add-variables-not-present-on-the-default-projects-)
-
+  * [Common errors](-#common-errors)
+  * [For cs-studio experts: how to change the location of the epics archiver data in cs-studio](-#for-cs-studio-experts-how-to-change-the-location-of-the-epics-archiver-data-in-cs-studio-)
+ 
 [Data Monitoring tools for software experts](https://github.com/E1039-Collaboration/e1039-wiki/wiki/Data-Monitoring-tools-for-software-experts)
 
 ## Official Manuals:
@@ -111,6 +113,17 @@ In my example below I hid Ch11-Ch20
 
 
 ![](https://confluence.its.virginia.edu/download/attachments/44663060/DP1_LT1_CH1-10_I.png?version=1&modificationDate=1603833922000&api=v2)
+
+## Common errors:
+
+1. The main error so far encountered deals with click overload. Remote monitoring  (away from FNAL) sometimes takes time to refresh. If you make a mistake and the application truly  freezes you can just close the application and restart. 
+
+2. There is also a problem with program overload from multiple users launching the same link at the same time.
+
+If this becomes a problem one can port several skeleton installations in people's directories with minimal space requirements .
+
+
+## For cs-studio experts: how to change the location of the epics archiver data in cs-studio 
 
 
 
