@@ -120,6 +120,8 @@ In my example below I hid Ch11-Ch20
 ### Changing the axis values
 To change the y(value) or x axis (time) scales just look on the bottom panel under -> properties-> time axis -> value axis and edit the boundary limits.
 
+![](https://github.com/E1039-Collaboration/e1039-wiki/blob/master/time.png)
+
 
 ## CS-STUDIO baseline projects
 
