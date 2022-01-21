@@ -1,6 +1,6 @@
 [Archiver data Monitoring tools for experts](-#data-monitoring-tools-for-experts-)
    
-   * [Locations and Directories of main programs](Archiver-Monitoring-tools-for-software-experts#locations-and-directories-of-main-programs-)
+   * [Locations and Directories of main programs](https://github.com/E1039-Collaboration/e1039-wiki/wiki/Archiver-Monitoring-tools-for-software-experts#locations--and-directories-of-main-programs-)
 
    * [EPICS ALARMS](-#epics-alarms-)
    * [Archiver Basics](-#archiver-basics-)
