@@ -11,7 +11,7 @@
    * [ARCHIVER Data storage](-#archiver-data-storage-)
    * [CS-STUDIO](-#cs-studio-)
 
-###How to check the status of PV or archive a PV?
+### How to check the status of PV or archive a PV?
 
 # Data Monitoring tools for experts
 For CS Studio based data monitoring for shift and detector experts see the following page instead:
@@ -23,28 +23,28 @@ Default location of all main programs is at **scrun server** however you can acc
 EPICS:
 
 /data2/epics-7.06.1/base-7.06
-1.  Data inherited from EPICS  and stored as tsv files:
+*  Data inherited from EPICS  and stored as tsv files:
 
   /data2/e1039_data/slowcontrol_data/
 
 As of 10/23/2020 the following six groups are being saved (and also archived)
 
-    Chambers: spill_XXXXXXXX_ChamHv.tsv
+    1. Chambers: spill_XXXXXXXX_ChamHv.tsv
 
-    Slow control Life scripts:  spill_XXXXXXXX_ReadSlowCont.tsv
+    2. Slow control Life scripts:  spill_XXXXXXXX_ReadSlowCont.tsv
 
-    Acnet spill_XXXXXXXX_Acnet.tsv
+    3. Acnet spill_XXXXXXXX_Acnet.tsv
 
-    Hall enviroment  spill_XXXXXXXX_HallEnv.tsv
+    4. Hall enviroment  spill_XXXXXXXX_HallEnv.tsv
 
-    Hodoscopes  spill_XXXXXXXXX_HodoHv.tsv
+    5. Hodoscopes  spill_XXXXXXXXX_HodoHv.tsv
 
-    Dark Photon Hodoscopes spill_XXXXXXXX_DPhodo.tsv
+    6. Dark Photon Hodoscopes spill_XXXXXXXX_DPhodo.tsv
 
-2. Data Stored in Archiver binary format (see below under Archiver Data Storage )
-EPICS - Archiver location:
+* Data Stored in Archiver binary format (see below under Archiver Data Storage )
+   EPICS - Archiver location:
 
-/data2/epics-7.0.2.2/base-7.0.2.2/epics-extensions/archappl
+   /data2/epics-7.06.1/base-7.06/epics-extensions/archappl
 
 ## EPICS ALARMS:
 
@@ -98,7 +98,7 @@ That should bring up a window like this below  (takes approximately 30 seconds f
 
 Plotting several PV's in the history viewer
 
-##ARCHIVER Data storage
+## ARCHIVER Data storage
 
 The short term storage differs from medium/long term locations for the following reasons:
 
@@ -114,7 +114,7 @@ Medium Term(~2 days) : /data2/e1039_data/slowcontrol_data/epics_archiver/mts
 
 Long term: /data2/e1039_data/slowcontrol_data/epics_archiver/lts
 
-##CS-STUDIO
+## CS-STUDIO
 Used for default monitoring of data for shifters and and detector experts see the detail page here: 
 
 [E1039 CS-Studio Page ](https://github.com/E1039-Collaboration/e1039-wiki/wiki/Online-Data-Monitoring-tools-for-detector-experts)
