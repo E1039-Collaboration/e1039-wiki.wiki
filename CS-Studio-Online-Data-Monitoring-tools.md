@@ -52,7 +52,7 @@ As of 10/23/2020 the following six groups are being saved (and also archived)
 
     1. Log in to e1039gat1
 
-    2. cd  to the directory /data2/e1039/daq/slowcontrols/epics/css_projects/
+    2. cd  to the directory /data2/epics-7.06.1/base-7.0.6/epics_extensions/cs-studio-4.5.9
     
     3. launch the program  from the terminal:   ./cs-studio &
 
