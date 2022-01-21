@@ -2,7 +2,7 @@
    
    * [Locations and Directories of main programs](https://github.com/E1039-Collaboration/e1039-wiki/wiki/Archiver-Monitoring-tools-for-software-experts#locations--and-directories-of-main-programs)
 
-   * [EPICS ALARMS](https://github.com/E1039-Collaboration/e1039-wiki/wiki/Archiver-Monitoring-tools-for-software-experts#epics-alarms-)
+   * [EPICS ALARMS](https://github.com/E1039-Collaboration/e1039-wiki/wiki/Archiver-Monitoring-tools-for-software-experts#epics-alarms)
    * [Archiver Basics](https://github.com/E1039-Collaboration/e1039-wiki/wiki/Archiver-Monitoring-tools-for-software-experts#archiver-basics)
    * [How to start or stop](https://github.com/E1039-Collaboration/e1039-wiki/wiki/Archiver-Monitoring-tools-for-software-experts#how-to-start-or-stop)
    * [How to launch browser](https://github.com/E1039-Collaboration/e1039-wiki/wiki/Archiver-Monitoring-tools-for-software-experts#how-to-launch-browser) 
