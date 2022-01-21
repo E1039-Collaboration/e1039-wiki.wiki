@@ -50,17 +50,17 @@ Detailed ALARM information page is here.
 
 
 ## Archiver Basics
-How to start  or  stop
+### How to start  or  stop
 
-cd /data2/epics-7.0.2.2/base-7.0.2.2/epics-extensions/archiver_appliance
+cd /data2/epics-7.06.1/base-7.0.6/epics-extensions/archiver_appliance
 
-export JAVA_HOME=/data2/epics-7.0.2.2/base-7.0.2.2/epics-extensions/DownloadsShared/jdk-14.0.2/
+./setupArchiver.sh stop/start
 
-./prelim_setupArchiver.sh stop/start
-How to launch browser: 
+### How to launch browser: 
 
 in a terminal execute:
 
 firefox http://localhost:17665/mgmt/ui/index.html &
+
 
 That should bring up a window like this below  (takes approximately 30 seconds from a remote connection ie LANL to FNAL):
