@@ -6,7 +6,7 @@
   * [CS-STUDIO baseline projects](-#cs-studio-baseline-projects-) 
   * [Common errors](-#common-errors)
   * [For cs-studio experts: how to change the location of the epics archiver data in cs-studio](-#for-cs-studio-experts-how-to-change-the-location-of-the-epics-archiver-data-in-cs-studio-)
-  * [Other monitoring pages:](-#other-monitoring-pages-)
+  * [Other monitoring pages](-#other-monitoring-pages-)
 
 
 
