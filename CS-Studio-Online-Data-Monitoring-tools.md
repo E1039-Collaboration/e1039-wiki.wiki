@@ -1,6 +1,6 @@
 [Data Monitoring tools for detector experts](#data-monitoring-tools-for-detector-experts)
-  * [Official Manuals:](#official-manuals-)
-  * [Monitoring Data with CS-Studio:](monitoring-data-with-cs-studio-)
+  * [Official Manuals:](https://github.com/E1039-Collaboration/e1039-wiki/wiki/CS-Studio-Online-Data-Monitoring-tools#official-manuals)
+  * [Monitoring Data with CS-Studio:](https://github.com/E1039-Collaboration/e1039-wiki/wiki/CS-Studio-Online-Data-Monitoring-tools#monitoring-data-with-cs-studio)
   * [Save the plot and data:](-#-save-the-plot-and-data-) 
   * [How to create your own variable group or add variables not present on the default projects:](#how-to-create-your-own-variable-group-or-add-variables-not-present-on-the-default-projects-)
   * [CS-STUDIO baseline projects](-#cs-studio-baseline-projects-) 
