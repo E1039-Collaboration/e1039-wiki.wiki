@@ -3,6 +3,7 @@
   * [Monitoring Data with CS-Studio:](https://github.com/E1039-Collaboration/e1039-wiki/wiki/CS-Studio-Online-Data-Monitoring-tools#monitoring-data-with-cs-studio)
   * [Save the plot and data:](https://github.com/E1039-Collaboration/e1039-wiki/wiki/CS-Studio-Online-Data-Monitoring-tools#save-the-plot-and-data) 
   * [How to create your own variable group or add variables not present on the default projects:](https://github.com/E1039-Collaboration/e1039-wiki/wiki/CS-Studio-Online-Data-Monitoring-tools#how-to-create-your-own-variable-group-or-add-variables-not-present-on-the-default-projects)
+  * [Changing the axis values][https://github.com/E1039-Collaboration/e1039-wiki/wiki/CS-Studio-Online-Data-Monitoring-tools#Changing-the-axis-values]
   * [CS-STUDIO baseline projects](https://github.com/E1039-Collaboration/e1039-wiki/wiki/CS-Studio-Online-Data-Monitoring-tools#cs-studio-baseline-projects) 
   * [Common errors](https://github.com/E1039-Collaboration/e1039-wiki/wiki/CS-Studio-Online-Data-Monitoring-tools#common-errors)
   * [For cs-studio experts: how to change the location of the epics archiver data in cs-studio](https://github.com/E1039-Collaboration/e1039-wiki/wiki/CS-Studio-Online-Data-Monitoring-tools#for-cs-studio-experts-how-to-change-the-location-of-the-epics-archiver-data-in-cs-studio)
@@ -92,7 +93,7 @@ This will allow the user to open these projects by default every time Cs-studio 
 
 ## How to create your own variable group or add variables not present on the default projects:
 
-In general to add a variable:
+In general to add a variable :
 
 
   1. If the Archive Search tab is open (below) just type your variable in the Pattern section, In my example I search for Dark photon (1) voltage  variable
@@ -115,6 +116,9 @@ In my example below I hid Ch11-Ch20
 
 
 ![](https://confluence.its.virginia.edu/download/attachments/44663060/DP1_LT1_CH1-10_I.png?version=1&modificationDate=1603833922000&api=v2)
+
+### Changing the axis values
+To change the y(value) or x axis (time) scales just look on the bottom panel under -> properties-> time axis -> value axis and edit the boundary limits.
 
 
 ## CS-STUDIO baseline projects
