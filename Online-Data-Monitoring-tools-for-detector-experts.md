@@ -1,6 +1,7 @@
 [Data Monitoring tools for detector experts](#data-monitoring-tools-for-detector-experts)
   * [Official Manuals:](#official-manuals-)
   * [Monitoring Data with CS-Studio:](monitoring-data-with-cs-studio-)
+  * [Save the plot and data:](-#-save-the-plot-and-data-) 
   * [How to create your own variable group or add variables not present on the default projects:](#how-to-create-your-own-variable-group-or-add-variables-not-present-on-the-default-projects-)
 
 [Data Monitoring tools for software experts](https://github.com/E1039-Collaboration/e1039-wiki/wiki/Data-Monitoring-tools-for-software-experts)
@@ -41,39 +42,40 @@ As of 10/23/2020 the following six groups are being saved (and also archived)
     Dark Photon Hodoscopes spill_XXXXXXXX_DPhodo.tsv
 
 
-##Monitoring Data with CS-Studio:
+## Monitoring Data with CS-Studio:
 
 
     1. Log in to e1039gat1
 
-    2. Once in the shell execute: 
+    2. cd  to the directory /data2/e1039/daq/slowcontrols/epics/css_projects/
+    
+    3. launch the program  from the terminal:   ./cs-studio &
 
-       
-    3. cd  to the directory /data2/e1039/daq/slowcontrols/epics/css_projects/
-    4. launch the program  from the terminal:   ./cs-studio &
-
-    5. From here one needs to chose a space, it is advisable to **use one's own personal space dedicated to detector monitoring** and plot making. 
+    4. From here one needs to chose a space, it is advisable to **use one's own personal space dedicated to detector monitoring** and plot making. 
 
  
 ![](https://confluence.its.virginia.edu/download/attachments/44663060/selectSpaceKei.png?version=1&modificationDate=1603734791000&api=v2)
 
-   6. A welcome window will pop-up, close it
+   5. A welcome window will pop-up, close it
 
 
 ![](https://confluence.its.virginia.edu/download/attachments/44663060/popup.png?version=1&modificationDate=1603734900000&api=v2)
 
-7.Open a fie (from top left) :
+   6.Open a fie (from top left) :
 
 Navigate to the directory /data2/e1039/daq/slowcontrols/epics/css_projects/CSS
 
-here a number of projects **with extension .plt ** that have been prepared. README file contains more information.
+Here a number of projects **with extension .plt ** that have been prepared. README file contains more information.
 
 Open a relevant file for your detector. In the example below the Proportional tube (P4), current information is open.
+
 ![](https://confluence.its.virginia.edu/download/attachments/44663060/p4_I.png?version=1&modificationDate=1603829623000&api=v2)
 
-_You should save these projects (from top left) in your own directory. This will allow the user to open these projects by default every time Cs-studio is launched._
+_You should save these projects (from top left) **in your own directory**. 
 
-**Save the plot and data:**
+This will allow the user to open these projects by default every time Cs-studio is launched._
+
+### Save the plot and data: 
 
    1. Right click on the plot:
 ![](https://confluence.its.virginia.edu/download/thumbnails/44663060/SavingData.jpg?version=1&modificationDate=1603830121000&api=v2)
@@ -106,6 +108,7 @@ In general to add a variable:
 The plot above its rather busy , one can hide the curves by simply clicking in properties→ traces→ Show (unclick) Click yes when pop-up window asks you to hide.
 
 In my example below I hid Ch11-Ch20
+
 
 ![](https://confluence.its.virginia.edu/download/attachments/44663060/DP1_LT1_CH1-10_I.png?version=1&modificationDate=1603833922000&api=v2)
 
