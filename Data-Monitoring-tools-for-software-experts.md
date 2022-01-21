@@ -1,4 +1,4 @@
--[Archiver data Monitoring tools for experts](-#data-monitoring-tools-for-experts-)
+[Archiver data Monitoring tools for experts](-#data-monitoring-tools-for-experts-)
    
    * [Locations and Directories of main programs](-#locations-and-directories-of-main-programs-)
 
@@ -75,16 +75,24 @@ firefox http://localhost:17665/mgmt/ui/index.html &
 
 That should bring up a window like this below  (takes approximately 30 seconds from a remote connection ie LANL to FNAL):
 
+![](https://confluence.its.virginia.edu/download/attachments/44663055/archiverWiki.png?version=1&modificationDate=1602707753000&api=v2)
+
 
 ###How to check the status of PV or archive a PV?
 
 1.Type (one PV per line) the name of your PV ie T1 and T2 in the example below.
 
+![](https://confluence.its.virginia.edu/download/attachments/44663055/archiverWikiPV.png?version=1&modificationDate=1602708875000&api=v2)
 2.Click on Check Status
 
 3.If its not being archived (the case for new PV) click on the Archive button.
 
-4.This should bring you to the history plot. You can choose the time frame of your choice up to one year.
+4. If its already archived and you would like to inspect its history click on quick chart
+
+![](https://confluence.its.virginia.edu/download/attachments/44663055/archiverWikiPVquickChart.png?version=1&modificationDate=1602708875000&api=v2)
+
+5.This should bring you to the history plot. You can choose the time frame of your choice up to one year.
+![](https://confluence.its.virginia.edu/download/attachments/44663055/archiverWikiPVquickChartOneHour.png?version=1&modificationDate=1602708876000&api=v2)
 
 ###Miscellaneous archiver features:
 
