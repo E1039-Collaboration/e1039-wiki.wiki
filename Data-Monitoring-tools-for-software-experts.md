@@ -78,7 +78,7 @@ That should bring up a window like this below  (takes approximately 30 seconds f
 ![](https://confluence.its.virginia.edu/download/attachments/44663055/archiverWiki.png?version=1&modificationDate=1602707753000&api=v2)
 
 
-###How to check the status of PV or archive a PV?
+### How to check the status of PV or archive a PV?
 
 1.Type (one PV per line) the name of your PV ie T1 and T2 in the example below.
 
@@ -94,7 +94,7 @@ That should bring up a window like this below  (takes approximately 30 seconds f
 5.This should bring you to the history plot. You can choose the time frame of your choice up to one year.
 ![](https://confluence.its.virginia.edu/download/attachments/44663055/archiverWikiPVquickChartOneHour.png?version=1&modificationDate=1602708876000&api=v2)
 
-###Miscellaneous archiver features:
+### Miscellaneous archiver features:
 
 Plotting several PV's in the history viewer
 
@@ -115,7 +115,9 @@ Medium Term(~2 days) : /data2/e1039_data/slowcontrol_data/epics_archiver/mts
 Long term: /data2/e1039_data/slowcontrol_data/epics_archiver/lts
 
 ##CS-STUDIO
-Used for default monitoring of data for shifters and and detector experts
+Used for default monitoring of data for shifters and and detector experts see the detail page here: 
+
+[E1039 CS-Studio Page ](https://github.com/E1039-Collaboration/e1039-wiki/wiki/Online-Data-Monitoring-tools-for-detector-experts)
 
 ###Official documentation:
 
