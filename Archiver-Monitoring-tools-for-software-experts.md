@@ -7,7 +7,7 @@
    * [How to start or stop](https://github.com/E1039-Collaboration/e1039-wiki/wiki/Archiver-Monitoring-tools-for-software-experts#how-to-start--or--stop)
    * [How to launch browser](https://github.com/E1039-Collaboration/e1039-wiki/wiki/Archiver-Monitoring-tools-for-software-experts#how-to-launch-browser) 
    * [How to check the status of PV or archive a PV?](https://github.com/E1039-Collaboration/e1039-wiki/wiki/Archiver-Monitoring-tools-for-software-experts#how-to-check-the-status-of-pv-or-archive-a-pv)
-   * [Miscellaneous archiver features:](https://github.com/E1039-Collaboration/e1039-wiki/wiki/Archiver-Monitoring-tools-for-software-experts#miscellaneous-archiver-features-)
+   * [Miscellaneous archiver features:](https://github.com/E1039-Collaboration/e1039-wiki/wiki/Archiver-Monitoring-tools-for-software-experts#miscellaneous-archiver-features)
    * [ARCHIVER Data storage](https://github.com/E1039-Collaboration/e1039-wiki/wiki/Archiver-Monitoring-tools-for-software-experts#archiver-data-storage)
    * [CS-STUDIO](https://github.com/E1039-Collaboration/e1039-wiki/wiki/Archiver-Monitoring-tools-for-software-experts#cs--studio)
 
