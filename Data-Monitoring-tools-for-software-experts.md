@@ -100,6 +100,15 @@ Plotting several PV's in the history viewer
 
 ## ARCHIVER Data storage
 
+
+1. Short term (few hours): /home/epics/archiver/archappl/sts
+
+2. Medium Term(~2 days) : /data2/e1039_data/slowcontrol_data/epics_archiver/mts
+
+3. Long term: /data2/e1039_data/slowcontrol_data/epics_archiver/lts
+
+
+
 The short term storage differs from medium/long term locations for the following reasons:
 
  * If there are network problems while it may effect some links the Archiver will still be able to store whatever data EPICS has that is valid, regardless of whether or not /data2 is reachable.
@@ -107,12 +116,6 @@ The short term storage differs from medium/long term locations for the following
  * If there are network problems, the Archiver will still have access to recent (which we can define) data to serve to which ever clients can reach it regardless of whether or not /data2 is reachable.
 
  * The Archiver will respond slightly faster as there is one network hop that it will not have to do when storing or reading data.
-
-1. Short term (few hours): /home/epics/archiver/archappl/sts
-
-2. Medium Term(~2 days) : /data2/e1039_data/slowcontrol_data/epics_archiver/mts
-
-3. Long term: /data2/e1039_data/slowcontrol_data/epics_archiver/lts
 
 ## CS-STUDIO
 Used for default monitoring of data for shifters and and detector experts see the dedicated page here: 
