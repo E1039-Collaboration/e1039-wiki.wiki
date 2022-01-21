@@ -6,7 +6,8 @@
   * [CS-STUDIO baseline projects](-#cs-studio-baseline-projects-) 
   * [Common errors](-#common-errors)
   * [For cs-studio experts: how to change the location of the epics archiver data in cs-studio](-#for-cs-studio-experts-how-to-change-the-location-of-the-epics-archiver-data-in-cs-studio-)
- 
+  * [Other monitoring pages:](-#other-monitoring-pages-)
+
 [Data Monitoring tools for software experts](https://github.com/E1039-Collaboration/e1039-wiki/wiki/Data-Monitoring-tools-for-software-experts)
 
 ## Official Manuals:
@@ -184,4 +185,18 @@ CS-Studio communicates with the appliance using the PB/HTTP protocol. The databr
 Official instructions here can also be found here: 
 https://slacmshankar.github.io/epicsarchiver_docs/csstudio.html
 
+
+## Other monitoring pages:
+
+1. Drift Chambers, page created by Kenichi.
+
+
+https://e906-gat1.fnal.gov/hvmon_cham_exp/current/index.php
+
+
+2.  Archiver (used by experts only, see appropiate wiki for instructions):
+
+Here one can monitor PV's  and add new PV's to be archived and monitored with CS-Studio
+
+[Archiver E1039 wiki](https://github.com/E1039-Collaboration/e1039-wiki/wiki/Data-Monitoring-tools-for-software-experts)
 
