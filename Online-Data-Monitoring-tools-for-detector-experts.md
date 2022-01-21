@@ -1,6 +1,8 @@
-testing WIP do not use yet
+[Data Monitoring tools for detector experts](#data-monitoring-tools-for-detector-experts)
+  * [Official Manuals:](#official-manuals-)
+  * [Monitoring Data with CS-Studio:](monitoring-data-with-cs-studio-)
+  * [How to create your own variable group or add variables not present on the default projects:](#how-to-create-your-own-variable-group-or-add-variables-not-present-on-the-default-projects-)
 
-# Data Monitoring tools for detector experts
 
 ## Official Manuals:
 
@@ -38,7 +40,7 @@ As of 10/23/2020 the following six groups are being saved (and also archived)
     Dark Photon Hodoscopes spill_XXXXXXXX_DPhodo.tsv
 
 
-Monitoring Data with CS-Studio:
+##Monitoring Data with CS-Studio:
 
 
     1. Log in to e1039gat1
@@ -80,7 +82,7 @@ _You should save these projects (from top left) in your own directory. This will
 ![](https://confluence.its.virginia.edu/download/attachments/44663060/exportingData.png?version=1&modificationDate=1603830165000&api=v2)
 
 
-Location
+
 ## How to create your own variable group or add variables not present on the default projects:
 
 In general to add a variable:
