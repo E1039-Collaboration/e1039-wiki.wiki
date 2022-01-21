@@ -1,18 +1,28 @@
--[Data Monitoring tools for detector experts](-#data-monitoring-tools-for-detector-experts-)
+-[Archiver data Monitoring tools for experts](-#data-monitoring-tools-for-experts-)
    
    * [Locations and Directories of main programs](-#locations-and-directories-of-main-programs-)
 
    * [EPICS ALARMS](-#epics-alarms-)
    * [Archiver Basics](-#archiver-basics-)
+   * [How to start or stop](-#how-to-start-or-stop-)
+   * [How to launch browser](-#how-to-launch-browser-) 
+   * [How to check the status of PV or archive a PV?](-#how-to-check-the-status-of-pv-or-archive-a-pv-)
+   * [Miscellaneous archiver features:](-#miscellaneous-archiver-features-)
+   * [ARCHIVER Data storage](-#archiver-data-storage-)
+   * [CS-STUDIO](-#cs-studio-)
 
-# Data Monitoring tools for detector experts
-For detector experts instructions monitoring data see:
+###How to check the status of PV or archive a PV?
+
+# Data Monitoring tools for experts
+For CS Studio based data monitoring for shift and detector experts see the following page instead:
+[CS-studio and other basic data monitoring info](https://github.com/E1039-Collaboration/e1039-wiki/wiki/Online-Data-Monitoring-tools-for-detector-experts)
+
 
 ## Locations  and Directories of main programs
-Default location of all main programs is at e1039gat1 (ssh  userName-AT-e1039gat1.xxxx.xxx)
+Default location of all main programs is at **scrun server** however you can access them through e1039gat1 (ssh  userName-AT-e1039gat1...)
 EPICS:
 
-/data2/epics-7.0.2.2/base-7.0.2.2/
+/data2/epics-7.06.1/base-7.06
 1.  Data inherited from EPICS  and stored as tsv files:
 
   /data2/e1039_data/slowcontrol_data/
@@ -64,3 +74,43 @@ firefox http://localhost:17665/mgmt/ui/index.html &
 
 
 That should bring up a window like this below  (takes approximately 30 seconds from a remote connection ie LANL to FNAL):
+
+
+###How to check the status of PV or archive a PV?
+
+1.Type (one PV per line) the name of your PV ie T1 and T2 in the example below.
+
+2.Click on Check Status
+
+3.If its not being archived (the case for new PV) click on the Archive button.
+
+4.This should bring you to the history plot. You can choose the time frame of your choice up to one year.
+
+###Miscellaneous archiver features:
+
+Plotting several PV's in the history viewer
+
+##ARCHIVER Data storage
+
+The short term storage differs from medium/long term locations for the following reasons:
+
+    Primarily, if there are network problems, they may effect some links, but at least the Archiver will still be able to store whatever data EPICS has that is valid, regardless of whether or not /data2 is reachable.
+
+    If there are network problems, the Archiver will still have access to recent (which we can define) data to serve to which ever clients can reach it regardless of whether or not /data2 is reachable.
+
+    The Archiver will respond slightly faster as there is one network hop that it will not have to do when storing or reading data.
+
+Short term (few hours): /home/epics/archiver/archappl/sts
+
+Medium Term(~2 days) : /data2/e1039_data/slowcontrol_data/epics_archiver/mts
+
+Long term: /data2/e1039_data/slowcontrol_data/epics_archiver/lts
+
+##CS-STUDIO
+Used for default monitoring of data for shifters and and detector experts
+
+###Official documentation:
+
+http://controlsystemstudio.org/
+
+http://cs-studio.sourceforge.net/docbook/
