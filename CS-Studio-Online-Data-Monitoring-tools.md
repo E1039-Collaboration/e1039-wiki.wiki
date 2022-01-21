@@ -8,7 +8,7 @@
   * [For cs-studio experts: how to change the location of the epics archiver data in cs-studio](-#for-cs-studio-experts-how-to-change-the-location-of-the-epics-archiver-data-in-cs-studio-)
   * [Other monitoring pages:](-#other-monitoring-pages-)
 
-[Data Monitoring tools for software experts](https://github.com/E1039-Collaboration/e1039-wiki/wiki/Data-Monitoring-tools-for-software-experts)
+
 
 ## Official Manuals:
 
