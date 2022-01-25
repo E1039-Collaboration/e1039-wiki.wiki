@@ -1,7 +1,7 @@
-# Status Monitor
+# Global Status Monitor
 
 It is the centralized monitor about the statuses of various online components in E1039.
-It shows the monitor summary at [http://e906-gat6.fnal.gov:8081/SpinQuestDAQStatus/](http://e906-gat6.fnal.gov:8081/SpinQuestDAQStatus/).
+It shows the monitor summary at [https://e906-gat1.fnal.gov/SpinQuestDAQStatus/](https://e906-gat1.fnal.gov/SpinQuestDAQStatus/).
 
 ## For Shift Crew
 
@@ -17,7 +17,7 @@ It shows the monitor summary at [http://e906-gat6.fnal.gov:8081/SpinQuestDAQStat
     - It *will* be auto-launched by `/data2/e1039/daq/slowcontrols/scripts/slowControlMasterLoop.sh`.
     - For now it is sometimes manually launched by `nohup /data2/e1039/daq/slowcontrols/status_monitor/status_monitor.py &>/dev/null &`.
 * The monitoring results (= HTML files) are outputted to `/data2/e1039_data/status_monitor/html`.
-* `e906-gat6:/var/www/html/SpinQuestDAQStatus` is a symbolic link to the output directory.
+* `e906-gat1:/var/www/html/SpinQuestDAQStatus` is a symbolic link to the output directory.
 
 ## Components
 
