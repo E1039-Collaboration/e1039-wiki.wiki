@@ -22,8 +22,8 @@ If a topic is listed here, everyone who works on the topic is expected to first 
 
 * Online data handling
     - [Slow control of target](https://wiki.shanti.virginia.edu/display/General/Slow+Controls+Software)
-    - Slow control (except target)
-    - Status monitor
+    - [Slow control system](/E1039-Collaboration/e1039-wiki/wiki/slow-control-system) &mdash; except the target-related devices
+    - [Global Status Monitor](/E1039-Collaboration/e1039-wiki/wiki/global-status-monitor)
 * [Online analysis](https://github.com/E1039-Collaboration/e1039-analysis/tree/master/AnaRealDst) = Analysis of real data
     - [Management of Online-Monitor program](https://github.com/E1039-Collaboration/e1039-core/tree/master/online/onlmonserver)
 * Offline analysis = Generation & analysis of simulated data
