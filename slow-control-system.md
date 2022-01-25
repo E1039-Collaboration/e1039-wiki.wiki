@@ -2,9 +2,6 @@
 
 This page overviews the user-level components of the E1039 slow control system.  Each component is explained in details separately, hopefully.
 
-## List of Monitored Variables
-
-Reference?
 
 ## Online (i.e. Real-Time) Monitor
 
@@ -39,7 +36,8 @@ Improvement in UI and similar pages for the other subsystems will be made.
 * [CS Studio Online Data Monitoring tools](/E1039-Collaboration/e1039-wiki/wiki/CS-Studio-Online-Data-Monitoring-tools)
 * MEDM?
 
-## Reference
 
-Wanted.
+## To-Do List
+
+* Any??
 
