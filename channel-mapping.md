@@ -53,16 +53,11 @@ We assume, as an example, the name of the latest mapping is `2020012301` and tha
     ./merge.sh
     ````
 1. Add a run range for the new mapping by editing `run_range.tsv`.
-1. Upload the new mapping to DB, by executing "UploadChanMap.C":
+1. Upload the new mapping to MySQL DB, by using a wrapper script:
     ```
-    source /data2/e1039/this-e1039.sh
-    cd /data2/e1039/core/default/macros/packages/geom_svc
-    root -b
-    .L UploadChanMap.C
-    UploadChanMap("taiwan", "2020113001");
-    CheckChanMap ("taiwan", 123456); // Need replace "123456" with a run number in the run range for the new mapping
+    /data2/e1039/core/default/macros/packages/geom_svc/upload-param.sh chan taiwan 2020113001
     ```
-    The last command outputs `check_chan_map.tsv`.  You better confirm that the new mapping appears in it.
+
 
 ## V1495 TDC
 
