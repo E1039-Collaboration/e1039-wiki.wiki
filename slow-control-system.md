@@ -39,5 +39,17 @@ Improvement in UI and similar pages for the other subsystems will be made.
 
 ## To-Do List
 
+List of tasks that we must complete in Feb. 2022 (before the commissioning starts):
+* Server-side components
+    * Is the 16-GB RAM of `e1039scrun` sufficient?
+    * Confirm that the server processes run fine for a long time.
+    * Confirm that the server processes restart properly after OS reboot.
+* UI for subsystem expert
+    * Define the UI functions that we expect subsystem expert to use, and implement them.
+* UI for shift crew
+    * Launch the Alarm Handler on `e1039scmon1`.
+    * Define the UI functions that we expect shift crew to use, and implement them.
+
+Any future tasks:
 * Any??
 
