@@ -44,9 +44,9 @@ List of tasks that we must complete in Feb. 2022 (before the commissioning start
     * Is the 16-GB RAM of `e1039scrun` sufficient?
     * Confirm that the server processes run fine for a long time.
     * Confirm that the server processes restart properly after OS reboot.
-* UI for subsystem expert
+* Usage of UI for subsystem expert
     * Define the UI functions that we expect subsystem expert to use, and implement them.
-* UI for shift crew
+* Usage of UI for shift crew
     * Launch the Alarm Handler on `e1039scmon1`.
     * Define the UI functions that we expect shift crew to use, and implement them.
 
