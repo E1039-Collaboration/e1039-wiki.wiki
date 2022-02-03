@@ -25,7 +25,8 @@ If a topic is listed here, everyone who works on the topic is expected to first 
     - [Slow control system](/E1039-Collaboration/e1039-wiki/wiki/slow-control-system) &mdash; except the target-related devices
     - [Global Status Monitor](/E1039-Collaboration/e1039-wiki/wiki/global-status-monitor)
 * [Online analysis](https://github.com/E1039-Collaboration/e1039-analysis/tree/master/AnaRealDst) = Analysis of real data
-    - [Management of Online-Monitor program](https://github.com/E1039-Collaboration/e1039-core/tree/master/online/onlmonserver)
+    - [AnaRealDst](https://github.com/E1039-Collaboration/e1039-analysis/tree/master/AnaRealDst) --- An example of analysis codes for real data
+    - [Online Monitor for Main DAQ Data](https://github.com/E1039-Collaboration/e1039-wiki/wiki/main-daq-online-monitor)
 * Offline analysis = Generation & analysis of simulated data
     - [Get Started](https://github.com/E1039-Collaboration/e1039-wiki/wiki/Get-Started-on-SpinQuest-Simulation)
     - [Analysis code](https://github.com/E1039-Collaboration/e1039-analysis/tree/master/SimChainDev)
