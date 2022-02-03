@@ -32,33 +32,38 @@ git checkout -b devel_onlmon
 ```
 
 
-## Modification or Addition of OnlMon Client
+## Modification or Addition of OnlMonClient
 
+You do `cd online/onlmonserver/` and modify or add a `OnlMonClient` class for your subsystem.
+* If you modify an existing class (like `OnlMonV1495.(h|cc)`), you can just do that.
+* If you add a new class, you are recommended to start with copying an existing class that has a similar function.  Note that you have to *add the new class to `LinkDef.h`*.
 
+After (or while) you make the new `OnlMonClient` class, you build `e1039-core` in your local directory.
+Below are the typical commands to do that, where the word `auto` sets the install directory to `~/e1039/git/yours/core-inst/`.
 
+```
+cd ~/e1039/git/yours/e1039-core
+./script/setup-install.sh auto
+source ../core-inst/this-e1039.sh
+./build.sh
+```
 
-Below is the recommended procedure for updating the OnlMon code.
+When you rebuild `online/onlmonserver/` (when the build failed or you make new changes), you can use the `-s` option;
 
-1. Make a new branch on GitHub and modify it.
-1. Run a test, as instructed below.
-1. Make a pull request with a short description of code modification and test result.
-1. Ask the online-software coordinator to review and accept the pull request.
-1. Let the online-software coordinator compile the updated code in the official directory.
-1. Confirm that the updated code works fine on one or two incoming runs.
+```
+./build.sh -s online/onlmonserver
+```
 
-## Test Procedure
+## Test of Modified or New OnlMonClient
+
+The test should use one of the ended runs (not the run being taken) due to several limitations at present.
+Run 3620 is assumed to be used here.
+
 
 When a client class is updated, it has to be tested before merged into the master branch.
 First of all you set up the shell environment by sourcing `this-e1039.sh` in your install directory.
 The test procedure varies with the location of update.
 
-### When only the Drawing Style of Histograms is Updated
-
-It is rather simple because the official process of the OnlMon server can be used.
-You can start the OnlMon viewer in your working directory to draw the histograms.
-```
-root /path/to/e1039-core/online/macros/OnlMon4MainDaq.C
-```
 
 ### When the Number or Filling Condition of Histograms is Updated
 
@@ -71,3 +76,11 @@ If you use run 1000 for test, you execute the following command:
 It runs in a special (development) mode so as not to overwrite the outputs made by the official decoding process.
 The OnlMon plots saved as PNG file will appear in `/data2/e1039/onlmon/plots-devel`.
 You need not execute the OnlMon viewer.
+
+
+## Adoption of Updated Version
+
+You push the new version to your GitHub repository and make a pull request.
+Then the online software manager (Kenichi) will test it, merge it and update the online core library.
+The manager will post an elog entry to explain when (in which run) the updated version took effect.
+You should confirm that the updated version is running fine.
