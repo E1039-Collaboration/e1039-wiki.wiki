@@ -59,23 +59,25 @@ When you rebuild `online/onlmonserver/` (when the build failed or you make new c
 The test should use one of the ended runs (not the run being taken) due to several limitations at present.
 Run 3620 is assumed to be used here.
 
+You can use the text terminal that you are using for `build.sh`.
+You have to do `source ../core-inst/this-e1039.sh` at least once after a successful build.
 
-When a client class is updated, it has to be tested before merged into the master branch.
-First of all you set up the shell environment by sourcing `this-e1039.sh` in your install directory.
-The test procedure varies with the location of update.
+`online/macros/TestOnlMonClient.C` is the macro to run OnlMon clients in a test environment.
+You edit the macro to register your client.
+You then execute the following command, which processes 10,000 events of run 3620;
 
-
-### When the Number or Filling Condition of Histograms is Updated
-
-In this case you have to run the OnlMon server, which is a part of the decoding process,
-because it creates and fills histograms.
-If you use run 1000 for test, you execute the following command:
 ```
-/path/to/e1039-core/script/exec-decoder.sh 1000
+root -b 'online/macros/TestOnlMonClient.C(3620, 10000)'
 ```
-It runs in a special (development) mode so as not to overwrite the outputs made by the official decoding process.
-The OnlMon plots saved as PNG file will appear in `/data2/e1039/onlmon/plots-devel`.
-You need not execute the OnlMon viewer.
+
+The OnlMon output files will appear under `/dev/shm/$USER/onlmon/plots`.
+You confirm that they are all reasonable.
+
+`online/macros/TestOnlMonClient.C` is the macro to run OnlMon clients in a test environment.
+You edit the macro to register your client.
+
+If you are adding a new client,
+you last edit `Fun4MainDaq.C` and `OnlMon4MainDaq.C` under `online/macros/` in order to activate the new client in the real-time online monitoring.
 
 
 ## Adoption of Updated Version
