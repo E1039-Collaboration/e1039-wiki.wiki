@@ -2,37 +2,40 @@
 
 
 This page explains the procedure for modifying/adding a component of the OnlMon Subsystem module.
+
+## Prerequisite 
+
+The OnlMon system is based on the Fun4All framework for the event processing.
+If you have never used the Fun4All macro and the `SubsysReco` module, please first try `e1039-analysis/AnaRealDst` for example.
+You should be able to modify one of the modules (like `AnaHodoHit`), rebuild the source code and execute `Fun4All.C`.
+
 The code structure of the whole OnlMon system is explained in [e1039-core/online/onlmonserver/README.md](https://github.com/E1039-Collaboration/e1039-core/blob/master/online/onlmonserver/README.md).
+Please take a look at the first two sections:
+ * OnlMon Client
+ * Development of OnlMon-Client Class by Subsystem Group
 
 
-## OnlMon Client
+## Preparation
 
-The functions of the OnlMon client are
-1. Define a set of histograms to be monitored,
-1. Fill the histograms per event when called by the OnlMon server, and
-1. Draw the histograms when called by the OnlMon viewer.
+You first fork or synchronize the latest version of the `E1039-Collaboration/e1039-core` GitHub repository.
+You will modify or add a class under `e1039-core/online/onlmonserver/`, test it and create a pull request.
 
-Note that the OnlMon client runs in the two independent processes, namely the OnlMon server and the OnlMon viewer.
-The histogram contents are shared via network communication.
+You then login to `e1039gat1` and clone your forked repository at `~/e1039/git/yours/e1039-core` for example.
+It should be better that you create a branch for development (`devel_onlmon`) as follows;
 
-## Development of OnlMon-Client Class by Subsystem Group
+```
+ssh e1039gat1.fnal.gov
+cd e1039/git/yours
+git clone git@github.com:yours/e1039-core.git
+cd e1039-core
+git checkout -b devel_onlmon
+```
 
-Each subsytem group is asked to develop and maintain its OnlMon-client class.
-It should not be much compilcated because a templete is available.
 
-The six functions listed below should be modified consistently with one another.
-Details are not available yet but will be described in the Doxygen document.
+## Modification or Addition of OnlMon Client
 
- | Function             | Role |
- |----------------------|------|
- | InitOnlMon()         | Initialize all variables that don't depend on the run info. |
- | InitRunOnlMon()      | Initialize all variables that depend on the run info.       |
- | ProcessEventOnlMon() | Process one given event to fill histograms.                 |
- | EndOnlMon()          | Carry out any calculations (like efficiency) after all events are processed. |
- | FindAllMonHist()     | Associate histogram objects found by name with histogram variables.  |
- | DrawMonitor()        | Design canvases, draw histograms, and decide the run-quality status. |
 
-## Code Management
+
 
 Below is the recommended procedure for updating the OnlMon code.
 
