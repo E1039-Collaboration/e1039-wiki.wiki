@@ -20,11 +20,11 @@ Please take a look at the first two sections:
 You first fork or synchronize the latest version of the `E1039-Collaboration/e1039-core` GitHub repository.
 You will modify or add a class under `e1039-core/online/onlmonserver/`, test it and create a pull request.
 
-You then login to `e1039gat1` and clone your forked repository at `~/e1039/git/yours/e1039-core` for example.
+You then login to `spinquestana1` and clone your forked repository at `~/e1039/git/yours/e1039-core` for example.
 It should be better that you create a branch for development (`devel_onlmon`) as follows;
 
 ```
-ssh e1039gat1.fnal.gov
+ssh spinquestana1.fnal.gov
 cd e1039/git/yours
 git clone git@github.com:yours/e1039-core.git
 cd e1039-core
