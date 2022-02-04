@@ -1,7 +1,8 @@
 # Online Monitor (OnlMon) for Main DAQ Data
 
+This page explains the procedure for modifying/adding an OnlMonClient class.
+Each subsytem group is expected to develop and maintain its OnlMonClient class(es).
 
-This page explains the procedure for modifying/adding a component of the OnlMon Subsystem module.
 
 ## Prerequisite 
 
