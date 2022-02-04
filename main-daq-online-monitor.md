@@ -73,11 +73,8 @@ root -b 'online/macros/TestOnlMonClient.C(3620, 10000)'
 The OnlMon output files will appear under `/dev/shm/$USER/onlmon/plots`.
 You confirm that they are all reasonable.
 
-`online/macros/TestOnlMonClient.C` is the macro to run OnlMon clients in a test environment.
-You edit the macro to register your client.
-
 If you are adding a new client,
-you last edit `Fun4MainDaq.C` and `OnlMon4MainDaq.C` under `online/macros/` in order to activate the new client in the real-time online monitoring.
+you edit `Fun4MainDaq.C` and `OnlMon4MainDaq.C` under `online/macros/`, in order to activate the new client in the real-time online monitoring.
 
 
 ## Adoption of Updated Version
