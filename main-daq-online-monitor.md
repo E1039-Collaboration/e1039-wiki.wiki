@@ -11,9 +11,7 @@ If you have never used the Fun4All macro and the `SubsysReco` module, please fir
 You should be able to modify one of the modules (like `AnaHodoHit`), rebuild the source code and execute `Fun4All.C`.
 
 The code structure of the whole OnlMon system is explained in [e1039-core/online/onlmonserver/README.md](https://github.com/E1039-Collaboration/e1039-core/blob/master/online/onlmonserver/README.md).
-Please take a look at the first two sections:
- * OnlMon Client
- * Development of OnlMon-Client Class by Subsystem Group
+Please read it through first.
 
 
 ## Preparation
