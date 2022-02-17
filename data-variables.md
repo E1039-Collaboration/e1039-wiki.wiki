@@ -18,6 +18,10 @@ The data structure is definded as C++ classes in the following repositories.  Yo
 
 * Turn ID and RF ID  
     t.b.w.
+* QIE presum: `SQEvent::get_qie_presum(i)`  
+    Never used.  Explained in DocDB ????.
+* QIE trigger count: `SQEvent::get_qie_trigger_count()`  
+    Never used.  Explained in DocDB ????.
 * RF intensity: `SQEvent::get_qie_rf_intensity(i)` in E1039 & `SRawEvent::fIntensity[16]` in E906  
     It is proportional to the number of protons.
     The coefficient varies with time/run, but you can use "1 QIE count = 30 protons" in rough estimate.qie_rf_intensity stores the raw ADC counts of RF-bucket intensities measured by the Cherenkov beam counter.
