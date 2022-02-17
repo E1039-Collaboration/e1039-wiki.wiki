@@ -54,3 +54,4 @@ The exact definition of the variables should be found in [the source code](https
 * Overall reconstruction flow: [DocDB 1283](https://seaquest-docdb.fnal.gov/cgi-bin/sso/ShowDocument?docid=1283)
     * Updates: [DocDB 1683](https://seaquest-docdb.fnal.gov/cgi-bin/sso/ShowDocument?docid=1683)
 * Sec. 4.2 of Kei's PhD thesis
+* [kTracker Q&A @ E906 UIUC TWiki](http://twiki.npl.illinois.edu/bin/view/E906/kTracker)
