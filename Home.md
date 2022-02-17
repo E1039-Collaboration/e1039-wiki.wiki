@@ -20,6 +20,9 @@ fi
 
 If a topic is listed here, everyone who works on the topic is expected to first read the document linked.
 
+* Structure and meaning of E906/E1039 data variables
+    - [Run/spill/event data](/E1039-Collaboration/e1039-wiki/wiki/data-variables)
+    - [Reconstructed data](/E1039-Collaboration/e1039-wiki/wiki/event-reconstruction)
 * Online data handling
     - [Slow control of target](https://wiki.shanti.virginia.edu/display/General/Slow+Controls+Software)
     - [Slow control system](/E1039-Collaboration/e1039-wiki/wiki/slow-control-system) &mdash; except the target-related devices
