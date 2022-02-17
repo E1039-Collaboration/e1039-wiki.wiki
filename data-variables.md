@@ -1,6 +1,9 @@
 # List and Meaning of Data Variables
 
-http://twiki.npl.illinois.edu/bin/view/E906/TableStructure
+This page is to accumulate the knowledge on the data variables of E906 and E1039.
+The similar information accumulated during E906 can be found on the UMich E906 TWiki page; http://twiki.npl.illinois.edu/bin/view/E906/TableStructure .
+That should be imported to this page time-by-time.
+
 
 ## Spectrometer Info (Main DAQ)
 
