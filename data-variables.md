@@ -34,5 +34,7 @@ The data structure is definded as C++ classes in the following repositories.  Yo
 
 * Detector and readout: [DocDB 537](https://seaquest-docdb.fnal.gov/cgi-bin/sso/ShowDocument?docid=537)
 * Live PoT: [DocDB1212](https://seaquest-docdb.fnal.gov/cgi-bin/sso/ShowDocument?docid=1212)
-
+* Intensity:Chamber (Drift?) intensity interms of QIE unit. (Question from Abi: How it is different from RF+00? Is it collection of all RF buckets QIE that falls into the drift time (600 ns) ?
+* Intensity_p:
+* PotPerQie: 
 ## Scaler Info (Scaler DAQ)
