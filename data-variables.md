@@ -33,10 +33,10 @@ The data structure is definded as C++ classes in the following repositories.  Yo
 * Event weight: `SQMCEvent::get_weight()`
     * The PYTHIA8 generator (`PHPythia8`) doesn't make use of it and thus it is always 1.
     * The E906 generator (`SQPrimaryParticleGen`) sets it to "cross section * luminosity".
-        You have to count up the event yield with the event weight, e.g. the contents of a histogram bin has to be the sum of event weights.
-        When you are interested in the absolute yield, you normalize the weighted event yield by the simulated luminosity, where the luminosity per job (=DST) is provided by `PHGenIntegral`.
-        The normalized weighted event yield means the differential cross section of the bin.
-        You could multiply it by a value of anticipated luminosity (like 1 week, 1 month, etc.) to obtain the anticipated yield of the bin.
+        You have to count up the event yield with the event weight, e.g. the contents of a histogram bin have to be the sum of event weights.
+    * When you are interested in the absolute yield, you normalize the (weighted) event yield by the simulated luminosity, where the simulated luminosity per job (=DST) is provided by `PHGenIntegral`.
+        The normalized (weighted) event yield means the differential cross section of the bin.
+        You could multiply it by a value of anticipated luminosity (like per one week, one month, etc.) to obtain the anticipated yield in the bin.
 
 ### Hit Into: `SQHit`
 
