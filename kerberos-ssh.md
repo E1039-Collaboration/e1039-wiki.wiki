@@ -34,12 +34,47 @@ hostname
 exit
 ```
 
+### Normal Use
+
+You use only `kinit` and `ssh` for normal use.
+
+```
+kinit your_Kerberos_name
+ssh your_Kerberos_name@e1039gat1.fnal.gov
+```
+
 ## MacOS
+
+The setup procedure on MacOS is similar to the one on Linux, but is slightly different and also varies with the version of MacOS.
+To be written.
 
 
 ## Windows
 
-`MIT Kerberos for Windows` and `PuTTY` by following [this FNAL page](https://fermi.servicenowservices.com/kb_view.do?sysparm_article=KB0011316).
+### Initial Setup
 
-PuTTY alone does not support the graphical environment.
-If you want to use it, you should install `Xming` for example.
+There are multiple ways (programs) of using Kerberos and SSH on Windows.
+Here you are suggested to use `MIT Kerberos for Windows` and `PuTTY`, by following [this FNAL page](https://fermi.servicenowservices.com/kb_view.do?sysparm_article=KB0011316).
+
+1. Install `MIT Kerberos for Windows`.
+    - Visit the web site, linked from the FNAL page: https://web.mit.edu/kerberos/dist/
+    - Download the `64-bit MSI Installer` for the latest version (4.1).
+    - Install it.
+1. Create the configuration file (`krb5.ini`) as explained in the FNAL page.
+1. Test the Kerberos authentication.
+    - Execute MIT Kerberos via desktop icon or start menu.
+    - Confirm that the domain is `FNAL.GOV`.  If not, the configuration file is not proper somehow.
+    - Enter your Kerberos name and password.
+1. Install `PuTTY`.
+    - Visit the web site, linked from the FNAL page: https://www.chiark.greenend.org.uk/~sgtatham/putty/
+    - Download the 64-bit MSI installer for the latest version (0.77).
+    - Install it.
+1. Configure PuTTY.
+    - Execute PuTTY via desktop icon or start menu.
+    - Create a profile, by following `Create a new SSH Profile for Kerberized Host` in the FNAL page.
+
+### Normal Use
+
+* Open MIT Kerberos and make the authentication.
+* Open PuTTY, select the saved profile and start a session.
+* PuTTY alone does not support the graphical environment.  If you want to use it, you should install `Xming` for example.
