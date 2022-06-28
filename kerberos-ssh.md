@@ -6,6 +6,9 @@ You can not only use the shell environment (i.e. text terminal) to execute progr
 Your Kerberos account has to exist and be active.
 If you don't remember its password, you first contact the Fermilab help desk to reset it.
 
+The procedure for setting up Kerberos and SSH varies with OS.
+Please jump to one of the following sections that corresponds to your OS.
+
 
 ## Linux
 
@@ -72,6 +75,14 @@ Here you are suggested to use `MIT Kerberos for Windows` and `PuTTY`, by followi
 1. Configure PuTTY.
     - Execute PuTTY via desktop icon or start menu.
     - Create a profile, by following `Create a new SSH Profile for Kerberized Host` in the FNAL page.
+        - The SSH server for E1039 is `e1039gat1.fnal.gov`.
+1. Test the SSH connection.
+    - Execute PuTTY and select the profile.
+    - Execute the following commands on the PuTTY terminal.  The 1st command should print out `e1039gat1.fnal.gov` and the 2nd command should close the connection.  If something else happened, the PuTTY configuration is not proper somehow.
+        ```
+        hostname
+        exit
+        ```
 
 ### Normal Use
 
