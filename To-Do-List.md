@@ -11,6 +11,7 @@ The time scale of finishing tasks is for now when the beam commissioning starts,
 * Study the dilution factor systematics.
 * Study the effect of target/beam misalignment. 
 * Implement an online monitor for online-reconstructed variables.
+* Adopt the E1039 software to AlmaLinux (to replace SL7) and Ubuntu (for online reconstruction).
 * Set up the more-realistic target geometry, including more objects.
 * Decide the standard way of obtaining the run number (in SubsysReco module)
     * `RUNNUMBER` in `recoConsts` or `SQRun::get_run_id()`?
