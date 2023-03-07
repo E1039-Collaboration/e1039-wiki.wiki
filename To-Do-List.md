@@ -1,20 +1,32 @@
-This page collects software-related tasks that are not mandatory at present but desired/wished to be resolved.
-All mandatory tasks should be listed elsewhere, with timeline.
-If you have any task candidate, you can add it to this list.
+This page collects software/analysis-related tasks, including online and offline functions.
+If you have any task candidate, you can add it to the "Unsorted" list first.
 If you are interested in resolving any task, you can work on it or ask Kenichi about the detail.
 
-# Technical Topics
+The time scale of finishing tasks is for now when the beam commissioning starts, i.e. April 2023.
 
-* Import the improvement on the tracking efficiency made by DarkQuest (DocDB 9723). 
-* Test the effect of the chamber realization (on resolution and efficiency).
-    * Put a typical number to see how the reconstructed track varies.
+# Mandatory Tasks
+
+* Study the dependence of the measurement inefficiency on the muon hit position (and the beam intensity).
+* Study the effect of the polarization inhomogeneity.
+* Study the dilution factor systematics.
+* Study the effect of target/beam misalignment. 
+* Set up the more-realistic target geometry, including more objects.
+* Decide the standard way of obtaining the run number (in SubsysReco module)
+    * `RUNNUMBER` in `recoConsts` or `SQRun::get_run_id()`?
+* Document a good amount of the data variables for E1039 analyzers who are not familiar with the E906 data structure.
+    * https://github.com/E1039-Collaboration/e1039-wiki/wiki/data-variables
+    * https://github.com/E1039-Collaboration/e1039-wiki/wiki/event-reconstruction
+* Establish the method of handling the in-time window.
+    * At present, each hit info (SQHit in E1039 and SRawEvent in E906) is given a flag variable.  The flag is set when decoded.
+    * E1039 had better set up a separated storage (like MySQL DB) to hold the in-time window.
+
+# Desired Tasks
+
+* Modify or replace the DST data structure so that the data file can be read/written without the E1039 libraries.
 * Stop using SRecEvent (in kTracker).
     * Separate the reco. status to tracking and vertexing.
 * Sort out the variables of the SQ interface classes.
     * SQHit::pos is needed?
-* Set up the more-realistic target geometry, including more objects.
-* Decide the standard way of obtaining the run number (in SubsysReco module)
-    * `RUNNUMBER` in `recoConsts` or `SQRun::get_run_id()`?
 * Factor out functions of kTracker into separated SubsysReco modules.
     * Functions that are useful for other analyses.
     * `EventReducer`?
@@ -26,14 +38,31 @@ If you are interested in resolving any task, you can work on it or ask Kenichi a
     * Dependence on the order of detector IDs
 * Remove from `Fun4Sim.C` the parameters that are rarely changed from their default value.
     * The parameters for `PHG4Reco`.
+    * A proper default value of `collimator_pos_z` in `G4_Beamline.C`, instead of `target_coil_pos_z - 302.36` in `Fun4Sim.C`.* Factor out functions of kTracker into separated SubsysReco modules.
+    * Functions that are useful for other analyses.
+    * `EventReducer`?
+    * Track finder.
+    * Track fitter.
+        * Drop the LEGACY type (``KalmanFitter'')??
+    * `SQReco::enable_eval` is not in use?
+    * Evaluation output?
+    * Dependence on the order of detector IDs
+* Remove from `Fun4Sim.C` the parameters that are rarely changed from their default value.
+    * The parameters for `PHG4Reco`.
     * A proper default value of `collimator_pos_z` in `G4_Beamline.C`, instead of `target_coil_pos_z - 302.36` in `Fun4Sim.C`.
-* Establish the method of handling the in-time window.
-    * At present, each hit info (SQHit in E1039 and SRawEvent in E906) is given a flag variable.  The flag is set when decoded.
-    * E1039 had better set up a separated storage (like MySQL DB) to hold the in-time window.
 * Improve `TruthNodeMaker`.
     * The true-reco. track matching in it (which sets `SQTrack::get_rec_track_id()`) does not work, just because it is registered before `SQReco` in `Fun4Sim.C`.
     * Other methods of the track matching should be implemented as options.
-* Document a good amount of the data variables for E1039 analyzers who are not familiar with the E906 data structure.
-    * https://github.com/E1039-Collaboration/e1039-wiki/wiki/data-variables
-    * https://github.com/E1039-Collaboration/e1039-wiki/wiki/event-reconstruction
+
+# Optional Tasks
+
+* n/a
+
+# Unsorted Tasks
+
+* Import the improvement on the tracking efficiency made by DarkQuest (DocDB 9723). 
+* Test the effect of the chamber realization (on resolution and efficiency).
+    * Put a typical number to see how the reconstructed track varies.
+
+
 
