@@ -10,6 +10,7 @@ The time scale of finishing tasks is for now when the beam commissioning starts,
 * Study the effect of the polarization inhomogeneity.
 * Study the dilution factor systematics.
 * Study the effect of target/beam misalignment. 
+* Implement an online monitor for online-reconstructed variables.
 * Set up the more-realistic target geometry, including more objects.
 * Decide the standard way of obtaining the run number (in SubsysReco module)
     * `RUNNUMBER` in `recoConsts` or `SQRun::get_run_id()`?
