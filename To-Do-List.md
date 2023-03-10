@@ -10,7 +10,7 @@ The time scale of finishing tasks is for now when the beam commissioning starts,
 * Study the effect of the polarization inhomogeneity.
 * Study the dilution factor systematics.
 * Study the effect of target/beam misalignment. 
-* Implement an online monitor for online-reconstructed variables.
+* Implement an online-monitoring display (GUI) for online-reconstructed variables.
 * Adopt the E1039 software to AlmaLinux (to replace SL7) and Ubuntu (for online reconstruction).
 * Set up the more-realistic target geometry, including more objects.
 * Decide the standard way of obtaining the run number (in SubsysReco module)
@@ -20,7 +20,7 @@ The time scale of finishing tasks is for now when the beam commissioning starts,
     * https://github.com/E1039-Collaboration/e1039-wiki/wiki/event-reconstruction
 * Establish the method of handling the in-time window.
     * At present, each hit info (SQHit in E1039 and SRawEvent in E906) is given a flag variable.  The flag is set when decoded.
-    * E1039 had better set up a separated storage (like MySQL DB) to hold the in-time window.
+    * E1039 had better set up a separated storage (like MySQL DB) to hold the in-time window and be updated as needed.
 
 # Desired Tasks
 
