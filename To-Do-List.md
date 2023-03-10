@@ -8,7 +8,7 @@ The time scale of finishing tasks is for now when the beam commissioning starts,
 
 * Study the dependence of the measurement inefficiency on the muon hit position (and the beam intensity).
 * Study the effect of the polarization inhomogeneity.
-* Study the dilution factor systematics.
+* Study the dilution factor systematics for J/psi.  Need a longer time.
 * Study the effect of target/beam misalignment. 
 * Implement an online-monitoring display (GUI) for online-reconstructed variables.
 * Adopt the E1039 software to AlmaLinux (to replace SL7) and Ubuntu (for online reconstruction).
