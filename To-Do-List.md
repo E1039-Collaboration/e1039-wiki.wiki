@@ -2,7 +2,14 @@ This page collects software/analysis-related tasks, including online and offline
 If you have any task candidate, you can add it to the "Unsorted" list first.
 If you are interested in resolving any task, you can work on it or ask Kenichi about the detail.
 
-The time scale of finishing tasks is for now when the beam commissioning starts, i.e. April 2023.
+# Time Scale and Manpower
+
+The time scales of finishing the mandatory tasks are
+* When the beam commissioning starts (like April 2023), and
+* When the physics data analysis starts (like July 2023?).
+
+The collaboration needs more manpower to complete these tasks in time.
+Can any offsite people join in the software development?
 
 # Mandatory Tasks
 
@@ -11,19 +18,25 @@ The time scale of finishing tasks is for now when the beam commissioning starts,
 * Study the dilution factor systematics for J/psi.  Need a longer time.
 * Study the effect of target/beam misalignment. 
 * Implement an online-monitoring display (GUI) for online-reconstructed variables.
-* Adopt the E1039 software to AlmaLinux (to replace SL7) and Ubuntu (for online reconstruction).
-* Set up the more-realistic target geometry, including more objects.
-* Decide the standard way of obtaining the run number (in SubsysReco module)
+* Finalize the 3D event display.
+* Adopt the E1039 software to Ubuntu (which is used for online reconstruction).
+* Update the geometry information.
+    * Make use of the optical survey result.
+    * Implement the hodoscope gap at Y ~ 0 (if not yet done).
+    * Set up more-realistic target geometry, including more objects.
+* Update the vertex fit (to use GenFit).
+* Decide the standard way of obtaining the run number (in SubsysReco module).
     * `RUNNUMBER` in `recoConsts` or `SQRun::get_run_id()`?
-* Document a good amount of the data variables for E1039 analyzers who are not familiar with the E906 data structure.
-    * https://github.com/E1039-Collaboration/e1039-wiki/wiki/data-variables
-    * https://github.com/E1039-Collaboration/e1039-wiki/wiki/event-reconstruction
 * Establish the method of handling the in-time window.
     * At present, each hit info (SQHit in E1039 and SRawEvent in E906) is given a flag variable.  The flag is set when decoded.
     * E1039 had better set up a separated storage (like MySQL DB) to hold the in-time window and be updated as needed.
 
 # Desired Tasks
 
+* Document a good amount of the data variables for E1039 analyzers who are not familiar with the E906 data structure.
+    * https://github.com/E1039-Collaboration/e1039-wiki/wiki/data-variables
+    * https://github.com/E1039-Collaboration/e1039-wiki/wiki/event-reconstruction
+* Adopt the E1039 software to AlmaLinux (which replaces SL7).
 * Modify or replace the DST data structure so that the data file can be read/written without the E1039 libraries.
 * Stop using SRecEvent (in kTracker).
     * Separate the reco. status to tracking and vertexing.
@@ -40,25 +53,13 @@ The time scale of finishing tasks is for now when the beam commissioning starts,
     * Dependence on the order of detector IDs
 * Remove from `Fun4Sim.C` the parameters that are rarely changed from their default value.
     * The parameters for `PHG4Reco`.
-    * A proper default value of `collimator_pos_z` in `G4_Beamline.C`, instead of `target_coil_pos_z - 302.36` in `Fun4Sim.C`.* Factor out functions of kTracker into separated SubsysReco modules.
-    * Functions that are useful for other analyses.
-    * `EventReducer`?
-    * Track finder.
-    * Track fitter.
-        * Drop the LEGACY type (``KalmanFitter'')??
-    * `SQReco::enable_eval` is not in use?
-    * Evaluation output?
-    * Dependence on the order of detector IDs
-* Remove from `Fun4Sim.C` the parameters that are rarely changed from their default value.
-    * The parameters for `PHG4Reco`.
     * A proper default value of `collimator_pos_z` in `G4_Beamline.C`, instead of `target_coil_pos_z - 302.36` in `Fun4Sim.C`.
-* Improve `TruthNodeMaker`.
-    * The true-reco. track matching in it (which sets `SQTrack::get_rec_track_id()`) does not work, just because it is registered before `SQReco` in `Fun4Sim.C`.
-    * Other methods of the track matching should be implemented as options.
 
 # Optional Tasks
 
-* n/a
+* Improve `TruthNodeMaker`.
+    * The true-reco. track matching in it (which sets `SQTrack::get_rec_track_id()`) does not work, just because it is registered before `SQReco` in `Fun4Sim.C`.
+    * Other methods of the track matching should be implemented as options.
 
 # Unsorted Tasks
 
