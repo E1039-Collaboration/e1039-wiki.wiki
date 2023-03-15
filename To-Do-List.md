@@ -1,11 +1,11 @@
 This page collects software/analysis-related tasks, including online and offline functions.
 If you have any task candidate, you can add it to the "Unsorted" list first.
-If you are interested in resolving any task, you can work on it or ask Kenichi about the detail.
+If you are interested in resolving any task, you can put your name on it and start working out.
 
 # Time Scale and Manpower
 
 The time scales of finishing the mandatory tasks are
-* When the beam commissioning starts (like April 2023), and
+* When the beam commissioning starts (like April 2023), or
 * When the physics data analysis starts (like July 2023?).
 
 The collaboration needs more manpower to complete these tasks in time.
@@ -24,6 +24,7 @@ Can any offsite people join in the software development?
     * Make use of the optical survey result.
     * Implement the hodoscope gap at Y ~ 0 (if not yet done).
     * Set up more-realistic target geometry, including more objects.
+* Implement the straight-track-based alignment algorithm (Millepede).
 * Update the vertex fit (to use GenFit).
 * Decide the standard way of obtaining the run number (in SubsysReco module).
     * `RUNNUMBER` in `recoConsts` or `SQRun::get_run_id()`?
