@@ -13,10 +13,10 @@ Can any offsite people join in the software development?
 
 # Mandatory Tasks
 
-* Study the dependence of the measurement inefficiency on the muon hit position (and the beam intensity).
 * Study the effect of the polarization inhomogeneity.
 * Study the dilution factor systematics for J/psi.  Need a longer time.
 * Study the effect of target/beam misalignment. 
+* Study the dependence of the measurement inefficiency on the muon hit position (and the beam intensity).
 * Implement an online-monitoring display (GUI) for online-reconstructed variables.
 * Finalize the 3D event display.
 * Adopt the E1039 software to Ubuntu (which is used for online reconstruction).
@@ -26,8 +26,6 @@ Can any offsite people join in the software development?
     * Set up more-realistic target geometry, including more objects.
 * Implement the straight-track-based alignment algorithm (Millepede).
 * Update the vertex fit (to use GenFit).
-* Decide the standard way of obtaining the run number (in SubsysReco module).
-    * `RUNNUMBER` in `recoConsts` or `SQRun::get_run_id()`?
 * Establish the method of handling the in-time window.
     * At present, each hit info (SQHit in E1039 and SRawEvent in E906) is given a flag variable.  The flag is set when decoded.
     * E1039 had better set up a separated storage (like MySQL DB) to hold the in-time window and be updated as needed.
@@ -38,9 +36,11 @@ Can any offsite people join in the software development?
     * https://github.com/E1039-Collaboration/e1039-wiki/wiki/data-variables
     * https://github.com/E1039-Collaboration/e1039-wiki/wiki/event-reconstruction
 * Adopt the E1039 software to AlmaLinux (which replaces SL7).
+* Decide the standard way of obtaining the run number (in SubsysReco module).
+    * `RUNNUMBER` in `recoConsts` or `SQRun::get_run_id()`?
 * Modify or replace the DST data structure so that the data file can be read/written without the E1039 libraries.
 * Stop using SRecEvent (in kTracker).
-    * Separate the reco. status to tracking and vertexing.
+* Separate the reco. status to tracking and vertexing.
 * Sort out the variables of the SQ interface classes.
     * SQHit::pos is needed?
 * Factor out functions of kTracker into separated SubsysReco modules.
