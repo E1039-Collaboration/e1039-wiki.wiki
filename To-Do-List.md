@@ -5,8 +5,8 @@ If you are interested in resolving any task, you can put your name on it and sta
 # Time Scale and Manpower
 
 The time scales of finishing the mandatory tasks are
-* When the beam commissioning starts (like April 2023), or
-* When the physics data analysis starts (like July 2023?).
+* When the beam commissioning starts (in May 2023 at earliest), or
+* When the (physics) data analysis starts (in July 2023 at latest).
 
 The collaboration needs more manpower to complete these tasks in time.
 Can any offsite people join in the software development?
@@ -37,7 +37,7 @@ The person in charge of each task is quite tentative.
     * At present, each hit info (SQHit in E1039 and SRawEvent in E906) is given a flag variable.  The flag is set when decoded.
     * E1039 had better set up a separated storage (like MySQL DB) to hold the in-time window and be updated as needed.
 * [Kun] Prepare for the migration from SL7 to AlmaLinux.
-    * Schedule the steps.
+    * Transfer the knowledge from Hugo.
     * Adopt the E1039 software to AlmaLinux (which replaces SL7).
 
 # Desired Tasks
