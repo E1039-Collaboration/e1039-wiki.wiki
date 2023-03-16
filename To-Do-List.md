@@ -11,22 +11,29 @@ The time scales of finishing the mandatory tasks are
 The collaboration needs more manpower to complete these tasks in time.
 Can any offsite people join in the software development?
 
+# On 2023-03-16
+
+* Add any missing "Mandatory" task, or move from the "Desired"/"Optional" lists.
+* Assign a person to each mandatory task.
+
 # Mandatory Tasks
 
-* Study the effect of the polarization inhomogeneity.
-* Study the dilution factor systematics for J/psi.  Need a longer time.
-* Study the effect of target/beam misalignment. 
-* Study the dependence of the measurement inefficiency on the muon hit position (and the beam intensity).
-* Implement an online-monitoring display (GUI) for online-reconstructed variables.
-* Finalize the 3D event display.
-* Adopt the E1039 software to Ubuntu (which is used for online reconstruction).
+The person in charge of each task is quite tentative.
+
+* [Zulkaida] Study the effect of the polarization inhomogeneity.
+* [Zulkaida] Study the dilution factor systematics for J/psi.  Need a longer time.
+* [Zulkaida] Study the effect of target/beam misalignment. 
+* [??] Study the dependence of the measurement inefficiency on the muon hit position (and the beam intensity).
+* [OR WG] Implement an online-monitoring display (GUI) for online-reconstructed variables.
+* [Kenichi] Finalize the 3D event display.
+* [Arthur/Kenichi] Adopt the E1039 software to Ubuntu (which is used for online reconstruction).
 * Update the geometry information.
-    * Make use of the optical survey result.
-    * Implement the hodoscope gap at Y ~ 0 (if not yet done).
-    * Set up more-realistic target geometry, including more objects.
-* Implement the straight-track-based alignment algorithm (Millepede).
-* Update the vertex fit (to use GenFit).
-* Establish the method of handling the in-time window.
+    * [Kun] Make use of the optical survey result.
+    * [Kenichi] Implement the hodoscope gap at Y ~ 0 (if not yet done).
+    * [Zulkaida] Set up more-realistic target geometry, including more objects.
+* [Kun] Implement the straight-track-based alignment algorithm (Millepede).
+* [Abi] Update the vertex fit (to use GenFit).
+* [??] Establish the method of handling the in-time window.
     * At present, each hit info (SQHit in E1039 and SRawEvent in E906) is given a flag variable.  The flag is set when decoded.
     * E1039 had better set up a separated storage (like MySQL DB) to hold the in-time window and be updated as needed.
 
