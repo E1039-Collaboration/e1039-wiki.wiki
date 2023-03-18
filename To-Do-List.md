@@ -38,14 +38,13 @@ The person in charge of each task is quite tentative.
     * E1039 had better set up a separated storage (like MySQL DB) to hold the in-time window and be updated as needed.
 * [Kun] Prepare for the migration from SL7 to AlmaLinux.
     * Transfer the knowledge from Hugo.
-    * Adopt the E1039 software to AlmaLinux (which replaces SL7).
+    * Adopt the E1039 software to AlmaLinux (which replaces SL7; EoL = 2024-June-30).
 
 # Desired Tasks
 
 * Document a good amount of the data variables for E1039 analyzers who are not familiar with the E906 data structure.
     * https://github.com/E1039-Collaboration/e1039-wiki/wiki/data-variables
     * https://github.com/E1039-Collaboration/e1039-wiki/wiki/event-reconstruction
-
 * Decide the standard way of obtaining the run number (in SubsysReco module).
     * `RUNNUMBER` in `recoConsts` or `SQRun::get_run_id()`?
 * Modify or replace the DST data structure so that the data file can be read/written without the E1039 libraries.
