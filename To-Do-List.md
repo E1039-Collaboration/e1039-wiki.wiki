@@ -11,19 +11,12 @@ The time scales of finishing the mandatory tasks are
 The collaboration needs more manpower to complete these tasks in time.
 Can any offsite people join in the software development?
 
-# On 2023-03-16
-
-* Add any missing "Mandatory" task, or move from the "Desired"/"Optional" lists.
-* Assign a person to each mandatory task.
-
 # Mandatory Tasks
-
-The person in charge of each task is quite tentative.
 
 * [Zulkaida] Study the effect of the polarization inhomogeneity.
 * [Zulkaida] Study the dilution factor systematics for J/psi.  Need a longer time.
 * [Zulkaida] Study the effect of target/beam misalignment. 
-* [Dinupa] Study the dependence of the measurement inefficiency on the muon hit position (and the beam intensity).
+* [Dinupa/Eric] Study the dependence of the measurement inefficiency on the muon hit position (and the beam intensity).
 * [Eric/Jay] Implement an online-monitoring display (GUI) for online-reconstructed variables.
 * [Kenichi] Finalize the 3D event display.
 * [Arthur/Kenichi] Adopt the E1039 software to Ubuntu (which is used for online reconstruction).
@@ -37,7 +30,7 @@ The person in charge of each task is quite tentative.
     * At present, each hit info (SQHit in E1039 and SRawEvent in E906) is given a flag variable.  The flag is set when decoded.
     * E1039 had better set up a separated storage (like MySQL DB) to hold the in-time window and be updated as needed.
 * [Kun] Prepare for the migration from SL7 to AlmaLinux.
-    * Transfer the knowledge from Hugo.
+    * Transfer the knowledge from Hugo before he gets occupied with another task.
     * Adopt the E1039 software to AlmaLinux (which replaces SL7; EoL = 2024-June-30).
 
 # Desired Tasks
