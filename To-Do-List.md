@@ -35,6 +35,7 @@ Can any offsite people join in the software development?
 
 # Desired Tasks
 
+* Establish the method of comparing the reconstructed position of track/dimuon vertex to the surveyed position of target cells.
 * Document a good amount of the data variables for E1039 analyzers who are not familiar with the E906 data structure.
     * https://github.com/E1039-Collaboration/e1039-wiki/wiki/data-variables
     * https://github.com/E1039-Collaboration/e1039-wiki/wiki/event-reconstruction
