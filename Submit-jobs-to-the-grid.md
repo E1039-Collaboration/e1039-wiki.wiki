@@ -24,19 +24,31 @@ You could learn the Grid usage by trying the following procedure.
     kinit
     <type your pwd>
     ```
-1. Modify the shell scripts based on your needs:
-Example macro: [here](https://github.com/E1039-Collaboration/e1039-analysis/blob/master/SimChainDev/gridsub.sh).
+1. Modify a job-submission script based on your needs.
+    * An example is [e1039-analysis/SimChainDev/gridsub.sh](https://github.com/E1039-Collaboration/e1039-analysis/blob/master/SimChainDev/gridsub.sh).
+    * Scripts with the same name under `e1039-analysis` work similarly.
 1. Test run the job locally
     ```bash
-    ./gridsub.sh test-10k 0 2 10000 >test-local.log
+    ./gridsub.sh test-10k 0 2 10000
     ```
 1. Test run small batch tests
     ```bash
-    ./gridsub.sh test-10k 1 2 10000 >test-grid.log
+    ./gridsub.sh test-10k 1 2 10000
     ```
+    - You will be asked to copy and paste an authentication URL to your web browser.
     - You can run `jobsub_q --user=$USER` (or its alias `jobsub_q_mine`) to check the status of your jobs.
 1. Run your jobs
-    - Using the job id to check job status [FIFE monitor](https://fifemon.fnal.gov/monitor/d/000000115/job-cluster-summary?refresh=5m&orgId=1)
+    - You adjust the command-line arguments of `gridsub.sh` as you need.
+    - You can use [FIFE monitor](https://fifemon.fnal.gov/monitor/d/000000115/job-cluster-summary?refresh=5m&orgId=1) to check the job status.
+
+# Notes
+* Normal E1039 user can 
+    * Write output files _only_ under `/pnfs/e1039/scratch/users` and
+    * Read all files under `/pnfs/e1039` and `/pnfs/e906`.
+* Special E1039 users for data production etc. should be able to write output files to any directory under `/pnfs/e1039`.
+    But no user has been configured so.
+* The back-end system of the job submission at Fermilab was changed to `jobsub_lite` in Feb. 2023.
+    You can find details in [DocDB 10460](https://seaquest-docdb.fnal.gov/cgi-bin/sso/ShowDocument?docid=10460).
 
 # Tips
 ## How to exclude bad OSG nodes
