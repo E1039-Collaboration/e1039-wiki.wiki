@@ -48,7 +48,7 @@ You could learn the Grid usage by trying the following procedure.
 * Only granted users can write output files to any directory under `/pnfs/e1039`.
     * Mainly for data production.
     * The granted users (i.e. assigned the `Production` role) can be found at [this FIfemon page](https://fifemon.fnal.gov/monitor/d/6WPVJ87Zz/user-info?var-uid=&var-username=&var-fullname=&var-dn=&var-experiment=spinquest&var-role=Production&orgId=1).
-        If it does not work, you can manually 
+        If the link does not work, you can manually 
         1. Visit [Fifemon](https://fifemon.fnal.gov/),
         1. Search for `User Info` to open that dashboard, and
         1. Set `Experiments` to `spinquest` and `Role` to `Production`.
