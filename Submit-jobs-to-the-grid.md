@@ -41,12 +41,19 @@ You could learn the Grid usage by trying the following procedure.
     - You adjust the command-line arguments of `gridsub.sh` as you need.
     - You can use [FIFE monitor](https://fifemon.fnal.gov/monitor/d/000000115/job-cluster-summary?refresh=5m&orgId=1) to check the job status.
 
-# Notes
+# Write Permission
 * Normal E1039 user can 
     * Write output files _only_ under `/pnfs/e1039/scratch/users` and
     * Read all files under `/pnfs/e1039` and `/pnfs/e906`.
-* Special E1039 users for data production etc. should be able to write output files to any directory under `/pnfs/e1039`.
-    But no user has been configured so.
+* Only granted users can write output files to any directory under `/pnfs/e1039`.
+    * Mainly for data production.
+    * The granted users (i.e. assigned the `Production` role) can be checked at [this FIfemon page](https://fifemon.fnal.gov/monitor/d/6WPVJ87Zz/user-info?var-uid=&var-username=&var-fullname=&var-dn=&var-experiment=spinquest&var-role=Production&orgId=1).
+        If it does not work, you can manually 
+        1. Visit [Fifemon](https://fifemon.fnal.gov/),
+        1. Search for `User Info` to open that dashboard, and
+        1. Set `Experiments` to `spinquest` and `Role` to `Production`.
+
+# Notes
 * The back-end system of the job submission at Fermilab was changed to `jobsub_lite` in Feb. 2023.
     You can find details in [DocDB 10460](https://seaquest-docdb.fnal.gov/cgi-bin/sso/ShowDocument?docid=10460).
 
