@@ -48,6 +48,16 @@ The exact definition of the variables should be found in [the source code](https
 | D2+3 tracklet | 6 | 3 | a.k.a. back-partial track |
 | Global track  | 7 | 4 |  |
 
+## Hodoscope Masking (a.k.a. Chamber-to-Hodoscope Matching)
+
+The algorithm (i.e. code) can be found [here](https://github.com/E1039-Collaboration/e1039-core/blob/master/packages/reco/ktracker/EventReducer.cxx#L435).
+It is usually applied after the in-time cut.
+After the in-time cut, we suppose that all remaining hodoscope hits are in time (i.e. coming from the triggered RF bucket) but chamber hits are a mixture of in time and out of time.
+The c-to-h matching is to remove the remaining out-of-time chamber hits.
+
+In the c-to-h matching, we check if each chamber hit matches with any hodoscope hit in X-Y plane at the station of the chamber hit.
+If so, the chamber and hodoscope hits should be created by an in-time muon, and thus the chamber hit is kept.
+If not, the chamber hit is removed.
 
 ## Reference
 
