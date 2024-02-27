@@ -31,7 +31,7 @@ The data structure is definded as C++ classes in the following repositories.  Yo
     * An event can be fired by many triggers. To get the triggers fired : `SQEvent::get_trigger()`
     * Return is an integer.
     * Convert the decimal to binary to get the bit stream. Each resultant bit is assigned to a trigger.
-    * Check [`get_trigger(SQEvent::TrigerMask)`](https://github.com/E1039-Collaboration/e1039-core/blob/master/interface_main/SQEvent.h#L69-L70) to see if a particular trigger is fired in the event considered.    
+    * Use [`get_trigger(SQEvent::TrigerMask)`](https://github.com/E1039-Collaboration/e1039-core/blob/master/interface_main/SQEvent.h#L69-L70) to see if a particular trigger is fired in the event considered.    
     * Check [`TrigerMask`](https://github.com/E1039-Collaboration/e1039-core/blob/master/interface_main/SQEvent.h#L21-L31) for the trigger assignment.
 
 ### MC Event Info: `SQMCEvent`
