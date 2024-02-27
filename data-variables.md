@@ -27,10 +27,12 @@ The data structure is definded as C++ classes in the following repositories.  Yo
     The coefficient varies with time/run, but you can use "1 QIE count = 30 protons" in rough estimate.qie_rf_intensity stores the raw ADC counts of RF-bucket intensities measured by the Cherenkov beam counter.
     It has 33 elements (RF-16...RF+16), where RF+00 corresponds to the triggered RF bucket.
     RF+01/RF-01 corresponds to the next/previous RF bucket.
-*Trigger:
-        * An event can fire many triggers. To get the triggers fired : SQEvent::get_trigger()
-        * Return is a decimal between 0 and 1023.
-        * Conver the decimal to binary to get the bit stream. Each resultant bit is assigned to a trigger. Check https://github.com/E1039-Collaboration/e1039-core/blob/master/interface_main/SQEvent.h#L21-L31 for the trigger assignement.
+* Trigger:
+    * An event can be fired by many triggers. To get the triggers fired : `SQEvent::get_trigger()`
+    * Return is an integer.
+    * Convert the decimal to binary to get the bit stream. Each resultant bit is assigned to a trigger.
+    * Check [`get_trigger(SQEvent::TrigerMask)`](https://github.com/E1039-Collaboration/e1039-core/blob/master/interface_main/SQEvent.h#L69-L70) to see if a particular trigger is fired in the event considered.    
+    * Check [`TrigerMask`](https://github.com/E1039-Collaboration/e1039-core/blob/master/interface_main/SQEvent.h#L21-L31) for the trigger assignment.
 
 ### MC Event Info: `SQMCEvent`
 
