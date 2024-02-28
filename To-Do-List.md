@@ -17,6 +17,7 @@ Can any offsite people join in the software development?
 * [Yoshiki/Yoshiyuki] Study the dilution factor systematics for J/psi.
 * [Jay] Study the effect of target/beam misalignment. 
 * [Vaniya] Study the dependence of the measurement inefficiency on the muon hit position (and the beam intensity).
+* [Chatura] Establish the automated scheme of semi-online reconstruction.
 * [Jay/Viktor] Implement an online-monitoring display (GUI) for online-reconstructed variables.
 * [Kenichi] Finalize the 3D event display.
 * [Arthur/Kenichi] Adopt the E1039 software to Ubuntu (which is used for online reconstruction).
