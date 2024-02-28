@@ -14,7 +14,7 @@ Can any offsite people join in the software development?
 # Mandatory Tasks
 
 * [???] Study the effect of the polarization inhomogeneity.
-* [] Study the dilution factor systematics for J/psi.
+* [Yoshiki/Yoshiyuki] Study the dilution factor systematics for J/psi.
 * [Jay] Study the effect of target/beam misalignment. 
 * [Vaniya] Study the dependence of the measurement inefficiency on the muon hit position (and the beam intensity).
 * [Jay/Viktor] Implement an online-monitoring display (GUI) for online-reconstructed variables.
@@ -23,7 +23,7 @@ Can any offsite people join in the software development?
 * Update the geometry information.
     * [Kenichi] Implement the hodoscope gap at Y ~ 0.
     * [Jay] Set up more-realistic target geometry, including more objects.
-* [Kun] Implement the straight-track-based alignment algorithm (Millepede).
+* [Kun?] Implement the straight-track-based alignment algorithm (Millepede).
 * [Kun?] Update the vertex fit (to use GenFit).
 * [Kenichi] Establish the method of handling the in-time window.
     * At present, each hit info (SQHit in E1039 and SRawEvent in E906) is given a flag variable.  The flag is set when decoded.
