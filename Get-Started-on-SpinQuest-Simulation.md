@@ -20,7 +20,7 @@ To access those machines, please start with [obtaining a Fermilab computing acco
 1. Setup: Source the setup macro to set up the environments
 
     ```
-    source /e906/app/software/osg/software/e1039/this-e1039.sh
+    source /exp/seaquest/app/software/osg/software/e1039/this-e1039.sh
     ```
 
 1. Check out the code: Check out analysis repository `e1039-analysis` from our GitHub page
