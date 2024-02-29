@@ -44,7 +44,7 @@ The data structure is definded as C++ classes in the following repositories.  Yo
         The normalized (weighted) event yield means the differential cross section of the bin.
         You could multiply it by a value of anticipated luminosity (like per one week, one month, etc.) to obtain the anticipated yield in the bin.
 
-### Hit Into: `SQHit`
+### Hit Info: `SQHit`
 
 ## Beam Info (Beam DAQ)
 
