@@ -12,7 +12,7 @@ The "resource", "share" and "core" packages are available in the group-level dir
 
 | Directory | Location |
 | ---- | ---- |
-| Working | `/e906/app/software/osg/software/e1039` |
+| Working | `/exp/seaquest/app/software/osg/software/e1039` |
 | CVMFS   | `/cvmfs/seaquest.opensciencegrid.org/seaquest/software/e1039` |
 
 
@@ -20,7 +20,7 @@ The "resource", "share" and "core" packages are available in the group-level dir
 
 | Directory | Location |
 | ---- | ---- |
-| Working | `/e906/app/software/osg/users` |
+| Working | `/exp/seaquest/app/software/osg/users` |
 | CVMFS   | `/cvmfs/seaquest.opensciencegrid.org/seaquest/users` |
 
 ### Usage
