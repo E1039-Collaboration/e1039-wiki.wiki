@@ -31,9 +31,9 @@ Can any offsite people join in the software development?
 * [Kenichi] Establish the method of handling the in-time window.
     * At present, each hit info (SQHit in E1039 and SRawEvent in E906) is given a flag variable.  The flag is set when decoded.
     * E1039 had better set up a separated storage (like MySQL DB) to hold the in-time window and be updated as needed.
-* [Kun] Prepare for the migration from SL7 to AlmaLinux.
-    * Transfer the knowledge from Hugo before he gets occupied with another task.
+* [Kun/Kenichi] Prepare for the migration from SL7 to AlmaLinux.
     * Adopt the E1039 software to AlmaLinux (which replaces SL7; EoL = 2024-June-30).
+    * Fermilab expects Sea/SpinQuest to complete the migration in April.
 
 # Desired Tasks
 
