@@ -6,11 +6,11 @@ Page 9 of [docDB#5509](https://seaquest-docdb.fnal.gov/cgi-bin/private/ShowDocum
  - Logon to a submitter node, e.g. `spinquestgpvm01.fnal.gov` or `gpvm02`.  On other computers the following steps won't work.
  - Source the setup script as follows.  It sets up a bunch of shell variables and commands for job submission.  There are many similar scripts for this purpose, but this one will be our officially-maintained version.
     ```
-    source /e906/app/software/script/setup-jobsub-spinquest.sh
+    source /exp/seaquest/e906/app/software/script/setup-jobsub-spinquest.sh
     ```
  - You can add the following line to your ".bashrc" in order to auto-source the setup script.
     ```
-    test ${HOSTNAME:0:13} = 'spinquestgpvm' && source /e906/app/software/script/setup-jobsub-spinquest.sh
+    test ${HOSTNAME:0:13} = 'spinquestgpvm' && source /exp/seaquest/e906/app/software/script/setup-jobsub-spinquest.sh
     ```
  - You can source "setup-jobsub-seaquest.sh" in the identical directory to select the SeaQuest jobsub environment.
 
