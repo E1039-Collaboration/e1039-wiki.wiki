@@ -10,7 +10,7 @@ Page 9 of [docDB#5509](https://seaquest-docdb.fnal.gov/cgi-bin/private/ShowDocum
     ```
  - You can add the following line to your ".bashrc" in order to auto-source the setup script.
     ```
-    test ${HOSTNAME:0:13} = 'spinquestgpvm' && source /exp/seaquest/e906/app/software/script/setup-jobsub-spinquest.sh
+    test ${HOSTNAME:0:13} = 'spinquestgpvm' && source /exp/seaquest/app/software/script/setup-jobsub-spinquest.sh
     ```
  - You can source "setup-jobsub-seaquest.sh" in the identical directory to select the SeaQuest jobsub environment.
 
