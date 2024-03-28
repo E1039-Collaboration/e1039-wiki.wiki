@@ -22,6 +22,7 @@ Can any offsite people join in the software development?
 * [Chatura] Establish the automated scheme of semi-online reconstruction.
 * [Jay/Viktor] Implement an online-monitoring display (GUI) for online-reconstructed variables.
 * [Kenichi] Finalize the 3D event display.
+* [Kenichi] Finalize the physics trigger, using high-stat. background MC events.
 * [Arthur/Kenichi] Adopt the E1039 software to Ubuntu (which is used for online reconstruction).
 * Update the geometry information.
     * [Kenichi] Implement the hodoscope gap at Y ~ 0.
