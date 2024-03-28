@@ -5,8 +5,8 @@ If you are interested in resolving any task, you can put your name on it and sta
 # Time Scale and Manpower
 
 The time scales of finishing the mandatory tasks are
-* When the beam commissioning starts (in March 2024), or
-* When the (physics) data analysis starts (in April 2024).
+* When the beam commissioning starts (in April 2024), or
+* When the (physics) data analysis starts (in June 2024).
 
 The collaboration needs more manpower to complete these tasks in time.
 Can any offsite people join in the software development?
