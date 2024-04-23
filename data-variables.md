@@ -52,5 +52,73 @@ The data structure is definded as C++ classes in the following repositories.  Yo
 * Live PoT: [DocDB1212](https://seaquest-docdb.fnal.gov/cgi-bin/sso/ShowDocument?docid=1212)
 * Intensity:Chamber (Drift?) intensity interms of QIE unit. (Question from Abi: How it is different from RF+00? Is it collection of all RF buckets QIE that falls into the drift time (600 ns) ?
 * Intensity_p:
-* PotPerQie: 
+* PotPerQie:
+ 
 ## Scaler Info (Scaler DAQ)
+
+## ACNET (Accelerator Control NETwork) Info
+
+| Name         | Unit | Meaning |
+|--------------|------|---------|
+| F:NS2FLO     | gpm  |         |
+| F:NS2SUP     | degF |         |
+| F:NS2RET     | degF |         |
+| F:NM2V       | amps |         |
+| F:NM2D1      | amps |         |
+| F:NM2H       | amps |         |
+| F:NM3S       | amps |         |
+| F:NM4AN      | amps |         |
+| I:BEAM21     | E12  |         |
+| I:VFOUT      | Hz   |         |
+| E:M3TGHM     | mm   |         |
+| E:M3TGHS     | mm   |         |
+| E:M3TGVM     | mm   |         |
+| E:M3TGVS     | mm   |         |
+| E:M3TGHI     | n/a  |         |
+| E:M3TGHF     | n/a  |         |
+| E:M3TGVI     | n/a  |         |
+| E:M3TGVF     | n/a  |         |
+| E:M2C2HM     | mm   |         |
+| E:M2C2HS     | mm   |         |
+| E:M2C2VM     | mm   |         |
+| E:M2C2VS     | mm   |         |
+| E:M2C2HI     | n/a  |         |
+| E:M2C2HF     | n/a  |         |
+| E:M2C2VI     | n/a  |         |
+| E:M2C2VF     | n/a  |         |
+| L:CBAR       | MB   |         |
+| S:KTEVTC     | Torr |         |
+| F:NM2ION     | ppp  |         |
+| F:NM3ION     | ppp  |         |
+| F:NM3RST     | degF |         |
+| F:NM3SEM     | ppp  |         |
+| F:NS7DFP     | psi  |         |
+| M:OUTTMP     | degF |         |
+| F:E906BM     | cnts |         |
+| S:G2SEM      | ppp  |         |
+| F:NM3RRT     | degF |         |
+| G:TURN13     |      |         |
+| G:BNCH13     | bnch |         |
+| G:NBSYD      |      |         |
+| S:MSEP1U     | Mils |         |
+| S:F1SEM      | Ptns |         |
+| F:NM2Q1      | Amps |         |
+| F:NM2Q2      | Amps |         |
+| U:TODB25     | Date |         |
+| G:RD3161     | mrem |         |
+| G:RD3162     | mrem |         |
+| I:FTSDF      | 53k% |         |
+| F:MT6SC1     | Cnts |         |
+| F:MC7SC1     | Cnts |         |
+| F:MC1D       | amps |         |
+| F:MW1W       | Amps |         |
+| F:NM4LCWFLOW | gpm  |         |
+| F:NM4LCWP1   | psig |         |
+| F:NM4LCWP2   | psig |         |
+| F:NM4LCWP3   | psig |         |
+| F:NM4LCWT1   | degF |         |
+| F:NM4LCWT2   | degF |         |
+| F:NM4LCWT3   | degF |         |
+| G:OUTTMP     | degF |         |
+| G:HUMID      | %    |         |
+| G:BPRESS     | mBar |         |
