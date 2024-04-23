@@ -70,14 +70,14 @@ The data structure is definded as C++ classes in the following repositories.  Yo
 | F:NM4AN      | amps |         |
 | I:BEAM21     | E12  |         |
 | I:VFOUT      | Hz   |         |
-| E:M3TGHM     | mm   |         |
-| E:M3TGHS     | mm   |         |
-| E:M3TGVM     | mm   |         |
-| E:M3TGVS     | mm   |         |
-| E:M3TGHI     | n/a  |         |
-| E:M3TGHF     | n/a  |         |
-| E:M3TGVI     | n/a  |         |
-| E:M3TGVF     | n/a  |         |
+| E:M3TGHM     | mm   | Mean  of horizontal beam profile measured at NM3. |
+| E:M3TGHS     | mm   | Sigma of horizontal beam profile measured at NM3. |
+| E:M3TGVM     | mm   | Mean  of vertical   beam profile measured at NM3. |
+| E:M3TGVS     | mm   | Sigma of vertical   beam profile measured at NM3. |
+| E:M3TGHI     | n/a  | Fitted center of horizontal beam profile??  Obsolete? |
+| E:M3TGHF     | n/a  | Fitted width  of horizontal beam profile??  Obsolete? |
+| E:M3TGVI     | n/a  | Fitted center of vertical   beam profile??  Obsolete? |
+| E:M3TGVF     | n/a  | Fitted width  of vertical   beam profile??  Obsolete? |
 | E:M2C2HM     | mm   |         |
 | E:M2C2HS     | mm   |         |
 | E:M2C2VM     | mm   |         |
@@ -88,18 +88,18 @@ The data structure is definded as C++ classes in the following repositories.  Yo
 | E:M2C2VF     | n/a  |         |
 | L:CBAR       | MB   |         |
 | S:KTEVTC     | Torr |         |
-| F:NM2ION     | ppp  |         |
-| F:NM3ION     | ppp  |         |
+| F:NM2ION     | ppp  | Number of protons measured with Ion Chamber at NM2. |
+| F:NM3ION     | ppp  | Number of protons measured with Ion Chamber at NM3. |
 | F:NM3RST     | degF |         |
 | F:NM3SEM     | ppp  |         |
 | F:NS7DFP     | psi  |         |
 | M:OUTTMP     | degF |         |
 | F:E906BM     | cnts |         |
-| S:G2SEM      | ppp  |         |
+| S:G2SEM      | ppp  | Number of protons measured with SEM at G2. |
 | F:NM3RRT     | degF |         |
-| G:TURN13     |      |         |
-| G:BNCH13     | bnch |         |
-| G:NBSYD      |      |         |
+| G:TURN13     |      | Number of turns where a set of protons are injected into single RF bucket. |
+| G:BNCH13     | bnch | Number of filled RF buckets per cycle (= 84 RF buckets).  84 at max. |
+| G:NBSYD      |      | Number of filled RF buckets every 7 RF buckets.  7 at max. |
 | S:MSEP1U     | Mils |         |
 | S:F1SEM      | Ptns |         |
 | F:NM2Q1      | Amps |         |
@@ -107,18 +107,18 @@ The data structure is definded as C++ classes in the following repositories.  Yo
 | U:TODB25     | Date |         |
 | G:RD3161     | mrem |         |
 | G:RD3162     | mrem |         |
-| I:FTSDF      | 53k% |         |
+| I:FTSDF      | 53k% | Duty factor sampled at 53 kHz. |
 | F:MT6SC1     | Cnts |         |
 | F:MC7SC1     | Cnts |         |
 | F:MC1D       | amps |         |
 | F:MW1W       | Amps |         |
-| F:NM4LCWFLOW | gpm  |         |
+| F:NM4LCWFLOW | gpm  | Flow rate of NM4 LCW. |
 | F:NM4LCWP1   | psig |         |
 | F:NM4LCWP2   | psig |         |
 | F:NM4LCWP3   | psig |         |
 | F:NM4LCWT1   | degF |         |
 | F:NM4LCWT2   | degF |         |
 | F:NM4LCWT3   | degF |         |
-| G:OUTTMP     | degF |         |
-| G:HUMID      | %    |         |
-| G:BPRESS     | mBar |         |
+| G:OUTTMP     | degF | Outside temperature.     |
+| G:HUMID      | %    | Outside humidity.        |
+| G:BPRESS     | mBar | Barometric pressure.     |
