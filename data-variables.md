@@ -78,23 +78,23 @@ The data structure is definded as C++ classes in the following repositories.  Yo
 | E:M3TGHF     | n/a  | Fitted width  of horizontal beam profile??  Obsolete? |
 | E:M3TGVI     | n/a  | Fitted center of vertical   beam profile??  Obsolete? |
 | E:M3TGVF     | n/a  | Fitted width  of vertical   beam profile??  Obsolete? |
-| E:M2C2HM     | mm   |         |
-| E:M2C2HS     | mm   |         |
-| E:M2C2VM     | mm   |         |
-| E:M2C2VS     | mm   |         |
-| E:M2C2HI     | n/a  |         |
-| E:M2C2HF     | n/a  |         |
-| E:M2C2VI     | n/a  |         |
-| E:M2C2VF     | n/a  |         |
-| L:CBAR       | MB   |         |
-| S:KTEVTC     | Torr |         |
+| E:M2C2HM     | mm   | At NM2. |
+| E:M2C2HS     | mm   | At NM2. |
+| E:M2C2VM     | mm   | At NM2. |
+| E:M2C2VS     | mm   | At NM2. |
+| E:M2C2HI     | n/a  | At NM2. |
+| E:M2C2HF     | n/a  | At NM2. |
+| E:M2C2VI     | n/a  | At NM2. |
+| E:M2C2VF     | n/a  | At NM2. |
+| L:CBAR       | MB   | At NM2. |
+| S:KTEVTC     | Torr | At NM2. |
 | F:NM2ION     | ppp  | Number of protons measured with Ion Chamber at NM2. |
 | F:NM3ION     | ppp  | Number of protons measured with Ion Chamber at NM3. |
 | F:NM3RST     | degF |         |
-| F:NM3SEM     | ppp  |         |
+| F:NM3SEM     | ppp  | Number of protons measured with SEM at NM3. |
 | F:NS7DFP     | psi  |         |
-| M:OUTTMP     | degF |         |
-| F:E906BM     | cnts |         |
+| M:OUTTMP     | degF | Outside temperature? |
+| F:E906BM     | cnts | Scaler counts of E906 Beam Monitor (which no longer exists). |
 | S:G2SEM      | ppp  | Number of protons measured with SEM at G2. |
 | F:NM3RRT     | degF |         |
 | G:TURN13     |      | Number of turns where a set of protons are injected into single RF bucket. |
