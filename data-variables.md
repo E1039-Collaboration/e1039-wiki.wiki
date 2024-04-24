@@ -56,7 +56,9 @@ The data structure is definded as C++ classes in the following repositories.  Yo
  
 ## Scaler Info (Scaler DAQ)
 
-## ACNET (Accelerator Control NETwork) Info
+## ACNET Info
+
+ACNET = Accelerator Control NETwork managed by [Fermilab](https://ftbf.fnal.gov/acnet-guide/).
 
 | Name         | Unit | Meaning |
 |--------------|------|---------|
