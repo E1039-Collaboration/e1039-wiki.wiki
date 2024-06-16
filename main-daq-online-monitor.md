@@ -16,18 +16,29 @@ Please read it through first.
 
 ## Preparation
 
-You first fork or synchronize the latest version of the `E1039-Collaboration/e1039-core` GitHub repository.
-You will modify or add a class under `e1039-core/online/onlmonserver/`, test it and create a pull request.
-
-You then login to `spinquestana1` and clone your forked repository at `~/e1039/git/yours/e1039-core` for example.
-It should be better that you create a branch for development (`devel_onlmon`) as follows;
+The code is stored in the `E1039-Collaboration/e1039-onlmon` GitHub repository.
+It should be cloned and tested at `e1039gat1` (not GPVM).
+You might create a branch for development.
 
 ```
-ssh spinquestana1.fnal.gov
-cd e1039/git/yours
-git clone git@github.com:yours/e1039-core.git
-cd e1039-core
-git checkout -b devel_onlmon
+ssh e1039gat1.fnal.gov
+cd e1039/git
+git clone git@github.com:yours/e1039-onlmon.git
+cd e1039-onlmon
+git checkout -b devel_your_name
+```
+
+
+## Test of One Subsystem
+
+You might first build and run the OnlMon program as is, to confirm that the program runs fine.
+
+```
+source setup.sh
+cmake-this
+make-this
+cd work
+root -b 'TestOnlMonClient.C(5917)'
 ```
 
 
