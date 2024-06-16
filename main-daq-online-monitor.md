@@ -10,7 +10,7 @@ The OnlMon system is based on the Fun4All framework for the event processing.
 If you have never used the Fun4All macro and the `SubsysReco` module, please first try `e1039-analysis/AnaRealDst` for example.
 You should be able to modify one of the modules (like `AnaHodoHit`), rebuild the source code and execute `Fun4All.C`.
 
-The code structure of the whole OnlMon system is explained in [e1039-core/online/onlmonserver/README.md](https://github.com/E1039-Collaboration/e1039-core/blob/master/online/onlmonserver/README.md).
+The code structure of the whole OnlMon system is explained in [e1039-onlmon/README.md](https://github.com/E1039-Collaboration/e1039-onlmon/blob/master/README.md).
 Please read it through first.
 
 
@@ -32,6 +32,8 @@ git checkout -b devel_your_name
 ## Test of One Subsystem
 
 You might first build and run the OnlMon program as is, to confirm that the program runs fine.
+The following commands do the whole process with a few subsystems enabled, using the 1st spill in run 5917 for example.
+Output files will appear under `/dev/shm/$USER/onlmon/plots` as printed at the end.
 
 ```
 source setup.sh
@@ -44,47 +46,29 @@ root -b 'TestOnlMonClient.C(5917)'
 
 ## Modification or Addition of OnlMonClient
 
-You do `cd online/onlmonserver/` and modify or add a `OnlMonClient` class for your subsystem.
+All OnlMon subsystems are programmed under `e1039-onlmon/src/`. 
 * If you modify an existing class (like `OnlMonV1495.(h|cc)`), you can just do that.
-* If you add a new class, you are recommended to start with copying an existing class that has a similar function.  Note that you have to *add the new class to `LinkDef.h`*.
+* If you add a new class, you are recommended to start with copying an existing class that has a similar function.  Note that you have to *add the new class to `LinkDef.h`.
 
-After (or while) you make the new `OnlMonClient` class, you build `e1039-core` in your local directory.
-Below are the typical commands to do that, where the word `auto` sets the install directory to `~/e1039/git/yours/core-inst/`.
+You can rebuild the code just by executing `make-this` at any directory.
+If you login to `e1039gat1` again or open a new text terminal, you need `source setup.sh`.
 
-```
-cd ~/e1039/git/yours/e1039-core
-./script/setup-install.sh auto
-source ../core-inst/this-e1039.sh
-./build.sh
-```
-
-When you rebuild `online/onlmonserver/` (when the build failed or you make new changes), you can use the `-s` option;
-
-```
-./build.sh -s online/onlmonserver
-```
 
 ## Test of Modified or New OnlMonClient
 
-The test should use one of the ended runs (not the run being taken) due to several limitations at present.
-Run 3620 is assumed to be used here.
+The test should use one of the ended runs (not the run being taken), not to disturb the ongoing data taking.
+Run 5917 is assumed to be used here.
 
-You can use the text terminal that you are using for `build.sh`.
-You have to do `source ../core-inst/this-e1039.sh` at least once after a successful build.
-
-`online/macros/TestOnlMonClient.C` is the macro to run OnlMon clients in a test environment.
-You edit the macro to register your client.
-You then execute the following command, which processes 10,000 events of run 3620;
+`e1039-onlmon/work/TestOnlMonClient.C` is the macro to execute the OnlMon program in a test environment.
+You first edit the macro to register your subsystem only, simply by uncommenting it and commenting out the others.
+You then execute the following command, which processes the 1st spill in run 5917.
 
 ```
-root -b 'online/macros/TestOnlMonClient.C(3620, 10000)'
+root -b 'TestOnlMonClient.C(5917, 1)'
 ```
 
 The OnlMon output files will appear under `/dev/shm/$USER/onlmon/plots`.
-You confirm that they are all reasonable.
-
-If you are adding a new client,
-you edit `Fun4MainDaq.C` and `OnlMon4MainDaq.C` under `online/macros/`, in order to activate the new client in the real-time online monitoring.
+If you need more statistics, you change the 2nd argument of the macro to `2` or larger.
 
 
 ## Adoption of Updated Version
