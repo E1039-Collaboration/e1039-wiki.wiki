@@ -73,7 +73,7 @@ If you need more statistics, you change the 2nd argument of the macro to `2` or 
 
 ## Adoption of Updated Version
 
-You push the new version to your GitHub repository and make a pull request.
-Then the online software manager (Kenichi) will test it, merge it and update the online core library.
-The manager will post an elog entry to explain when (in which run) the updated version took effect.
-You should confirm that the updated version is running fine.
+1. You push the new version to the GitHub repository and make a pull request.
+2. The online software manager (Kenichi) will test it, merge it and update the running version of e1039-onlmon.
+3. The manager will post an elog entry to explain when (in which run) the updated version took effect.
+4. You should confirm that the updated version is running fine.
