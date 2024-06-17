@@ -79,6 +79,7 @@ If you need more statistics, you change the 2nd argument of the macro to `2` or 
 
 ## Addition of New OnlMon Subsystem (OnlMonClient)
 
+This section is not yet documented.
 Please first consult with the online software manager.
-You are recommended to start with copying an existing class that has a similar function.  
+You are recommended to start with copying an existing class that has a similar function.
 Note that you have to *add the new class to `LinkDef.h`.
