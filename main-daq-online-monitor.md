@@ -40,24 +40,22 @@ source setup.sh
 cmake-this
 make-this
 cd work
-root -b 'TestOnlMonClient.C(5917)'
+root -b 'TestOnlMonClient.C(5917, 1)'
 ```
 
 
-## Modification or Addition of OnlMonClient
+## Modification of Existing OnlMon Subsystem (OnlMonClient)
 
 All OnlMon subsystems are programmed under `e1039-onlmon/src/`. 
-* If you modify an existing class (like `OnlMonV1495.(h|cc)`), you can just do that.
-* If you add a new class, you are recommended to start with copying an existing class that has a similar function.  Note that you have to *add the new class to `LinkDef.h`.
+You edit the header and source files for the OnlMon subsystem that you modify (like `OnlMonV1495.(h|cc)`).
 
-You can rebuild the code just by executing `make-this` at any directory.
-If you login to `e1039gat1` again or open a new text terminal, you need `source setup.sh`.
+You rebuild the code just by executing `make-this` at any directory.
+If you re-login to `e1039gat1` or open a new text terminal, you need execute `source setup.sh`.
 
 
-## Test of Modified or New OnlMonClient
+## Test of Modified OnlMonClient
 
 The test should use one of the ended runs (not the run being taken), not to disturb the ongoing data taking.
-Run 5917 is assumed to be used here.
 
 `e1039-onlmon/work/TestOnlMonClient.C` is the macro to execute the OnlMon program in a test environment.
 You first edit the macro to register your subsystem only, simply by uncommenting it and commenting out the others.
@@ -77,3 +75,10 @@ If you need more statistics, you change the 2nd argument of the macro to `2` or 
 2. The online software manager (Kenichi) will test it, merge it and update the running version of e1039-onlmon.
 3. The manager will post an elog entry to explain when (in which run) the updated version took effect.
 4. You should confirm that the updated version is running fine.
+
+
+## Addition of New OnlMon Subsystem (OnlMonClient)
+
+Please first consult with the online software manager.
+You are recommended to start with copying an existing class that has a similar function.  
+Note that you have to *add the new class to `LinkDef.h`.
