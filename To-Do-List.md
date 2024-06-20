@@ -19,17 +19,17 @@ Can any offsite people join in the software development?
 * Study systematic errors in TSSA extraction.
     * [Chatura] t.b.d. about J/psi.
     * [Vaniya] Study the dependence of the measurement inefficiency on the muon hit position (and the beam intensity).
-* [Chatura] Establish the automated scheme of semi-online reconstruction.
+* ~~[Chatura] Establish the automated scheme of semi-online reconstruction.~~
 * [Jay/Viktor] Implement an online-monitoring display (GUI) for online-reconstructed variables.
 * [Kenichi] Finalize the 3D event display.
 * [Kenichi] Finalize the physics trigger, using high-stat. background MC events.
 * [Arthur/Kenichi] Adopt the E1039 software to Ubuntu (which is used for online reconstruction).
 * Update the geometry information.
-    * [Kenichi] Implement the hodoscope gap at Y ~ 0.
+    * ~~[Kenichi] Implement the hodoscope gap at Y ~ 0.~~
     * [Jay] Set up more-realistic target geometry, including more objects.
 * [Kun?] Implement the straight-track-based alignment algorithm (Millepede).
 * [Kun?] Update the vertex fit (to use GenFit).
-* [Kenichi] Establish the method of handling the in-time window.
+* ~~[Kenichi] Establish the method of handling the in-time window.~~
     * At present, each hit info (SQHit in E1039 and SRawEvent in E906) is given a flag variable.  The flag is set when decoded.
     * E1039 had better set up a separated storage (like MySQL DB) to hold the in-time window and be updated as needed.
 * [Kun/Kenichi] Prepare for the migration from SL7 to AlmaLinux.
