@@ -1,7 +1,11 @@
 # Welcome to the E1039 software wiki!
 
-## Wiki Usage
-* You can search for words in this Wiki page by entering the words like "in:body your search words" in the top left box.
+You can search for words in this Wiki page by entering the words like "in:body your search words" in the top right box.
+
+## Getting Started
+
+If you are new to the E1039 software, you might first follow [this page](https://github.com/E1039-Collaboration/e1039-wiki/wiki/Get-Started-on-SpinQuest-Simulation) to go through the generation and analysis of simulated events.
+
 
 ## Standard E1039 Software Environment
 
