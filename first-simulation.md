@@ -1,35 +1,37 @@
 # Getting Started on SpinQuest Simulation
 
-Under construction
+This page is to explain (mainly to the people new to the E1039 software) the whole procedure for generating and analyzing simulated events.
 
-## Obtain a Fermilab computing account
-All the related libraries are compiled on the spinquestgpvm01.fnal.gov machine.
-To access those machines, please start with [obtaining a Fermilab computing account](http://get-connected.fnal.gov/users/accounts/) if you haven't got one.
+## Login to Offline-Analysis Server
 
-## Day 1 Checklist: 
+`spinquestgpvm01.fnal.gov` is the main offline-analysis server managed by Fermilab for SpinQuest.
+The system-level E1039 software is ready for use on this server.
+You need the Kerberos account issued by Fermilab, in order to login to it via SSH.
+You open a text terminal on your computer and execute the following commands;
+```
+kinit <user>@FNAL.GOV
+ssh <user>@spinquestgpvm01.fnal.gov
+```
 
-1. Login: init Kerberos key, `<usr>` below means your user name.
-    ```
-    kinit -f <usr>@FNAL.GOV
-    <type your password>
-    ```
+## Configuration for E1039 Software
 
-    login to a submitter node
-    ```
-    ssh -Y <usr>@spinquestgpvm01.fnal.gov
-    ```
+Once you login to gpvm01, you can execute the following command at any directory, to configure the shell (text terminal) environment to use the E1039 software;
+```
+source /exp/seaquest/app/software/osg/software/e1039/this-e1039.sh
+```
+You might execute `which root` and `root -b` to confirm that you can use ROOT, which is a part of the E1039 software.
 
-1. Setup: Source the setup macro to set up the environments
 
-    ```
-    source /exp/seaquest/app/software/osg/software/e1039/this-e1039.sh
-    ```
+## Cloning E1039 Analysis Packages
 
-1. Check out the code: Check out analysis repository `e1039-analysis` from our GitHub page
+The user-level programs for analysis are stored in the GitHub repository named `e1039-analysis`.
+You first clone it onto your home directory;
+```
+git clone https://github.com/E1039-Collaboration/e1039-analysis.git
+```
+You will use `SimChainDev` and `AnaSimDst` in it, to generate and analyze simulated events.
 
-    ```
-    git clone https://github.com/E1039-Collaboration/e1039-analysis.git
-    ```
+
 1. Run the simulation + reconstruction macro
     ```
     cd e1039-analysis/SimChainDev/
