@@ -4,7 +4,7 @@ You can search for words in this Wiki page by entering the words like "in:body y
 
 ## Getting Started
 
-If you are new to the E1039 software, you might first follow [this page](https://github.com/E1039-Collaboration/e1039-wiki/wiki/Get-Started-on-SpinQuest-Simulation) to go through the generation and analysis of simulated events.
+If you are new to the E1039 software, you might first follow [this page](https://github.com/E1039-Collaboration/e1039-wiki/wiki/first-simulation) to go through the generation and analysis of simulated events.
 
 
 ## Standard E1039 Software Environment
