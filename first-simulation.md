@@ -32,15 +32,38 @@ git clone https://github.com/E1039-Collaboration/e1039-analysis.git
 You will use `SimChainDev` and `AnaSimDst` in it, to generate and analyze simulated events.
 
 
-1. Run the simulation + reconstruction macro
-    ```
-    cd e1039-analysis/SimChainDev/
-    root -l Fun4Sim.C\(100\)
-    ```
-    You will see several root output files.
-    - 'GenFitExtrapolatorGeom.root' is the TGeo geometry file used for track fitting purpose.
-    - Also contains some other output files for debugging the intermediate processes (eg. tracking, vertexing) 
-## Week 1 Checklist: 
+## Test of Event Generation
+
+A ROOT macro, `e1039-analysis/SimChainDev/Fun4Sim.C`, can be used to generate simulated events with various configurations.
+You execute the following commands to generate a small set for test. 
+Note that you have to source `this-e1039.sh` in advance, if you newly login to the server.
+```
+cd e1039-analysis/SimChainDev/
+root -b 'Fun4Sim.C(10)'
+```
+
+It should finish in a few minutes and output multiple files in the current directory;
+- `DST.root` --- The main data file, which contains the true and reconstructed event info, the simulated detector configuration, etc.
+- `recoConsts.tsv` --- A list of constants used in the event generation and reconstruction.
+- `geom.root` --- A `TGeo` geometry file which can be used in track fitting later.
+
+## Event Generation 
+
+To generate a large number of simulated events,
+you execute the macro (`Fun4Sim.C`) repeatedly at separated output directories.
+A set of shell scripts (`gridsub.sh` and `gridrun.sh`) is preapred for this purpose.
+You now read and try [this page](https://github.com/E1039-Collaboration/e1039-wiki/wiki/Submit-jobs-to-the-grid).
+
+## Event Analysis
+
+`e1039-analysis/AnaSimDst` is a template of event analysis.
+You now read and try its [README.md](https://github.com/E1039-Collaboration/e1039-analysis/tree/master/AnaSimDst).
+
+
+## More Documents
+
+You should read the following documents to better understand the commands/programs you tried above.
+
 1. [GitHub tutorial](https://github.com/E1039-Collaboration/e1039-wiki/wiki/Work-with-GitHub)
 1. Fun4All and Simulation tutorials:
     - Most Recent Tutorial ([DocDB-7370 presentation](https://seaquest-docdb.fnal.gov/cgi-bin/private/RetrieveFile?docid=7370&filename=E1039_simulation_17Feb2020.pdf&version=1)), ([DocDB-7373 zoom video](https://seaquest-docdb.fnal.gov/cgi-bin/private/RetrieveFile?docid=7373&filename=E1039_Analysis_Tutorial.mp4&version=1))
