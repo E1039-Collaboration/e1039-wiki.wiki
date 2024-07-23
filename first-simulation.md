@@ -29,6 +29,9 @@ You first clone it onto your home directory;
 ```
 git clone https://github.com/E1039-Collaboration/e1039-analysis.git
 ```
+If you have a GitHub account, you better clone it using SSH, i.e. `git clone git@github.com:E1039-Collaboration/e1039-analysis.git`.
+If you don't, you better create it soon for future use.
+
 You will use `SimChainDev` and `AnaSimDst` in it, to generate and analyze simulated events.
 
 
@@ -36,7 +39,7 @@ You will use `SimChainDev` and `AnaSimDst` in it, to generate and analyze simula
 
 A ROOT macro, `e1039-analysis/SimChainDev/Fun4Sim.C`, can be used to generate simulated events with various configurations.
 You execute the following commands to generate a small set for test. 
-Note that you have to source `this-e1039.sh` in advance, if you newly login to the server.
+Note that you have to source `this-e1039.sh` in advance, when you newly login to the server.
 ```
 cd e1039-analysis/SimChainDev/
 root -b 'Fun4Sim.C(10)'
