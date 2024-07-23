@@ -4,7 +4,7 @@ You can search for words in this Wiki page by entering the words like "in:body y
 
 ## Getting Started
 
-If you are new to the E1039 software, you might first follow [this page](https://github.com/E1039-Collaboration/e1039-wiki/wiki/first-simulation) to go through the generation and analysis of simulated events.  You might then go through the key documents listed below.  They are probably too much to begin with, but should be useful in future if you remember these documents exist.
+If you are new to the E1039 software, you might first follow [this page](https://github.com/E1039-Collaboration/e1039-wiki/wiki/first-simulation) to go through the generation and analysis of simulated events.  You might then go through the key documents listed below.  They are probably too much for you at present, but should be useful in future if you remember these documents exist.
 
 
 ## Standard E1039 Software Environment
