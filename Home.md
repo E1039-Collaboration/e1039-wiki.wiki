@@ -38,7 +38,6 @@ If a topic is listed here, everyone who works on the topic is expected to first 
     - [Online Monitor for Main DAQ Data](https://github.com/E1039-Collaboration/e1039-wiki/wiki/main-daq-online-monitor)
 * Offline analysis = Generation & analysis of simulated data
     - [Get Started](https://github.com/E1039-Collaboration/e1039-wiki/wiki/first-simulation)
-    - [Analysis code](https://github.com/E1039-Collaboration/e1039-analysis/tree/master/SimChainDev)
     - [[Offline version of e1039-core|e1039-core-offline]]
     - [[How to use CVMFS directory|cvmfs-usage]]
 * [Job submission to grid](https://github.com/E1039-Collaboration/e1039-wiki/wiki/Submit-jobs-to-the-grid)
