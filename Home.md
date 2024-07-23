@@ -43,10 +43,6 @@ If a topic is listed here, everyone who works on the topic is expected to first 
 * [Job submission to grid](https://github.com/E1039-Collaboration/e1039-wiki/wiki/Submit-jobs-to-the-grid)
     - [Data file on GRID](https://github.com/E1039-Collaboration/e1039-wiki/wiki/data-file-on-grid)
     - [Usage of Disk Storage](https://cdcvs.fnal.gov/redmine/projects/fife/wiki/Understanding_storage_volumes)
-* Installation and update of E1039 software framework
-    - E1039 resource
-    - [Offline share directory](https://github.com/E1039-Collaboration/e1039-wiki/wiki/e1039-share-offline)
-    - [Offline core directory](https://github.com/E1039-Collaboration/e1039-wiki/wiki/e1039-core-offline)
 
 
 ## Quick links
@@ -63,3 +59,10 @@ If a topic is listed here, everyone who works on the topic is expected to first 
 * [Slow Controls](https://wiki.shanti.virginia.edu/display/General/Slow+Controls+Software)
 * [Mounting cvmfs](https://github.com/E1039-Collaboration/e1039-wiki/wiki/Mounting-cvmfs)
 * [To-Do List](https://github.com/E1039-Collaboration/e1039-wiki/wiki/To-Do-List)
+
+## For Developer
+
+* Installation and update of E1039 software framework
+    - E1039 resource
+    - [Offline share directory](https://github.com/E1039-Collaboration/e1039-wiki/wiki/e1039-share-offline)
+    - [Offline core directory](https://github.com/E1039-Collaboration/e1039-wiki/wiki/e1039-core-offline)
