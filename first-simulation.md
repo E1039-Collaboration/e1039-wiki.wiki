@@ -55,7 +55,7 @@ It should finish in a few minutes and output multiple files in the current direc
 To generate a large number of simulated events,
 you execute the macro (`Fun4Sim.C`) repeatedly at separated output directories.
 A set of shell scripts (`gridsub.sh` and `gridrun.sh`) is preapred for this purpose.
-You now read and try [this page](https://github.com/E1039-Collaboration/e1039-wiki/wiki/Submit-jobs-to-the-grid).
+You now read [this page](https://github.com/E1039-Collaboration/e1039-wiki/wiki/Submit-jobs-to-the-grid) and try "Basic Usage" in it.
 
 ## Event Analysis
 
