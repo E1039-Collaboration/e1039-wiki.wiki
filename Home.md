@@ -37,7 +37,7 @@ If a topic is listed here, everyone who works on the topic is expected to first 
     - [AnaRealDst](https://github.com/E1039-Collaboration/e1039-analysis/tree/master/AnaRealDst) --- An example of analysis codes for real data
     - [Online Monitor for Main DAQ Data](https://github.com/E1039-Collaboration/e1039-wiki/wiki/main-daq-online-monitor)
 * Offline analysis = Generation & analysis of simulated data
-    - [Get Started](https://github.com/E1039-Collaboration/e1039-wiki/wiki/Get-Started-on-SpinQuest-Simulation)
+    - [Get Started](https://github.com/E1039-Collaboration/e1039-wiki/wiki/first-simulation)
     - [Analysis code](https://github.com/E1039-Collaboration/e1039-analysis/tree/master/SimChainDev)
     - [[Offline version of e1039-core|e1039-core-offline]]
     - [[How to use CVMFS directory|cvmfs-usage]]
