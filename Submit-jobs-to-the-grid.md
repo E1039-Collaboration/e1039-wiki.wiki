@@ -59,7 +59,11 @@ You might go through the whole job-submission process by using [e1039-analysis/S
     You can find details in [DocDB 10460](https://seaquest-docdb.fnal.gov/cgi-bin/sso/ShowDocument?docid=10460).
 
 # Tips
-## When you encounter an error during job submission, you might run this simple command to debug; `jobsub_submit -G spinquest file:///usr/bin/printenv`.
+## Standalone test of job submission
+
+When you encounter an error during job submission, you might run this simple command to debug; `jobsub_submit -G spinquest file:///usr/bin/printenv`.
+The error might be resolved by reinitializing Condor and/or Kerberos tickets; `htdestroytoken ; kdestroy ; kinit`.
+
 ## How to exclude bad OSG nodes
 Use the "--append_condor_requirements" option of "jobsub_submit" as follows:
 ```
