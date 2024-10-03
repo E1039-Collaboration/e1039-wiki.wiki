@@ -56,16 +56,16 @@ Definition can be found [here](https://github.com/E1039-Collaboration/e1039-core
 
 | RecStatus | Meaning |
 |---|---|
-| 0 | event reconstructed successfully |
-| -1 | Track finding failed due to hit multiplicity |
-| -2 | Track finding failed rough muon ID ?? |
-| -3 | Track finding failed due to no matching st:2 tracklets?? |
-| -4 | Track finding failed due to no matching st:3 tracklets?? |
-| -5 | Track finding failed due to no matching backpartial tracklets?? |
-| -6 | Track finding failed due to no global tracklets?? |
-| -7 | Track finding failed due to no enough tracks (two) to form dimuon?? |
-| -10 | Track finding failed due to no matching tracks to form a dimuon?? |
-| -20 | Vertex finding failed due to ?? |
+| 0 | Event reconstructed successfully |
+| -1 | Event reconstruction failed due to hit multiplicity |
+| -2 | Event reconstruction failed rough muon ID ?? |
+| -3 | Event reconstruction failed due to no matching st:2 tracklets?? |
+| -4 | Event reconstruction failed due to no matching st:3 tracklets?? |
+| -5 | Event reconstruction failed due to no matching backpartial tracklets?? |
+| -6 | Event reconstruction failed due to no global tracklets?? |
+| -7 | Event reconstruction failed due to no enough tracks (two) to form dimuon?? |
+| -10 | Event reconstruction failed due to no matching tracks to form a dimuon?? |
+| -20 | Event reconstruction failed due to ?? |
 
 ## Hodoscope Masking (a.k.a. Chamber-to-Hodoscope Matching)
 
