@@ -50,7 +50,7 @@ The exact definition of the variables should be found in [the source code](https
 
 ## RecStatus
 
-Some events pass the reconstruction stage successfully, while others fail. The RecStatus variable stores an integer indicating the outcome: success or failure. If an event fails, the integer reflects the specific stage at which the failure occurred. 
+Some events pass the reconstruction stage successfully, while others fail. The `RecStatus` variable stores an integer indicating the outcome: success or failure. If an event fails, the integer reflects the specific stage at which the failure occurred. 
 
 Definition can be found [here](https://github.com/E1039-Collaboration/e1039-core/blob/master/packages/global_consts/GlobalConsts.h#L16).
 
