@@ -48,6 +48,25 @@ The exact definition of the variables should be found in [the source code](https
 | D2+3 tracklet | 6 | 3 | a.k.a. back-partial track |
 | Global track  | 7 | 4 |  |
 
+## RecStatus
+
+Some events pass the reconstruction stage successfully, while others fail. The RecStatus variable stores an integer indicating the outcome: success or failure. If an event fails, the integer reflects the specific stage at which the failure occurred. 
+
+Definition can be found [here](https://github.com/E1039-Collaboration/e1039-core/blob/master/packages/global_consts/GlobalConsts.h#L16).
+
+| RecStatus | Meaning |
+|---|---|
+| 0 | event reconstructed successfully |
+| -1 | Track finding failed due to hit multiplicity |
+| -2 | Track finding failed rough muon ID ?? |
+| -3 | Track finding failed due to no matching st:2 tracklets?? |
+| -4 | Track finding failed due to no matching st:3 tracklets?? |
+| -5 | Track finding failed due to no matching backpartial tracklets?? |
+| -6 | Track finding failed due to no global tracklets?? |
+| -7 | Track finding failed due to no enough tracks (two) to form dimuon?? |
+| -10 | Track finding failed due to no matching tracks to form a dimuon?? |
+| -20 | Vertex finding failed due to ?? |
+
 ## Hodoscope Masking (a.k.a. Chamber-to-Hodoscope Matching)
 
 The algorithm (i.e. code) can be found [here](https://github.com/E1039-Collaboration/e1039-core/blob/master/packages/reco/ktracker/EventReducer.cxx#L435).
