@@ -27,12 +27,19 @@ You might go through the whole job-submission process by using [e1039-analysis/S
     ```bash
     ./gridsub.sh test 0 1 100
     ```
+    - `test` is the name of this job, which is used as the name of a new directory to store job outputs.
+    - `0` means that the job runs locally.
+    - `1` is the number of jobs.
+    - `100` is the number of events per job.
+    - Job outputs will appear under `scratch/test/`.
 1. Get a Kerberos ticket by executing `kinit`.
 1. Submit two small jobs for test;
     ```bash
     ./gridsub.sh test-01 1 2 100
     ```
     - You might be asked to copy and paste an authentication URL to your web browser.
+    - The 2nd argument is `1`, which means that the jobs run on GRID.
+    - Job outputs will appear under `data/test-01/`, where the top directory is not `scratch` but `data` when GRID is used. 
 1. Monitor your submitted jobs by executing `jobsub_q --group spinquest --user=$USER` time-to-time.  Wait until all finished.
 1. Submit more jobs;
     ```bash
