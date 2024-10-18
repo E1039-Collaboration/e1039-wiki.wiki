@@ -2,7 +2,7 @@
 
 ## Read Failure due to `Permission denied`
 
-When you try to read a file under PNFS, it sometimes fails due to `Permission denied`.  Below are examples;
+When you try to read a file under PNFS, it sometimes fails due to `Permission denied`.  Below are two examples;
 
 ```
 cd /pnfs/e906/production/digit/R007/01/25
@@ -35,5 +35,5 @@ You should then prestage the file, namely pulling the file from tape to cache, b
 ```
 where the `-p` option is to prestage the file.
 
-The command finishes immediately, but a prestaging process runs in background and might take an unknown time (10 seconds...10 hours).
-You should execute the command time-to-time until the cache status changed to `ONLINE_AND_NEARLINE` (or `ONLINE`). 
+The command finishes immediately, but a prestaging process runs in background and takes an unknown time (10 seconds...10 hours).
+You should execute the above command time-to-time until the cache status changed to `ONLINE_AND_NEARLINE` (or `ONLINE`). 
