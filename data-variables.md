@@ -46,6 +46,8 @@ The data structure is definded as C++ classes in the following repositories.  Yo
 
 ### Hit Info: `SQHit`
 
+* The occupancy is defined as the number of chamber hits per station.  When the occupancy of an event is above the upper limit at any station, the reconstruction (kTracker) skips the event.
+
 ## Beam Info (Beam DAQ)
 
 * Detector and readout: [DocDB 537](https://seaquest-docdb.fnal.gov/cgi-bin/sso/ShowDocument?docid=537)
