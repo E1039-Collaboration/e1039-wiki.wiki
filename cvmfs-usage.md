@@ -66,4 +66,8 @@ less logs/sync-cvmfs-seaquest.log
 
     It is possible that a transaction process was not finished cleanly.  This command could fix it; `cvmfs_server abort seaquest.opensciencegrid.org`.
 
+- `CernVM-FS transaction error: another transaction is already open`.
+
+    Similar to the error above.  Delete `/var/spool/cvmfs/seaquest.opensciencegrid.org/in_transaction.lock`.
+
 - t.b.a.
