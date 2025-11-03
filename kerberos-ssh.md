@@ -1,11 +1,12 @@
 # SSH with Kerberos
 
-The SSH connection through the Kerberos authentication is the standard method of accessing the SpinQuest computers at NM4.
+The SSH connection through the Kerberos authentication is the standard method of accessing the SpinQuest computers at Fermilab.
 You can not only use the shell environment (i.e. text terminal) to execute programs, but also create the secured tunnel to browse LAN-only webpages etc.
 
 Your Kerberos account has to exist and be active.
 If you don't remember its password, you first contact the Fermilab help desk to reset it.
 
+Configuration files with a short explanation are given in [this Fermilab webpage](https://authentication.fnal.gov/krb5conf/).
 The procedure for setting up Kerberos and SSH varies with OS.
 Please jump to one of the following sections that corresponds to your OS.
 
@@ -27,7 +28,7 @@ klist
 ```
 
 If `kinit` shows any error message, you cannot ignore but resolve it somehow.
-If it is successful, `klist` shows a valid ticket for `krbtgt/FNAL.GOV@FNAL.GOV`.
+If it is successful, you might execute a command,`klist`, which should print out a valid ticket for `krbtgt/FNAL.GOV@FNAL.GOV`.
 
 You then login to the gateway server, execute a test command and logout:
 
