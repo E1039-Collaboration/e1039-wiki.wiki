@@ -2,9 +2,9 @@
 
 ## Quota
 
-https://dcache.fnal.gov/cgi-bin/quota.py?group=true
-https://dcache.fnal.gov/cgi-bin/space_usage_by_user_cgi.py?key=e1039
-https://dcache.fnal.gov/cgi-bin/space_usage_by_user_cgi.py?key=e906
+* https://dcache.fnal.gov/cgi-bin/quota.py?group=true
+* https://dcache.fnal.gov/cgi-bin/space_usage_by_user_cgi.py?key=e1039
+* https://dcache.fnal.gov/cgi-bin/space_usage_by_user_cgi.py?key=e906
 
 
 ## Read Failure due to `Permission denied`
