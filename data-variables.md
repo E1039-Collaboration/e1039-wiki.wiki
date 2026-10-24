@@ -101,9 +101,9 @@ ACNET = Accelerator Control NETwork managed by [Fermilab](https://ftbf.fnal.gov/
 | S:G2SEM      | ppp  | Number of protons measured with SEM at G2. |
 | F:NM3RST     | degF |         |
 | F:NM3RRT     | degF |         |
-| G:TURN13     |      | Number of turns where a set of protons are injected into single RF bucket. |
-| G:BNCH13     | bnch | Number of filled RF buckets per cycle (= 84 RF buckets).  84 at max. |
-| G:NBSYD      |      | Number of filled RF buckets every 7 RF buckets.  7 at max. |
+| G:TURN13     |      | Number of turns where a set of protons are injected into each single RF bucket in the Main Injector. |
+| G:BNCH13     | bnch | Number of filled RF buckets per train (= 84 RF buckets) in the MI.  84 at max. |
+| G:NBSYD      |      | Number of filled trains in the MI.  7 at max. |
 | S:MSEP1U     | Mils |         |
 | S:F1SEM      | Ptns | Number of protons measured with SEM at F1? |
 | F:NM2Q1      | Amps |         |
